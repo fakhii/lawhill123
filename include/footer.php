@@ -78,7 +78,7 @@
   <div class="row p-3" style="background-color: rgba(0, 0, 0, 0.05);">
     
     <div class="col-md-6">
-      <a class="m-5 text-white text-decoration-none" href="">© <script type="text/javascript">var year = new Date();document.write(year.getFullYear());</script> Copyright Lawhill & Co. Advocates. All Rights Reserved.</a>
+      <a class="m-5 text-white text-decoration-none" href="">© <script type="text/javascript">var year = new Date();document.write(year.getFullYear());</script> Copyright Lawhill. All Rights Reserved.</a>
     </div>
     <div class="col-md-6">
       <span class="text-center text-white"><h6>Terms & Conditions - Privacy Policy.</h6> </span>
