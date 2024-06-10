@@ -106,7 +106,7 @@
         <div class="row bg-light p-4">
             <div class="col-sm-12 col-md-4 col-12 mb-2" data-aos="fade-right" data-aos-delay="500" data-aos-duration="1000">
                 <div class="card" style="width: 22rem;">
-                  <img src="assets/images/members/37.jpg" class="card-img-top" alt="...">
+                  <img src="assets/images/members/tax1.jpg" class="card-img-top" alt="...">
                   <div class="card-body">
                     <h5 class="card-title">Taxation</h5>
                     <p class="card-text">With a highly skilled and unassailable tax team, LAWHILL tax department provides top-notch legal services on a wide range of tax issues to multinational corporations, partnerships, family businesses, non-profit institutions, foreign missions as well as the government of Tanzania..</p>
@@ -117,7 +117,7 @@
 
             <div class="col-sm-12 col-md-4 col-12 mb-2" data-aos="zoom-in" data-aos-delay="500" data-aos-duration="1000">
                 <div class="card" style="width: 22rem;">
-                  <img src="assets/images/members/35.jpg" class="card-img-top" alt="...">
+                  <img src="assets/images/members/oil2.jpg" class="card-img-top" alt="...">
                   <div class="card-body">
                     <h5 class="card-title">Oil and Gas Law</h5>
                     <p class="card-text">With an increasing interest among International Oil Companies (IOCs) in oil and gas exploration and development activities in Tanzania, Lawhill & Co. Advocates provides services to companies engaging in the upstream, midstream, and downstream activities at international standards..</p>
@@ -128,7 +128,7 @@
 
             <div class="col-sm-12 col-md-4 col-12 mb-2" data-aos="fade-left" data-aos-delay="500" data-aos-duration="1000">
                 <div class="card" style="width: 22rem;">
-                  <img src="assets/images/others/cards-2.jpg" class="card-img-top" alt="...">
+                  <img src="assets/images/members/cor.jpg" class="card-img-top" alt="...">
                   <div class="card-body">
                     <h5 class="card-title">Corporate & Commercial transactions</h5>
                     <p class="card-text">Key partners of the Firm lead all transactions and remain actively engaged with the client, providing innovative solutions during the registration process, growing, and maintaining successful businesses. We provide services on a wide range of areas..</p>
@@ -139,7 +139,7 @@
 
             <div class="col-sm-12 col-md-4 col-12 mb-2" data-aos="fade-right" data-aos-delay="500" data-aos-duration="1000">
                 <div class="card" style="width: 22rem;">
-                  <img src="assets/images/members/36.jpg" class="card-img-top" alt="...">
+                  <img src="assets/images/members/emp.jpg" class="card-img-top" alt="...">
                   <div class="card-body">
                     <h5 class="card-title">Employment, Labour & Immigration</h5>
                     <p class="card-text">LAWHILL handles employment, labour and immigration cases having accumulated extensive experience and knowledge of Tanzania’s employment and labour laws. The Firm serves any industry and in connection with all aspects related to recruitment..</p>
@@ -150,7 +150,7 @@
 
             <div class="col-sm-12 col-md-4 col-12 mb-2" data-aos="zoom-in" data-aos-delay="500" data-aos-duration="1000">
                 <div class="card" style="width: 22rem;">
-                  <img src="assets/images/others/cards-2.jpg" class="card-img-top" alt="...">
+                  <img src="assets/images/members/cons.jpeg" class="card-img-top" alt="...">
                   <div class="card-body">
                     <h5 class="card-title">Construction Engineering and Infrastructure</h5>
                     <p class="card-text">Lawhill & Co. Advocates manages legal aspects of major construction initiatives, infrastructure projects, as well as providing counsel to developers, architects, insurance carriers, contractors, and lenders.</p>
@@ -161,7 +161,7 @@
 
             <div class="col-sm-12 col-md-4 col-12 mb-2" data-aos="fade-left" data-aos-delay="500" data-aos-duration="1000">
                 <div class="card" style="width: 22rem;">
-                  <img src="assets/images/others/cards-2.jpg" class="card-img-top" alt="...">
+                  <img src="assets/images/members/inv2.jpg" class="card-img-top" alt="...">
                   <div class="card-body">
                     <h5 class="card-title">Investment and International Trade</h5>
                     <p class="card-text">Lawhill & Co. Advocates has a high-quality investment and international trade legal team, focused on helping organizations attain their international business goals. The Firm’s services extends beyond the leading trade blocks including, SADC, EAC and COMESA, and AGOA and general legal counsel on various areas.</p>
@@ -172,7 +172,7 @@
 
             <div class="col-sm-12 col-md-4 col-12 mb-2" data-aos="fade-right" data-aos-delay="500" data-aos-duration="1000">
                 <div class="card" style="width: 22rem;">
-                  <img src="assets/images/others/cards-2.jpg" class="card-img-top" alt="...">
+                  <img src="assets/images/members/proj.png" class="card-img-top" alt="...">
                   <div class="card-body">
                     <h5 class="card-title">Project Finance and Banking</h5>
                     <p class="card-text">Lawhill & Co. Advocates represents organizations and financial institutions in aspects of capital debt markets, capital lending, private and public securities, lease finance, project finance and debt fund management - as borrower's counsels with respect to secured and unsecured credit and term loan facilities.</p>
@@ -183,7 +183,7 @@
 
             <div class="col-sm-12 col-md-4 col-12 mb-2" data-aos="zoom-in" data-aos-delay="500" data-aos-duration="1000">
                 <div class="card" style="width: 22rem;">
-                  <img src="assets/images/others/cards-2.jpg" class="card-img-top" alt="...">
+                  <img src="assets/images/members/ppp.jpg" class="card-img-top" alt="...">
                   <div class="card-body">
                     <h5 class="card-title">Private Public Partnership (P3s)</h5>
                     <p class="card-text">Lawhill & Co. Advocates provides legal advice on structuring; development; construction; financing; procurement; dispute resolution; and taxation issues in PPPs. The Firm’s Partners have depth of experience in legislation and in the appropriations process for P3 projects.</p>
