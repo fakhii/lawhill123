@@ -67,9 +67,9 @@
                         </div>
                     </div>
                     <div class="member-info">
-                        <h4>Dr. Erasmo Nyika</h4>
-                        <span>Practice Head, Principal Partner</span>
-                        <span>Taxation, Energy, Mining & Government Relations</span>
+                    <h4><a href="erasmon_details.php" class="text-decoration-none">Dr. Erasmo Nyika</a></h4>
+                        <span style="color: black; font-weight: bold; font-size: 15px;">Practice Head, Principal Partner</span>
+                        <span style="color: black;">Taxation, Energy, Mining & Government Relations</span>
                     </div>
                 </div>
             </div><!-- End Team Member -->
@@ -86,9 +86,9 @@
                         </div>
                     </div>
                     <div class="member-info">
-                        <h4>Dr. Aron Kinunda</h4>
-                        <span>Practice Head, Senior Partner</span>
-                        <span>Real Estate, EPC, Data Protection and FDI</span>
+                    <h4><a href="aron_details.php" class="text-decoration-none">Dr. Aron Kinunda</a></h4>
+                        <span style="color: black; font-weight: bold; font-size: 15px;">Practice Head, Senior Partner</span>
+                        <span style="color: black;">Real Estate, EPC, Data Protection and FDI</span>
                     </div>
                 </div>
             </div><!-- End Team Member -->
@@ -105,9 +105,9 @@
                         </div>
                     </div>
                     <div class="member-info">
-                        <h4>Yohanes Konda</h4>
-                        <span>Practice Head, Senior Partner</span>
-                        <span>Competition and Dispute Resolutions</span>
+                    <h4><a href="yohanes_details.php" class="text-decoration-none">Yohanes Konda</a></h4>
+                        <span style="color: black; font-weight: bold; font-size: 15px;">Practice Head, Senior Partner</span>
+                        <span style="color: black;">Competition and Dispute Resolutions</span>
                     </div>
                 </div>
             </div><!-- End Team Member -->
@@ -314,7 +314,7 @@
                     </div>
                     <div class="member-info">
                         <h4>Michelle Boikhutswane</h4>
-                        <span>ACorporate Affairs Manager</span>
+                        <span>Corporate Affairs Manager</span>
                     </div>
                 </div>
             </div><!-- End Team Member -->
