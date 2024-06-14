@@ -124,9 +124,9 @@
                         </div>
                     </div>
                     <div class="member-info">
-                        <h4>Thompson Mathew Luhanga</h4>
-                        <span>Practice Head, Senior Partner</span>
-                        <span>Telecommunication, Investment, Corporate and Commercial</span>
+                        <h4><a href="thompson_details.php" class="text-decoration-none">Thompson Mathew Luhanga</a></h4>
+                        <span style="color: black; font-weight: bold; font-size: 15px;">Practice Head, Senior Partner</span>
+                        <span style="color: black;">Telecommunication, Investment, Corporate and Commercial</span>
                     </div>
                 </div>
             </div><!-- End Team Member -->
@@ -143,9 +143,9 @@
                         </div>
                     </div>
                     <div class="member-info">
-                        <h4>Chacha Mairo</h4>
-                        <span>Practice Head, Partner</span>
-                        <span>Aviation, Capital Markets & Securities and M&amp;As</span>
+                    <h4><a href="chacha_details.php" class="text-decoration-none">Chacha Mairo</a></h4>
+                    <span style="color: black; font-weight: bold; font-size: 15px;">Practice Head, Partner</span>
+                    <span style="color: black;">Aviation, Capital Markets & Securities and M&amp;As</span>
                     </div>
                 </div>
             </div><!-- End Team Member -->

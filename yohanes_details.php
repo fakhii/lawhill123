@@ -155,7 +155,7 @@
                                         <p>
                                             <ul type="square" style="color: #2e5072;">
                                                 <li>Master of Laws in Taxation (LL.M.), University of Dar es Salaam, Tanzania.</li>
-                                                <li>helor of Laws (LL.B.), University of Dar es Salaam, Tanzania.</li>
+                                                <li>Bachelor of Laws (LL.B.), University of Dar es Salaam, Tanzania.</li>
                                                 <li>Postgraduate Diploma in Legal Practice (PGDLP), the Law School of Tanzania, Dar es Salaam, Tanzania.</li>
                                                 <li>Admitted as an Advocate in Tanzania Mainland.</li>                                                
                                             </ul>
