@@ -169,7 +169,7 @@
           <div class="col-lg-6 text-center">
             <h3>Meet Our Lawyers</h3>
             <p>These are the people who are all at your service, individually and collectively. At LAWHILL we will put together the team bespoke to your needs, in terms of our expertise to suit your peculiar needs. Behind the partners, there are dedicated Associates and Legal Counsels who are well versed with the various aspects of law that befits your needs. We are proud of highly knowledgeable and ethical lawyers. At LAWHILL, you will be served by the following.</p>
-            <a class="cta-btn text-decoration-none" href="team.php">Call To Action</a>
+            <a class="cta-btn text-decoration-none" href="team.php">View Our Lawyer</a>
           </div>
         </div>
 

@@ -145,7 +145,7 @@
                     <div class="member-info">
                     <h4><a href="chacha_details.php" class="text-decoration-none">Chacha Mairo</a></h4>
                     <span style="color: black; font-weight: bold; font-size: 15px;">Practice Head, Partner</span>
-                    <span style="color: black;">Aviation, Capital Markets & Securities and M&amp;As</span>
+                    <span style="color: black;">Aviation, Capital Markets & Securities and M & As</span>
                     </div>
                 </div>
             </div><!-- End Team Member -->
@@ -162,9 +162,9 @@
                         </div>
                     </div>
                     <div class="member-info">
-                        <h4>Butogwa Eliezer Mbuki</h4>
-                        <span>Practice Head, Partner</span>
-                        <span>Banking and Financial Institutions & Corporate Financing</span>
+                    <h4><a href="butogwa_details.php" class="text-decoration-none">Butogwa Eliezer Mbuki</a></h4>
+                    <span style="color: black; font-weight: bold; font-size: 15px;">Practice Head, Partner</span>
+                    <span style="color: black;">Banking and Financial Institutions & Corporate Financing</span>
                     </div>
                 </div>
             </div><!-- End Team Member -->
@@ -181,9 +181,9 @@
                         </div>
                     </div>
                     <div class="member-info">
-                        <h4>Bedda Kapinga</h4>
-                        <span>Associate</span>
-                        <span>Dispute Resolution, Corporate & Commercial Law</span>
+                    <h4><a href="bedda_details.php" class="text-decoration-none">Bedda Kapinga</a></h4>
+                    <span style="color: black; font-weight: bold; font-size: 15px;">Associate</span>
+                    <span style="color: black;">Dispute Resolution, Corporate & Commercial Law</span>
                     </div>
                 </div>
             </div><!-- End Team Member -->
@@ -200,9 +200,9 @@
                         </div>
                     </div>
                     <div class="member-info">
-                        <h4>Mariam Selemi</h4>
-                        <span>Legal Counsel</span>
-                        <span>Corporate & Commercial Law and Intellectual Property</span>
+                    <h4><a href="mariam_details.php" class="text-decoration-none">Mariam Selemi</a></h4>
+                    <span style="color: black; font-weight: bold; font-size: 15px;">Legal Counsel</span>
+                    <span style="color: black;">Corporate & Commercial Law and Intellectual Property</span>
                     </div>
                 </div>
             </div><!-- End Team Member -->
@@ -219,8 +219,9 @@
                         </div>
                     </div>
                     <div class="member-info">
-                        <h4>Catherine Vincent Mhina</h4>
-                        <span>Legal Counsel</span>
+                    <h4><a href="catherine_details.php" class="text-decoration-none">Catherine Vincent Mhina</a></h4>
+                    <span style="color: black; font-weight: bold; font-size: 15px;">Legal Counsel</span>
+                    <span style="color: black;">Banking, Corporate & Commercial</span>
                     </div>
                 </div>
             </div><!-- End Team Member -->
@@ -237,8 +238,10 @@
                         </div>
                     </div>
                     <div class="member-info">
-                        <h4>Godfrey Silvester</h4>
-                        <span>Legal Officer</span>
+                    <h4><a href="godfrey_details.php" class="text-decoration-none">Godfrey Silvester</a></h4>
+                    <span style="color: black; font-weight: bold; font-size: 15px;">Legal Officer</span>
+                    <span style="color: black;">Telecommunication law, Conveyancing, Employment law, Media law, and Investment law
+                    and Procedures.</span>
                     </div>
                 </div>
             </div><!-- End Team Member -->
@@ -255,8 +258,11 @@
                         </div>
                     </div>
                     <div class="member-info">
-                        <h4>Carine Bukene</h4>
-                        <span>Legal Officer</span>
+                    <h4><a href="carine_details.php" class="text-decoration-none">Carine Bukene</a></h4>
+                    <span style="color: black; font-weight: bold; font-size: 15px;">Legal Officer</span>
+                    <span style="color: black;">Tax law, Banking and Finance Law, Capital Markets and Securities Law.
+                         <!-- <p>International Law, Commercial and Corporate Law, Fiscal laws, Property Law, Procedural Law</p> -->
+                    </span>
                     </div>
                 </div>
             </div><!-- End Team Member -->
@@ -273,8 +279,9 @@
                         </div>
                     </div>
                     <div class="member-info">
-                        <h4>Rose Joshua Milimo</h4>
-                        <span>Legal Counsel Trainee</span>
+                    <h4><a href="rose_details.php" class="text-decoration-none">Rose Joshua Milimo</a></h4>
+                    <span style="color: black; font-weight: bold; font-size: 15px;">Legal Counsel Trainee</span>
+                    <span style="color: black;">Tax Law, Data Protection and Dispute Resolution</span>
                     </div>
                 </div>
             </div><!-- End Team Member -->
@@ -291,8 +298,9 @@
                         </div>
                     </div>
                     <div class="member-info">
-                        <h4>Faustine Q. Mbunda</h4>
-                        <span>Legal Counsel Trainee</span>
+                    <h4><a href="faustine_details.php" class="text-decoration-none">Faustine Q. Mbunda</a></h4>
+                    <span style="color: black; font-weight: bold; font-size: 15px;">Legal Counsel Trainee</span>
+                    <span style="color: black;">Dispute Resolution and Tax Law.</span>
                     </div>
                 </div>
             </div><!-- End Team Member -->

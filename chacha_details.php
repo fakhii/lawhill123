@@ -126,7 +126,7 @@
         <div class="jumbotron jumbotron p-5">
             <div class="container">
                 <h3 class="display-4 text-white text-center p-2">Team member - <span class="text-primary">Chacha Mairo</span></h3>
-                <p class="lead text-white text-center"><a href="index.php" class="text-decoration-none text-white">Home</a> / <a href="team.php" class="text-decoration-none text-white">Team</a> / <a href="thompson_details.php" class="text-decoration-none">Chacha Mairo</a></p>
+                <p class="lead text-white text-center"><a href="index.php" class="text-decoration-none text-white">Home</a> / <a href="team.php" class="text-decoration-none text-white">Team</a> / <a href="chacha_details.php" class="text-decoration-none">Chacha Mairo</a></p>
             </div>
         </div>
     </div>
