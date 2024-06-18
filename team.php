@@ -321,8 +321,8 @@
                         </div>
                     </div>
                     <div class="member-info">
-                        <h4>Michelle Boikhutswane</h4>
-                        <span>Corporate Affairs Manager</span>
+                    <h4><a href="michelle_details.php" class="text-decoration-none">Michelle Boikhutswane</a></h4>
+                    <span style="color: black; font-weight: bold; font-size: 15px;">Corporate Affairs Manager</span>
                     </div>
                 </div>
             </div><!-- End Team Member -->
@@ -339,8 +339,8 @@
                         </div>
                     </div>
                     <div class="member-info">
-                        <h4>Rahma Semkiwa</h4>
-                        <span>Accountant</span>
+                    <h4><a href="rahma_details.php" class="text-decoration-none">Rahma Semkiwa</a></h4>
+                    <span style="color: black; font-weight: bold; font-size: 15px;">Accountant</span>
                     </div>
                 </div>
             </div><!-- End Team Member -->
@@ -357,8 +357,8 @@
                         </div>
                     </div>
                     <div class="member-info">
-                        <h4>Martha Emilian Komba</h4>
-                        <span>Registry officer</span>
+                    <h4><a href="martha_details.php" class="text-decoration-none">Martha Emilian Komba</a></h4>
+                    <span style="color: black; font-weight: bold; font-size: 15px;">Registry officer</span>
                     </div>
                 </div>
             </div><!-- End Team Member -->
@@ -393,8 +393,8 @@
                         </div>
                     </div>
                     <div class="member-info">
-                        <h4>Rehema Ally</h4>
-                        <span>Procurement, transport and logistics, Office and Hospitality</span>
+                    <h4><a href="rehema_details.php" class="text-decoration-none">Rehema Ally</a></h4>
+                    <span style="color: black; font-weight: bold; font-size: 15px;">Procurement, transport and logistics, Office and Hospitality</span>
                     </div>
                 </div>
             </div><!-- End Team Member -->
