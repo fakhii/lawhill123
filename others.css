@@ -27,7 +27,7 @@
   padding: 100px 0;
 }
 .call-to-action {
-  background: linear-gradient(rgba(27, 47, 69, 0.8), rgba(27, 47, 69, 0.8)), url("assets/images/cta-bg.jpg") center center;
+  background: linear-gradient(rgba(27, 47, 69, 0.8), rgba(27, 47, 69, 0.8)), url("assets/images/others/ab.jpeg") center center;
   background-size: cover;
   padding: 100px 0;
 }
@@ -158,7 +158,7 @@
 .hero {
   width: 100%;
   min-height: 100vh;
-  background: url("assets/images/members/a.png") top center;
+  background: url("assets/images/others/ab.jpeg") top center;
   background-size: cover;
   position: relative;
   padding: 120px 0;

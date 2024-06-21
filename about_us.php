@@ -199,9 +199,9 @@
                         </div>
                     </div>
                     <div class="member-info">
-                        <h4>Dr. Erasmo Nyika</h4>
-                        <span>Practice Head, Principal Partner</span>
-                        <span>Taxation, Energy, Mining & Government Relations</span>
+                    <h4><a href="erasmon_details.php" class="text-decoration-none">Dr. Erasmo Nyika</a></h4>
+                        <span style="color: black; font-weight: bold; font-size: 15px;">Practice Head, Principal Partner</span>
+                        <span style="color: black;">Taxation, Energy, Mining & Government Relations</span>
                     </div>
                 </div>
             </div><!-- End Team Member -->
@@ -218,9 +218,9 @@
                         </div>
                     </div>
                     <div class="member-info">
-                        <h4>Dr. Aron Kinunda</h4>
-                        <span>Practice Head, Senior Partner</span>
-                        <span>Real Estate, EPC, Data Protection and FDI</span>
+                    <h4><a href="aron_details.php" class="text-decoration-none">Dr. Aron Kinunda</a></h4>
+                        <span style="color: black; font-weight: bold; font-size: 15px;">Practice Head, Senior Partner</span>
+                        <span style="color: black;">Real Estate, EPC, Data Protection and FDI</span>
                     </div>
                 </div>
             </div><!-- End Team Member -->
@@ -237,9 +237,9 @@
                         </div>
                     </div>
                     <div class="member-info">
-                        <h4>Yohanes Konda</h4>
-                        <span>Practice Head, Senior Partner</span>
-                        <span>Competition and Dispute Resolutions</span>
+                    <h4><a href="yohanes_details.php" class="text-decoration-none">Yohanes Konda</a></h4>
+                        <span style="color: black; font-weight: bold; font-size: 15px;">Practice Head, Senior Partner</span>
+                        <span style="color: black;">Competition and Dispute Resolutions</span>
                     </div>
                 </div>
             </div><!-- End Team Member -->
@@ -256,9 +256,9 @@
                         </div>
                     </div>
                     <div class="member-info">
-                        <h4>Thompson Mathew Luhanga</h4>
-                        <span>Practice Head, Senior Partner</span>
-                        <span>Telecommunication, Investment, Corporate and Commercial</span>
+                        <h4><a href="thompson_details.php" class="text-decoration-none">Thompson Mathew Luhanga</a></h4>
+                        <span style="color: black; font-weight: bold; font-size: 15px;">Practice Head, Senior Partner</span>
+                        <span style="color: black;">Telecommunication, Investment, Corporate and Commercial</span>
                     </div>
                 </div>
             </div><!-- End Team Member -->
@@ -275,9 +275,9 @@
                         </div>
                     </div>
                     <div class="member-info">
-                        <h4>Chacha Mairo</h4>
-                        <span>Practice Head, Partner</span>
-                        <span>Aviation, Capital Markets & Securities and M&amp;As</span>
+                    <h4><a href="chacha_details.php" class="text-decoration-none">Chacha Mairo</a></h4>
+                    <span style="color: black; font-weight: bold; font-size: 15px;">Practice Head, Partner</span>
+                    <span style="color: black;">Aviation, Capital Markets & Securities and M & As</span>
                     </div>
                 </div>
             </div><!-- End Team Member -->
@@ -294,9 +294,9 @@
                         </div>
                     </div>
                     <div class="member-info">
-                        <h4>Butogwa Eliezer Mbuki</h4>
-                        <span>Practice Head, Partner</span>
-                        <span>Banking and Financial Institutions & Corporate Financing</span>
+                    <h4><a href="butogwa_details.php" class="text-decoration-none">Butogwa Eliezer Mbuki</a></h4>
+                    <span style="color: black; font-weight: bold; font-size: 15px;">Practice Head, Partner</span>
+                    <span style="color: black;">Banking and Financial Institutions & Corporate Financing</span>
                     </div>
                 </div>
             </div><!-- End Team Member -->
@@ -308,14 +308,14 @@
                         <div class="social">
                             <a href=""><i class="bi bi-twitter"></i></a>
                             <a href=""><i class="bi bi-facebook"></i></a>
-                            <a href=""><i class="bi bi-instagram"></i></a>
+                            <a href="https://www.instagram.com/bedda_19/"><i class="bi bi-instagram"></i></a>
                             <a href=""><i class="bi bi-linkedin"></i></a>
                         </div>
                     </div>
                     <div class="member-info">
-                        <h4>Bedda Kapinga</h4>
-                        <span>Associate</span>
-                        <span>Dispute Resolution, Corporate & Commercial Law</span>
+                    <h4><a href="bedda_details.php" class="text-decoration-none">Bedda Kapinga</a></h4>
+                    <span style="color: black; font-weight: bold; font-size: 15px;">Associate</span>
+                    <span style="color: black;">Dispute Resolution, Corporate & Commercial Law</span>
                     </div>
                 </div>
             </div><!-- End Team Member -->
@@ -332,9 +332,9 @@
                         </div>
                     </div>
                     <div class="member-info">
-                        <h4>Mariam Selemi</h4>
-                        <span>Legal Counsel</span>
-                        <span>Corporate & Commercial Law and Intellectual Property</span>
+                    <h4><a href="mariam_details.php" class="text-decoration-none">Mariam Selemi</a></h4>
+                    <span style="color: black; font-weight: bold; font-size: 15px;">Legal Counsel</span>
+                    <span style="color: black;">Corporate & Commercial Law and Intellectual Property</span>
                     </div>
                 </div>
             </div><!-- End Team Member -->
