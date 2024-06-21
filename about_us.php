@@ -51,7 +51,7 @@
 
                     <div class="row" data-aos="zoom-in" data-aos-delay="500" data-aos-duration="1000">
                         <div class="col-sm-12 col-md-8 col-lg-5 col-12">
-                            <img src="assets/images/others/abc1.jpg" class="img-fluid card-img-top" width="90">
+                            <img src="assets/images/others/aa.jpg" class="img-fluid card-img-top" width="90">
                         </div>
 
                         <div class="col-sm-12 col-md-8 col-lg-7 col-12">
