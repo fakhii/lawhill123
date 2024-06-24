@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Lawhill</title>
+    <link rel="stylesheet" type="text/css" href="assets/css/main.css">
+    <link rel="stylesheet" type="text/css" href="others.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <?php include_once 'include/links.php'; ?>
+    <link href="assets/swiper/swiper-bundle.min.css" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="assets/images/lawhill_icon.ico">
+</head>
+<!-- <style type="text/css">  
+  .nav-item.active > .nav-link, .nav-item.dropdown.active > .nav-link {
+  border: 2px solid #2e5072;
+  border-radius: 5px;
+}
+#show-lawyers.active, #show-supporting-staff.active {
+    border-bottom: 2px solid #2e5072;
+    padding-bottom: 5px;
+}
+</style> -->
+<body>
+
+<?php include_once 'include/top-social.php'; ?>
+    <?php include_once 'include/header.php'; ?>
+    <div class="container-fluid">
+        <div class="jumbotron jumbotron p-5">
+            <div class="container">
+                <h3 class="display-4 text-white text-center p-2">Our Expertise - <span class="text-primary">Investment and International Trade</span></h3>
+                <p class="lead text-white text-center"><a href="index.php" class="text-decoration-none text-white">Home</a> / <a href="expertise.php" class="text-decoration-none text-white">Our Expertise</a> / <a href="investment.php" class="text-decoration-none">Investment and International Trade</a></p>
+            </div>
+        </div>
+    </div>
+
+    <section class="container">
+        <div class="row">
+                    <div class="my-5 px-4" data-aos="fade-up" data-aos-delay="500" data-aos-duration="1000">
+                        <h5 class="text-center fw-bold" style="color: #2e5072">More about <span class="text-dark">Investment and International Trade</span></h5>
+                        <hr class="w-25 m-auto mt-2">
+                    </div>
+
+                    <div class="row" data-aos="zoom-in" data-aos-delay="500" data-aos-duration="1000">
+                        <div class="col-sm-12 col-md-8 col-lg-5 col-12">
+                            <img src="assets/images/members/inv2.jpg" class="img-fluid card-img-top" width="90">
+                        </div>
+
+                        <div class="col-sm-12 col-md-8 col-lg-7 col-12">
+                            <div class="card">
+                                <div class="card-body">
+                                    <p>We have a high-quality investment and international trade legal team, focused on helping organizations attain their international business goals. The Firm’s services extends beyond the
+                                        leading trade blocks including, SADC, EAC and COMESA, and AGOA and general legal counsel on various areas including, international trade agreements, international investment
+                                        law, international investment arbitration, commercial intelligence and investigation, cross- border trade due diligence, trade remedies, customs regulations, export and import controls,
+                                        government procurement, government relations, international environmental law and international intellectual property law.<br>
+                                        Cross-boarder advice on tariff classification, origin determinations, labelling and format requirements, commodity tax, preferential access, calculations of value for duty, duty
+                                        remission and drawback, refunds, seizures and ascertained forfeitures, duty relief and quotas.<br>
+                                        Our International Trade team regularly counsel companies on investment structuring to ensure that they benefit from robust protections under their contracts and international law. We can
+                                        advise on effective strategies for structuring your investments and businesses to best take advantage of the network of international investment treaties and preferential trade agreements.<br>
+                                        Our highly experienced International Trade lawyers have extensive practical experience in advising Government institutions and private investors and have also made significant
+                                        contributions to the evolving academic discourse on international trade law.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+        </div>
+    </section>
+
+    <section class="footer mt-2" style="background-color: #2e5072">
+        <div class="row">
+            <?php require("include/footer.php"); ?>
+        </div>
+    </section>
+    <script src="assets/swiper/swiper-bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+	<script> AOS.init(); </script>
+    <?php include_once 'include/scripts.php'; ?>
+</body>
+</html>

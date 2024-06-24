@@ -28,8 +28,8 @@
     <div class="container-fluid">
         <div class="jumbotron jumbotron p-5" id="team">
             <div class="container">
-                <h1 class="display-4 text-white text-center p-2">Career</h1>
-                <p class="lead text-white text-center"><a href="index.php" class="text-decoration-none text-white">Home</a> / <a href="career.php" class="text-decoration-none">Career</a></p>
+                <h1 class="display-4 text-white text-center p-2">Careers</h1>
+                <p class="lead text-white text-center"><a href="index.php" class="text-decoration-none text-white">Home</a> / <a href="career.php" class="text-decoration-none">Careers</a></p>
             </div>
         </div>
     </div>
@@ -37,39 +37,36 @@
     <section class="container-fluid team">
         <div class="container" data-aos="fade-up">
             <div class="section-header mt-4">
-                <h4 class="text-center fw-bold" style="color: #2e5072">Career</h4>
+                <h4 class="text-center fw-bold" style="color: #2e5072">Careers</h4>
                 <hr class="w-25 m-auto mt-2">
             </div>
             
         </div>
         <div class="row px-4">
-            <span class="d-flex">
+            <!-- <span class="d-flex">
                 <h6 class="me-5"> 
                     <a href="" id="show-lawyers" class="d-inline-block text-decoration-none" style="color: #2e5072">Careers</a>
                 </h6>
-                <h6> 
-                    <a href="" id="show-supporting-staff" class="d-inline-block text-decoration-none" style="color: #2e5072">How to apply:</a>
-                </h6>
-            </span>
+            </span> -->
 
+        </div><br>
+
+        <div class="container d-flex justify-content-center">
+            <div>
+                <p class="text-start">
+                        As a Premier Tax and Corporate Attorneys – Our principal rallying call, whether you are an experienced lawyer, a judicial clerk, or a law student, if you believe in our principal rallying
+                        call, you are indeed our ideal candidate. We continuously seek to recruit ambitious, committed, enthusiastic and initiative legal minds to our team.<br><br>
+                        The Firm is an equal opportunity employer and devotes significant resources to attract the brightest and finest legal talents.<br><br>
+                        We seek individuals with good interpersonal skills, of sound judgment and technical competence - individuals with ability to master complex problems - identify and isolate the
+                        fundamental issue using the power of reason, have the ability to delegate, motivate and to bring matters to a successful (and satisfying) conclusion.
+                        At the same time, you must enjoy working as a team - co-operating with other team members to accomplish objectives. <br><br>
+                        The Firm seeks to recruit lawyers who are attentive to details, effective in personal time management and confident communicators as well as knowledge and maturity to know when to exercise tacit and discretion.<br><br>
+                            <h5>HOW TO APPLY</h5>
+                        If you possess these qualities, are up to the challenges, please send a resume, demic credentials and cover letter stating practice areas to:<br>
+                        <span><i class="bi bi-envelope" style="font-size: 15px; color: #2e5072;"></i> Email: <a href="mailto:info@lawhill.co.tz" class="d-inline-block text-dark text-decoration-none">info@lawhill.co.tz</a></span><br>
+                </p>
+            </div>
         </div>
-
-        <div class="row gy-4 mt-2" id="our_lawyers">
-        <p class="text-center mt-2">As a Premier Tax and Corporate Attorneys – our principal rallying call, whether you are an experienced lawyer, a judicial clerk, or a law student, if you believe in our principal rallying
-                call, you are indeed our ideal candidate. We continuously seek to recruit ambitious, committed, enthusiastic and initiative legal minds to our team.<br><br>
-                The Firm is an equal opportunity employer and devotes significant resources to attract the brightest and finest legal talents.<br><br>
-                We seek individuals with good interpersonal skills, of sound judgment and technical competence - individuals with ability to master complex problems - identify and isolate the
-                fundamental issue using the power of reason, have the ability to delegate, motivate and to bring matters to a successful (and satisfying) conclusion.
-                At the same time, you must enjoy working as a team - co-operating with other team members to accomplish objectives. <br><br>
-                The Firm seeks to recruit lawyers who are attentive to details, effective in personal time
-                management and confident communicators as well as knowledge and maturity to know when to exercise tacit and discretion.</p>
-        </div>
-
-        <div class="row gy-4 mt-2" id="our_supporting_staffs" style="display: none;">
-        <p class="text-center mt-2">If you possess these qualities, are up to the challenges, please send a resume,
-                academic credentials and cover letter stating practice areas to: info@lawhill.co.tz</p>
-        </div>
-
     </section>
 
     <section class="footer mt-2" style="background-color: #2e5072">

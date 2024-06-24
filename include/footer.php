@@ -33,7 +33,7 @@
             <a href="team.php" class="text-white text-decoration-none">Our People</a>
           </li>
           <li>
-            <a href="" class="text-white text-decoration-none">Careers</a>
+            <a href="career.php" class="text-white text-decoration-none">Careers</a>
           </li>
           <li>
             <a href="contact.php" class="text-white text-decoration-none">Contact us</a>

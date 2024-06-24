@@ -12,13 +12,42 @@
         <li class="nav-item <?= (basename($_SERVER['PHP_SELF']) == 'about_us.php') ? 'active' : ''; ?>">
           <a class="nav-link text-dark" href="about_us.php">About us</a>
         </li>
-        <li class="nav-item <?= (basename($_SERVER['PHP_SELF']) == 'expertise.php') ? 'active' : ''; ?>">
+        <li class="nav-item <?= (basename($_SERVER['PHP_SELF']) == 'expertise.php')
+                                || (basename($_SERVER['PHP_SELF']) == 'oil.php')
+                                || (basename($_SERVER['PHP_SELF']) == 'private.php')
+                                || (basename($_SERVER['PHP_SELF']) == 'project.php')
+                                || (basename($_SERVER['PHP_SELF']) == 'taxation.php')
+                                || (basename($_SERVER['PHP_SELF']) == 'investment.php')
+                                || (basename($_SERVER['PHP_SELF']) == 'employment.php')
+                                || (basename($_SERVER['PHP_SELF']) == 'corporate.php')
+                                || (basename($_SERVER['PHP_SELF']) == 'costruction.php')
+        ? 'active' : ''; ?>">
           <a class="nav-link text-dark" href="expertise.php">Expertise</a>
         </li>
-        <li class="nav-item <?= (basename($_SERVER['PHP_SELF']) == 'team.php') ? 'active' : ''; ?>">
+        <li class="nav-item <?= (basename($_SERVER['PHP_SELF']) == 'team.php')
+                   || (basename($_SERVER['PHP_SELF']) == 'erasmon_details.php')
+                   || (basename($_SERVER['PHP_SELF']) == 'aron_details.php')
+                   || (basename($_SERVER['PHP_SELF']) == 'yohanes_details.php')
+                   || (basename($_SERVER['PHP_SELF']) == 'thompson_details.php')
+                   || (basename($_SERVER['PHP_SELF']) == 'chacha_details.php')
+                   || (basename($_SERVER['PHP_SELF']) == 'butogwa_details.php')
+                   || (basename($_SERVER['PHP_SELF']) == 'bedda_details.php')
+                   || (basename($_SERVER['PHP_SELF']) == 'mariam_details.php')
+                   || (basename($_SERVER['PHP_SELF']) == 'catherine_details.php')
+                   || (basename($_SERVER['PHP_SELF']) == 'godfrey_details.php')
+                   || (basename($_SERVER['PHP_SELF']) == 'carine_details.php')
+                   || (basename($_SERVER['PHP_SELF']) == 'catherine_details.php')
+                   || (basename($_SERVER['PHP_SELF']) == 'rose_details.php')
+                   || (basename($_SERVER['PHP_SELF']) == 'faustine_details.php')
+                   || (basename($_SERVER['PHP_SELF']) == 'michelle_details.php')
+                   || (basename($_SERVER['PHP_SELF']) == 'rahma_details.php')
+                   || (basename($_SERVER['PHP_SELF']) == 'martha_details.php')
+                   || (basename($_SERVER['PHP_SELF']) == 'rehema_details.php')  ? 'active' : ''; ?>">
           <a class="nav-link text-dark" href="team.php">Team</a>
         </li>
-        
+        <li class="nav-item <?= (basename($_SERVER['PHP_SELF']) == 'career.php') ? 'active' : ''; ?>">
+          <a class="nav-link text-dark" href="career.php">Careers</a>
+        </li>
         <li class="nav-item <?= (basename($_SERVER['PHP_SELF']) == 'contact.php') ? 'active' : ''; ?>">
           <a class="nav-link text-dark" href="contact.php">Contact us</a>
         </li>

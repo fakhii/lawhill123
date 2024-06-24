@@ -131,68 +131,6 @@
           </div>
 
         </div>
-
-		<!-- <div class="container-fluid bg-light p-3">
-			 <div class="row">
-			    <div class="col-sm-12 col-md-4 col-lg-3 col-12 mb-2" data-aos="fade-up" data-aos-delay="500" data-aos-duration="1000">
-				    <div class="card mt-2">
-				      <div class="card-body text-center">
-				        <img src="assets/images/team/team-4.jpg" class="img-fluid custom-image" alt="Team member 4">
-				        <h5 class="card-title mt-4">
-				          <a href="#" target="_blank" class="btn btn-white text-white" style="background-color: #2e5072">
-				            <i class="bi bi-eye"></i> Read More
-				          </a>
-				        </h5>
-				      </div>
-				    </div>
-				</div>
-
-				<div class="col-sm-12 col-md-4 col-lg-3 col-12 mb-2" data-aos="zoom-in" data-aos-delay="500" data-aos-duration="1000">
-				    <div class="card mt-2">
-				      <div class="card-body text-center">
-				        <img src="assets/images/team/team-3.jpg" class="img-fluid custom-image" alt="Team member 3">
-				        <h5 class="card-title mt-4">
-				          <a href="#" target="_blank" class="btn btn-white text-white" style="background-color: #2e5072">
-				            <i class="bi bi-eye"></i> Read More
-				          </a>
-				        </h5>
-				      </div>
-				    </div>
-				</div>
-
-				<div class="col-sm-12 col-md-4 col-lg-3 col-12 mb-2" data-aos="fade-left" data-aos-delay="500" data-aos-duration="1000">
-				    <div class="card mt-2">
-				      <div class="card-body text-center">
-				        <img src="assets/images/team/team-2.jpg" class="img-fluid custom-image" alt="Team member 2">
-				        <h5 class="card-title mt-4">
-				          <a href="#" target="_blank" class="btn btn-white text-white" style="background-color: #2e5072">
-				            <i class="bi bi-eye"></i> Read More
-				          </a>
-				        </h5>
-				      </div>
-				    </div>
-				</div> -->
-
-				<!-- <div class="col-sm-12 col-md-4 col-lg-3 col-12 mb-2" data-aos="zoom-out" data-aos-delay="500" data-aos-duration="1000">
-				    <div class="card mt-2">
-				      <div class="card-body text-center">
-				        <img src="assets/images/team/team-1.jpg" class="img-fluid custom-image" alt="Team member 1">
-                <div class="meta">
-                <span class="post-date">4th March 2022</span>
-                <span class="post-author"> / Issued on this 4th day of March 2022</span>
-              </div>
-              <h3 class="post-title">Notice to our Esteemed Clients and General Public on Office Relocation</h3>
-              <p>RELOCATION TO NEW OFFICE PREMISES LAWHILL HOUSE...</p>
-				        <h5 class="card-title mt-4">
-				          <a href="#" target="_blank" class="btn btn-white text-white" style="background-color: #2e5072">
-				            <i class="bi bi-eye"></i> Read More
-				          </a>
-				        </h5>
-				      </div>
-				    </div>
-				  </div>
-				</div>
-		</div> -->
 	</section>
 
 	<section id="features" class="features">
