@@ -117,7 +117,7 @@
                         <div class="col-sm-12 col-md-8 col-lg-7 col-12">
                             <div class="card">
                                 <div class="card-body">
-                                    <p>Godfrey Silvester is a Legal Officer with knowledge, skills, and experience in Telecommunication law, Conveyancing, Employment law, Media law, and Investment law and procedures.
+                                    <p style="text-align: justify;">Godfrey Silvester is a Legal Officer with knowledge, skills, and experience in Telecommunication law, Conveyancing, Employment law, Media law, and Investment law and procedures.
                                         He holds Bachelor of Laws (LL.B) from Mzumbe University, and Postgraduate Diploma in Mass Communication from the University of Dar es Salaam. As an important member of the LAWHILL firm, he is highly contributing in communicating
                                         and attending clients and providing them with legal services in areas of employment and labour relations, telecommunication services licencing, business licencing, and probate and
                                         administration of estates to name a few. He has demonstrated strong communication skills, attention to details, and consistency in
@@ -125,7 +125,7 @@
                                         Also, he is having expertise in legal drafting and translation.
                                     </p><br>
                                         <h4 style="color: #2e5072;">Credentials</h4>
-                                        <p>
+                                        <p style="text-align: justify;">
                                             <ul type="square" style="color: #2e5072;">
                                                 <li>Bachelor of Laws (LL.B.), Mzumbe University, Tanzania.</li>
                                                 <li>Postgraduate Diploma in Mass Communication, University of Dar es Salaam.</li>                                                 

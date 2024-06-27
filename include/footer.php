@@ -8,9 +8,9 @@
 
         <div class="">
           <a href="index.php">
-          <img src="assets/images/newlawhill1.png" class="img-fluid text-center">
+          <img src="assets/images/newlawhill.png" class="img-fluid text-center">
         </a>
-          <p class="text-white">Lawhill is dedicated in offering quality, cost effective and efficient services at the acceptable international standards and has a vision of becoming a global law firm within the foreseeable future. At Lawhill, you will attended to and served by the finest legal minds, highly specialized in their respective areas of practices</p>
+          <p class="text-white" style="text-align: justify;">Lawhill is dedicated in offering quality, cost effective and efficient services at the acceptable international standards and has a vision of becoming a global law firm within the foreseeable future. At Lawhill, you will attended to and served by the finest legal minds, highly specialized in their respective areas of practices</p>
         </div>
       </div>
       <!--Grid column-->

@@ -30,7 +30,7 @@
         <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
       </div>
       <div class="modal-body">
-        <div class="container">
+        <div class="container" style="text-align: justify;">
             <ul type="square" style="color: #2e5072;">
             <li>Corporate And Commercial<br>
                     <span class="text-dark">Advised and led the incorporation and establishment of fibre, tower and data canter
@@ -151,7 +151,7 @@
                         <div class="col-sm-12 col-md-8 col-lg-7 col-12">
                             <div class="card">
                                 <div class="card-body">
-                                    <p>Thompson Luhanga is a Senior Partner and our Head of Telecommunication, Investment,Corporate and Commercial department.
+                                    <p style="text-align: justify;">Thompson Luhanga is a Senior Partner and our Head of Telecommunication, Investment,Corporate and Commercial department.
                                         Thompson’s area of practise includes business set-ups, corporate governance and financing, regulatory compliance and transactional negotiations.
                                         He possesses knowledge in advising on telecommunication licensing, mergers and acquisitions, commercial contract drafting and negotiations, corporate restructuring and
                                         reorganisations and guiding investors through the intricacies of local investment laws and regulations, offering strategic insights to maximize returns while mitigating risks.
@@ -159,7 +159,7 @@
                                         Thompson’s practise extends to other areas including banking and finance, real estate, family law and probate and administration.
                                     </p><br>
                                         <h4 style="color: #2e5072;">Credentials</h4>
-                                        <p>
+                                        <p style="text-align: justify;">
                                             <ul type="square" style="color: #2e5072;">
                                                 <li>Master of Laws in Taxation (LL.M.), University of Dar es Salaam, Tanzania.</li>
                                                 <li>Bachelor of Laws (LL.B.), University of Dar es Salaam, Tanzania.</li>

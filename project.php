@@ -49,7 +49,7 @@
                         <div class="col-sm-12 col-md-8 col-lg-7 col-12">
                             <div class="card">
                                 <div class="card-body">
-                                    <p>We represent organizations and financial institutions in aspects of capital debt markets, capital
+                                    <p style="text-align: justify;">We represent organizations and financial institutions in aspects of capital debt markets, capital
                                         lending, private and public securities, lease finance, project finance and debt fund management
                                         - as borrower's counsels with respect to secured and unsecured credit and term loan facilities.
                                     </p>

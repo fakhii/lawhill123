@@ -49,7 +49,7 @@
                         <div class="col-sm-12 col-md-8 col-lg-7 col-12">
                             <div class="card">
                                 <div class="card-body">
-                                    <p>We have a high-quality investment and international trade legal team, focused on helping organizations attain their international business goals. The Firm’s services extends beyond the
+                                    <p style="text-align: justify;">We have a high-quality investment and international trade legal team, focused on helping organizations attain their international business goals. The Firm’s services extends beyond the
                                         leading trade blocks including, SADC, EAC and COMESA, and AGOA and general legal counsel on various areas including, international trade agreements, international investment
                                         law, international investment arbitration, commercial intelligence and investigation, cross- border trade due diligence, trade remedies, customs regulations, export and import controls,
                                         government procurement, government relations, international environmental law and international intellectual property law.<br>

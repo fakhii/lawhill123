@@ -30,7 +30,7 @@
         <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
       </div>
       <div class="modal-body">
-        <div class="container">
+        <div class="container" style="text-align: justify;">
             <ul type="square" style="color: #2e5072;">
             <li>A: Aviation<br>
                     <span class="text-dark">Lead Partner (as Local Counsel) in the purchase and structuring ownership for registration
@@ -172,7 +172,7 @@
                         <div class="col-sm-12 col-md-8 col-lg-7 col-12">
                             <div class="card">
                                 <div class="card-body">
-                                    <p>Chacha Mairo is a Partner and our Head of Aviation, Capital Markets and M & As practice. Chacha has proven legal and practical experience in financing, leasing, and registration of interests in
+                                    <p style="text-align: justify;">Chacha Mairo is a Partner and our Head of Aviation, Capital Markets and M & As practice. Chacha has proven legal and practical experience in financing, leasing, and registration of interests in
                                         Aircrafts and high value-aviation assets in national and international registries. Chacha is considered a multi-jurisdictional authority in structuring, issuing, listing and the regulation of securities (products
                                         and services such as corporate bonds, green bonds, commercial papers, shares, units e.tc) and strategies of short- and long-term capital mobilization arrangements. Appreciating how sensitive and
                                         rewarding a financial market can be (a crankshaft of Nation’s economy); Chacha advice on continued listing obligations, disclosures, publication, and notifications requirements in connection with listed
@@ -185,7 +185,7 @@
                                         of Artificial Intelligence, the regulation of crypto assets & NFTs and addressing climate change impacts through market mechanisms (carbon taxation, ETS and CBAMs) in Africa.
                                     </p><br>
                                         <h4 style="color: #2e5072;">Credentials</h4>
-                                        <p>
+                                        <p style="text-align: justify;">
                                             <ul type="square" style="color: #2e5072;">
                                                 <li>Master of Laws (LL.M.), University of Dar es Salaam, Tanzania.</li>
                                                 <li>Bachelor of Laws (LL.B. Hons), University of Dar es Salaam, Tanzania.</li>

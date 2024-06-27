@@ -29,7 +29,7 @@
         <h5 class="modal-title" id="exampleModalLabel" style="color: #2e5072;">Yohanes Konda's Experience</h5>
         <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
       </div>
-      <div class="modal-body">
+      <div class="modal-body" style="text-align: justify;">
         <div class="container">
             <ul type="square" style="color: #2e5072;">
                 <li>
@@ -142,7 +142,7 @@
                         <div class="col-sm-12 col-md-8 col-lg-7 col-12">
                             <div class="card">
                                 <div class="card-body">
-                                    <p>Yohanes Konda is a Senior Partner and Head of Competition and Dispute Resolution at LAWHILL.
+                                    <p style="text-align: justify;">Yohanes Konda is a Senior Partner and Head of Competition and Dispute Resolution at LAWHILL.
                                         In this capacity, Konda is involved in several of major competition and dispute resolutions
                                         as a lead partner in all higher courts on disputes ranging from general contract to company law,
                                         tax, banking law, M & A, constructions, intellectual property and other antitrust matters. He has 
@@ -152,7 +152,7 @@
                                         in Tanzania including merger and acquisition and fair practices, cross border transactions and regulatory compliance.
                                     </p><br>
                                         <h4 style="color: #2e5072;">Credentials</h4>
-                                        <p>
+                                        <p style="text-align: justify;">
                                             <ul type="square" style="color: #2e5072;">
                                                 <li>Master of Laws in Taxation (LL.M.), University of Dar es Salaam, Tanzania.</li>
                                                 <li>Bachelor of Laws (LL.B.), University of Dar es Salaam, Tanzania.</li>

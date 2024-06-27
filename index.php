@@ -78,7 +78,7 @@
 
     <div class="row gy-5">
 
-          <div class="col-xl-3 col-md-6" data-aos="fade-up" data-aos-delay="100">
+          <div class="col-xl-3 col-md-6" data-aos="fade-up" data-aos-delay="100" style="text-align: justify;">
             <div class="post-box">
               <div class="post-img"><img src="assets/images/members/19.jpg" class="img-fluid" alt=""></div>
               <div class="meta">
@@ -91,7 +91,7 @@
             </div>
           </div>
 
-          <div class="col-xl-3 col-md-6" data-aos="fade-up" data-aos-delay="200">
+          <div class="col-xl-3 col-md-6" data-aos="fade-up" data-aos-delay="200" style="text-align: justify;">
             <div class="post-box">
               <div class="post-img"><img src="assets/images/members/20.jpg" class="img-fluid" alt=""></div>
               <div class="meta">
@@ -104,7 +104,7 @@
             </div>
           </div>
 
-          <div class="col-xl-3 col-md-6" data-aos="fade-up" data-aos-delay="300">
+          <div class="col-xl-3 col-md-6" data-aos="fade-up" data-aos-delay="300" style="text-align: justify;">
             <div class="post-box">
               <div class="post-img"><img src="assets/images/members/21.jpg" class="img-fluid" alt=""></div>
               <div class="meta">
@@ -117,7 +117,7 @@
             </div>
           </div>
 
-          <div class="col-xl-3 col-md-6" data-aos="fade-up" data-aos-delay="400">
+          <div class="col-xl-3 col-md-6" data-aos="fade-up" data-aos-delay="400" style="text-align: justify;">
             <div class="post-box">
               <div class="post-img"><img src="assets/images/members/22.jpg" class="img-fluid" alt=""></div>
               <div class="meta">

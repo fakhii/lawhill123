@@ -117,13 +117,13 @@
                         <div class="col-sm-12 col-md-8 col-lg-7 col-12">
                             <div class="card">
                                 <div class="card-body">
-                                    <p>Faustine Q. Mbunda is a legal Counsel trainee of the firm at Dispute Resolution and Tax Law. He holds a Bachelor of Laws from Mzumbe University and a Post Graduate Diploma in
+                                    <p style="text-align: justify;">Faustine Q. Mbunda is a legal Counsel trainee of the firm at Dispute Resolution and Tax Law. He holds a Bachelor of Laws from Mzumbe University and a Post Graduate Diploma in
                                         Legal Practice (PGDLP) from the Law School of Tanzania. In 2023, He was admitted as Advocate of the High Court and Courts subordinate thereto.
                                         Faustine is Young, Determined and Hardworking Advocate with an endless desire of Learning and being updated on various aspects of Law. His areas of expertise are Taxation,
                                         Labour Laws, Dispute Resolution, Corporate, Commercial law, Legal Drafting, Insurance, Probate and Administration of Estates, Conveyancing and Advisory.
                                     </p><br>
                                         <h4 style="color: #2e5072;">Credentials</h4>
-                                        <p>
+                                        <p style="text-align: justify;">
                                             <ul type="square" style="color: #2e5072;">
                                                 <li>Bachelor of Laws (LL.B.), Mzumbe University, Tanzania.</li>
                                                 <li>Postgraduate Diploma in Legal Practice (PGDLP), the Law School of Tanzania, Dar es Salaam, Tanzania</li>

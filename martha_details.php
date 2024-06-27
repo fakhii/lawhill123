@@ -116,14 +116,14 @@
                         <div class="col-sm-12 col-md-8 col-lg-7 col-12">
                             <div class="card">
                                 <div class="card-body">
-                                    <p>Martha is a Registry officer of the firm since 2019 when she joined the firm and for that, she
+                                    <p style="text-align: justify;">Martha is a Registry officer of the firm since 2019 when she joined the firm and for that, she
                                         plays a crucial role in maintaining accurate records and facilitating various administrative processes within the firm. Her duties encompass a wide range of tasks, all aimed at ensuring
                                         the smooth operation of the registry system and efficient handling of documents and information. Martha plays a vital role in maintaining organized records, facilitating information retrieval,
                                         ensuring compliance, and providing excellent customer service. Her efficiency is demonstrated through meticulous document management, accurate record-keeping, prompt
                                         information retrieval, proactive customer service, and a commitment to process improvement. By effectively fulfilling these duties, Martha contributes to the overall effectiveness and success of the Firm.
                                     </p><br>
                                         <h4 style="color: #2e5072;">Credentials</h4>
-                                        <p>
+                                        <p style="text-align: justify;">
                                             <ul type="square" style="color: #2e5072;">
                                                 <li>Bachelor of Business Administration and Marketing, Kampala University, Tanzania.</li>
                                                 <li>Diploma in Records Management, Tanzania Public Service College, Tabora.</li>

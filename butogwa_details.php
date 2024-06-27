@@ -30,7 +30,7 @@
         <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
       </div>
       <div class="modal-body">
-        <div class="container">
+        <div class="container" style="text-align: justify;">
             <ul type="square" style="color: #2e5072;">
             <li>A: Corporate Financing, Banking and Financing Arrangements<br>
                     <span class="text-dark">Lead Partner (as Local Counsel) in the corporate financing of a telecommunication company
@@ -142,7 +142,7 @@
                         <div class="col-sm-12 col-md-8 col-lg-7 col-12">
                             <div class="card">
                                 <div class="card-body">
-                                    <p>Butogwa Eliezer Mbuki is a Partner and our Banking and Financial Institutions &amp; Corporate
+                                    <p style="text-align: justify;">Butogwa Eliezer Mbuki is a Partner and our Banking and Financial Institutions &amp; Corporate
                                         Financing practice. Butogwa has diligently undertaken several assignments in relation to drafting financing agreements as well perfection of the finance agreements in several platforms such as with
                                         the registrar for documents, registrar for BRELA as well as the Commissioner for Lands and other respective platforms.
                                         Butogwa has meticulously been of aid to several local and multinational clients in providing tailored advice with regards to corporate structuring as well as corporate financing in ensuring that the clients are well covered both legally and financially.
@@ -151,7 +151,7 @@
                                         taxation, litigation, business law, conveyancing, probate and administration of estates and telecommunication. Butogwa is passionate in undertaking legal aid to clients who are not able to afford legal fees and is of assistance in ensuring that they get access to justice timely.
                                     </p><br>
                                         <h4 style="color: #2e5072;">Credentials</h4>
-                                        <p>
+                                        <p style="text-align: justify;">
                                             <ul type="square" style="color: #2e5072;">
                                                 <li>Master of Laws (LL.M.) Taxation, University of Dar es Salaam, Tanzania.</li>
                                                 <li>Bachelor of Laws (LL.B), University of Dar es Salaam, Tanzania.</li>

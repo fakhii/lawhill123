@@ -49,7 +49,7 @@
                         <div class="col-sm-12 col-md-8 col-lg-7 col-12">
                             <div class="card">
                                 <div class="card-body">
-                                    <p>Key partners of the Firm lead all transactions and remain actively engaged with the client, providing innovative solutions during the registration process, growing, and maintaining
+                                    <p style="text-align: justify;">Key partners of the Firm lead all transactions and remain actively engaged with the client, providing innovative solutions during the registration process, growing, and maintaining
                                         successful businesses. We provide services on a wide range of areas such as public procurement, joint venture investments, private equity investment, shares and assets disposal,
                                         investment under TIC or EPZA areas, mergers and acquisitions, debt collection, and other transaction matters.
                                     </p>

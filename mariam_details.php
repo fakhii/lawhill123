@@ -30,7 +30,7 @@
         <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
       </div>
       <div class="modal-body">
-        <div class="container">
+        <div class="container" style="text-align: justify;">
             <ul type="square" style="color: #2e5072;">
                 <li>RAKGas Group of Companies<br>
                     <span class="text-dark">Providing high profile secretarial services to all the three subsidiaries of RAKGas
@@ -142,7 +142,7 @@
                         <div class="col-sm-12 col-md-8 col-lg-7 col-12">
                             <div class="card">
                                 <div class="card-body">
-                                    <p>Mariam Selemi is a Legal Counsel that adeptly navigates the multifaceted realm of Corporate & Commercial law and Intellectual Property. With a comprehensive skill set and unwavering
+                                    <p style="text-align: justify;">Mariam Selemi is a Legal Counsel that adeptly navigates the multifaceted realm of Corporate & Commercial law and Intellectual Property. With a comprehensive skill set and unwavering
                                         dedication, she diligently fulfills various responsibilities inherent to her role. As a versatile commercial lawyer, Mariam undertakes an array of tasks spanning legal representation before
                                         diverse courts of law, provision of astute legal opinions, and meticulous research to ensure informed decision-making.
                                         Her areas of expertise are expansive, encompassing Corporate & Commercial law, Intellectual Property, Telecommunications, and the intricate processes involved in structuring
@@ -150,7 +150,7 @@
                                         mitigating risks.
                                     </p><br>
                                         <h4 style="color: #2e5072;">Credentials</h4>
-                                        <p>
+                                        <p style="text-align: justify;">
                                             <ul type="square" style="color: #2e5072;">
                                                 <li>Bachelor of Laws (LL.B.), University of Dodoma, Tanzania.</li>
                                                 <li>Postgraduate Diploma in Legal Practice (PGDLP), the Law School of Tanzania, Dar es Salaam, Tanzania.</li>

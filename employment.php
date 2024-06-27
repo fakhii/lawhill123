@@ -49,7 +49,7 @@
                         <div class="col-sm-12 col-md-8 col-lg-7 col-12">
                             <div class="card">
                                 <div class="card-body">
-                                    <p>LAWHILL handles employment, labour and immigration cases having accumulated extensive experience and knowledge of Tanzania’s employment and labour laws. The Firm serves any
+                                    <p style="text-align: justify;">LAWHILL handles employment, labour and immigration cases having accumulated extensive experience and knowledge of Tanzania’s employment and labour laws. The Firm serves any
                                         industry and in connection with all aspects related to recruitment, immigration, employment contracts, employment taxes, human resource manuals, managing discipline, termination of
                                         employment, collective bargaining and agreements, restructuring and retrenchments, employment benefits; occupational health and safety (OHS), strikes and lock-outs, and dispute
                                         resolution. The Firm represents clients in mediation and/or arbitration before the Commission for Mediation and Arbitration (CMA), the High Court of Tanzania (Labour Division), and the

@@ -49,7 +49,7 @@
                         <div class="col-sm-12 col-md-8 col-lg-7 col-12">
                             <div class="card">
                                 <div class="card-body">
-                                    <p>With a highly skilled and unassailable tax team, LAWHILL tax department provides top-notch legal services on a wide range of tax issues to multinational corporations, partnerships, family
+                                    <p style="text-align: justify;">With a highly skilled and unassailable tax team, LAWHILL tax department provides top-notch legal services on a wide range of tax issues to multinational corporations, partnerships, family
                                         businesses, non-profit institutions, foreign missions as well as the government of Tanzania.<br>
                                         Areas of work include tax litigation, tax planning, corporate investment, contracts, and
                                         conveyancing. Vast practical experience accumulated includes; litigation both before the High Court of Tanzania and the Court of Appeal of Tanzania, representing clients before the

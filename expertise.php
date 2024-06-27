@@ -30,7 +30,7 @@
     </div>
 
     <!-- ======= Our Services Section ======= -->
-    <section id="services-list" class="services-list">
+    <!-- <section id="services-list" class="services-list">
       <div class="container" data-aos="fade-up">
 
         <div class="section-header">
@@ -48,60 +48,61 @@
               <h4 class="title"><a href="#" class="stretched-link">Energy</a></h4>
               <p class="description">Lawhill provides advice on the entire lifecycle of energy sector, from contracting, consenting and planning process, through to construction, financing, operation, maintenance and ultimately their refinancing or sale. </p>
             </div>
-          </div>
+          </div> -->
           <!-- End Service Item -->
 
-          <div class="col-lg-4 col-md-6 service-item d-flex" data-aos="fade-up" data-aos-delay="200">
+          <!-- <div class="col-lg-4 col-md-6 service-item d-flex" data-aos="fade-up" data-aos-delay="200">
             <div class="icon flex-shrink-0"><i class="bi bi-card-checklist" style="color: #15a04a;"></i></div>
             <div>
               <h4 class="title"><a href="#" class="stretched-link">Infrastructure and Transport</a></h4>
               <p class="description">At Lawhill, we advise the full spectrum of participants from governments and public authorities, bidding consortia, special projects vehicles and funders to construction and operation subcontractors.</p>
             </div>
-          </div><!-- End Service Item -->
+          </div>End Service Item -->
 
-          <div class="col-lg-4 col-md-6 service-item d-flex" data-aos="fade-up" data-aos-delay="300">
+          <!-- <div class="col-lg-4 col-md-6 service-item d-flex" data-aos="fade-up" data-aos-delay="300">
             <div class="icon flex-shrink-0"><i class="bi bi-bar-chart" style="color: #d90769;"></i></div>
             <div>
               <h4 class="title"><a href="#" class="stretched-link">Financial Services</a></h4>
               <p class="description"> At Lawhill, we help clients across the financial services sector achieve their strategic and commercial goals while managing legal and regulatory risks. We actively advise our clients in the finance sector on their tax affairs and are handling a number of complex tax disputes peculiar to the banking sector.</p>
             </div>
-          </div><!-- End Service Item -->
+          </div>End Service Item -->
 
-          <div class="col-lg-4 col-md-6 service-item d-flex" data-aos="fade-up" data-aos-delay="400">
+          <!-- <div class="col-lg-4 col-md-6 service-item d-flex" data-aos="fade-up" data-aos-delay="400">
             <div class="icon flex-shrink-0"><i class="bi bi-binoculars" style="color: #15bfbc;"></i></div>
             <div>
               <h4 class="title"><a href="#" class="stretched-link">Hotels and Leisure</a></h4>
               <p class="description">Partners at Lawhill tax department has acted for hotels in their tax disputes and has provided expert advice on how investors in the hotel industry are able to benefit from the various tax incentives offered by the government.</p>
             </div>
-          </div><!-- End Service Item -->
+          </div>End Service Item -->
 
-          <div class="col-lg-4 col-md-6 service-item d-flex" data-aos="fade-up" data-aos-delay="500">
+          <!-- <div class="col-lg-4 col-md-6 service-item d-flex" data-aos="fade-up" data-aos-delay="500">
             <div class="icon flex-shrink-0"><i class="bi bi-brightness-high" style="color: #f5cf13;"></i></div>
             <div>
               <h4 class="title"><a href="#" class="stretched-link">Telecommunication, Media and Technology</a></h4>
               <p class="description">Lawhill Partners specifically had advised telecommunication companies on a number of their tax issues and is handling tax disputes in respect of the three major telecommunication companies in Tanzania. The tax issues involves the taxability of fees on roaming services, interconnection services, international telecommunication services, and call transmission and termination services.</p>
             </div>
-          </div><!-- End Service Item -->
+          </div>End Service Item -->
 
-          <div class="col-lg-4 col-md-6 service-item d-flex" data-aos="fade-up" data-aos-delay="600">
+          <!-- <div class="col-lg-4 col-md-6 service-item d-flex" data-aos="fade-up" data-aos-delay="600">
             <div class="icon flex-shrink-0"><i class="bi bi-calendar4-week" style="color: #1335f5;"></i></div>
             <div>
               <h4 class="title"><a href="#" class="stretched-link">Private Equity</a></h4>
               <p class="description">Lawhill strong industry sector focus gives us a deep understanding of the issues and challenges facing our clients and a real competitive edge. We apply a sector focused approach on deals, combining profound industry expertise with our private equity transactions abilities.</p>
             </div>
-          </div><!-- End Service Item -->
+          </div>End Service Item -->
 
-        </div>
+        <!-- </div>
 
       </div>
-    </section><!-- End Our Services Section -->
+    </section>End Our Services Section -->
 
     <section id="services-cards" class="services-cards p-2">
-      <div class="container" data-aos="fade-up">
+      <div class="container" data-aos="fade-up" style="text-align: justify;">
         <h2 class="text-center mt-5" style="color: #2e5072;">Our Practise Areas</h2>
         <hr class="w-25 m-auto">
-        <p class="text-center fs-6 mt-3">Our team’s agility and business dynamism has enabled the firm provide services in emerging areas and in record time
-          Lawhill & Co. Advocates’ key practice areas and wealth of experiences is on a broad spectrum of innovative taxation, energy law, oil and gas law, mining law and general commercial law. Additionally, in keeping with the dictates of the market – our team’s agility and business dynamism has enabled the firm provide services in emerging areas and in record time. These areas include competition; lease financing; environmental; and telecommunication laws.</p>
+        <p class="text-justify fs-6 mt-3" >LAWHILL key practice areas and wealth of experiences is on a broad spectrum of innovative
+              taxation, energy law, oil and gas law, mining law and general commercial law. Additionally, in keeping with the dictates of the market – our team’s agility and business dynamism has
+              enabled the firm provide services in emerging areas and in record time.</p>
 
         <div class="row bg-light p-4">
             <div class="col-sm-12 col-md-4 col-12 mb-2" data-aos="fade-right" data-aos-delay="500" data-aos-duration="1000">

@@ -49,7 +49,7 @@
                         <div class="col-sm-12 col-md-8 col-lg-7 col-12">
                             <div class="card">
                                 <div class="card-body">
-                                    <p>With vast private public partnership practical work experience, the Firm has vast skills in
+                                    <p style="text-align: justify;">With vast private public partnership practical work experience, the Firm has vast skills in
                                         representing clients in P3 throughout the country. We provide legal advice on structuring; development; construction; financing; procurement; dispute resolution; and taxation issues in
                                         PPPs. The Firm’s Partners have a depth of experience in legislation and in the appropriations process for P3 projects.
                                     </p>

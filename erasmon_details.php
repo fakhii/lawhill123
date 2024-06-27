@@ -29,7 +29,7 @@
         <h5 class="modal-title" id="exampleModalLabel" style="color: #2e5072;">Dr Nyika's Experience</h5>
         <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
       </div>
-      <div class="modal-body">
+      <div class="modal-body" style="text-align: justify;">
         <div class="container">
             <ul type="square" style="color: #2e5072;">
                 <li>JSC Atomredmetzoloto (ARMZ)<br>
@@ -224,7 +224,7 @@
                         <div class="col-sm-12 col-md-8 col-lg-7 col-12">
                             <div class="card">
                                 <div class="card-body">
-                                    <p>Dr. Erasmo Nyika is a Principal Partner and our Head of Taxation, Energy, Mining and Government Relations practice. 
+                                    <p style="text-align: justify;">Dr. Erasmo Nyika is a Principal Partner and our Head of Taxation, Energy, Mining and Government Relations practice. 
                                         Erasmo’s outstanding experience includes the areas of tax laws including corpore income tax;
                                         indirect taxes such as Value Added Tax (VAT) and Excise Duty; Capital Gains Tax (CGT); 
                                         import duties (classification and valuation of imported goods); Transfer Pricing; tax controversies, 

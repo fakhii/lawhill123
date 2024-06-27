@@ -30,7 +30,7 @@
         <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
       </div>
       <div class="modal-body">
-        <div class="container">
+        <div class="container" style="text-align: justify;">
             <ul type="square" style="color: #2e5072;">
                 <li>A. Notable Litigation Assignments<br>
                     <span class="text-dark">National Bank of Commerce Limited:
@@ -131,14 +131,14 @@
                         <div class="col-sm-12 col-md-8 col-lg-7 col-12">
                             <div class="card">
                                 <div class="card-body">
-                                    <p>Bedda Kapinga is an Associate who works under the Departments of Dispute Resolution,
+                                    <p style="text-align: justify;">Bedda Kapinga is an Associate who works under the Departments of Dispute Resolution,
                                         Corporate & Commercial Law. Bedda’s exceptional experience traverse in the practical aspects of Court Dispute Resolution through court litigations and out of court dispute
                                         resolutions ADR pertaining to contracts, insurance, mortgage, land, matrimonial, labour, probate administration of estate and execution of court orders. He possesses un-matched
                                         expertise and skills in Corporate & Commercial law especially on establishment and management of corporate entities. Bedda’s vast experience extends to corporate due diligence, Real Property acquisition, Banking, Intellectual property, Transportation and
                                         International; Trade and Finance.
                                     </p><br>
                                         <h4 style="color: #2e5072;">Credentials</h4>
-                                        <p>
+                                        <p style="text-align: justify;">
                                             <ul type="square" style="color: #2e5072;">
                                                 <li>Bachelor of Laws (LL.B.), University of Dar es Salaam, Tanzania.</li>
                                                 <li>Postgraduate Diploma in Legal Practice (PGDLP), the Law School of Tanzania, Dar es Salaam, Tanzania.</li>

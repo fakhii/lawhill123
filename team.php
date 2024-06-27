@@ -40,7 +40,7 @@
                 <h4 class="text-center fw-bold" style="color: #2e5072">Our Team</h4>
                 <hr class="w-25 m-auto mt-2">
             </div>
-            <p class="text-center mt-2">These are the people who are all at your service, individually and collectively. At Lawhill & Co. Advocates, we will put together the team bespoke to your needs, in terms of our expertise to suit your peculiar needs. Behind the partners, there are dedicated Associates and Legal Counsels who are well versed with the various aspects of law that befits your needs. We are proud of highly knowledgeable and ethical lawyers. At Lawhill & Co. Advocates, you will be served by the following</p>
+            <p class="text-justify mt-2">These are the people who are all at your service, individually and collectively. At Lawhill & Co. Advocates, we will put together the team bespoke to your needs, in terms of our expertise to suit your peculiar needs. Behind the partners, there are dedicated Associates and Legal Counsels who are well versed with the various aspects of law that befits your needs. We are proud of highly knowledgeable and ethical lawyers. At Lawhill & Co. Advocates, you will be served by the following</p>
         </div>
         <div class="row px-4">
             <span class="d-flex">
@@ -340,7 +340,7 @@
                     </div>
                     <div class="member-info">
                     <h4><a href="rahma_details.php" class="text-decoration-none">Rahma Semkiwa</a></h4>
-                    <span style="color: black; font-weight: bold; font-size: 15px;">Accountant</span>
+                    <span style="color: black; font-weight: bold; font-size: 15px;">Finance Manager</span>
                     </div>
                 </div>
             </div><!-- End Team Member -->

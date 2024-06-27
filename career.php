@@ -53,7 +53,7 @@
 
         <div class="container d-flex justify-content-center">
             <div>
-                <p class="text-start">
+                <p style="text-align: justify;">
                         As a Premier Tax and Corporate Attorneys – Our principal rallying call, whether you are an experienced lawyer, a judicial clerk, or a law student, if you believe in our principal rallying
                         call, you are indeed our ideal candidate. We continuously seek to recruit ambitious, committed, enthusiastic and initiative legal minds to our team.<br><br>
                         The Firm is an equal opportunity employer and devotes significant resources to attract the brightest and finest legal talents.<br><br>

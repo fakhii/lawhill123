@@ -49,7 +49,7 @@
                         <div class="col-sm-12 col-md-8 col-lg-7 col-12">
                             <div class="card">
                                 <div class="card-body">
-                                    <p>Lawhill &amp; Co. Advocates manages legal aspects of major construction initiatives, infrastructure projects, as well as providing counsel to developers, architects, insurance
+                                    <p style="text-align: justify;">Lawhill & Co. Advocates manages legal aspects of major construction initiatives, infrastructure projects, as well as providing counsel to developers, architects, insurance
                                         carriers, contractors, and lenders. The Firm provides legal advice on risk allocation strategies, government contracting, negotiation of contract documents, procurement procedures, construction liens,
                                         contract drafting and administration issues, as well as construction litigation, mediation and arbitration.
                                     </p>

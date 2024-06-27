@@ -116,7 +116,7 @@
                         <div class="col-sm-12 col-md-8 col-lg-7 col-12">
                             <div class="card">
                                 <div class="card-body">
-                                    <p>Michelle Boikhutswane is our Corporate Affairs Manager at LAWHILL with international experience in
+                                    <p style="text-align: justify;">Michelle Boikhutswane is our Corporate Affairs Manager at LAWHILL with international experience in
                                         investment & attraction law and creating a one stop service for investors. She is well trained in international compliance law, standards (FCPA, conflict of interest and anti-bribery). She is responsible for ensuring the Firm
                                         structure is in place by identifying, implementing, and benchmarking best practices for the Firm. Michelle has an excellent social personality ensuring existing clients and new clients get golden standard service in the firm.
                                         Michele builds local content for the Firm in different aspects of law focusing more on onboarding investors. Prior to joining the Firm, Michelle worked at Special Economic Zones Authority in Botswana under the legal

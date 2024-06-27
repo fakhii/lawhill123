@@ -116,13 +116,13 @@
                         <div class="col-sm-12 col-md-8 col-lg-7 col-12">
                             <div class="card">
                                 <div class="card-body">
-                                    <p>Rahma is the finance manager of Lawhill with experience in various finance and accounting aspects. She holds bachelor degree in accounting from university of Dar es salaam.
+                                    <p style="text-align: justify;">Rahma is the finance manager of Lawhill with experience in various finance and accounting aspects. She holds bachelor degree in accounting from university of Dar es salaam.
                                         She plays a great role in the firm as she performs data analysis and advise senior managers on profit maximization ideas.
                                         She is responsible for financial planning, cash management, ensuring accounting activities and internal audit comply with financial regulations, managing all accounts transactions, Computing tax and preparing of tax returns,
                                         managing statements of financial position, publishing financial statements and prepare budget forecasts.
                                     </p><br>
                                         <h4 style="color: #2e5072;">Credentials</h4>
-                                        <p>
+                                        <p style="text-align: justify;">
                                             <ul type="square" style="color: #2e5072;">
                                                 <li>Bachelor of Laws (LL.B.), Mzumbe University, Tanzania.</li>
                                                 <li>Postgraduate Diploma in Legal Practice (PGDLP), the Law School of Tanzania, Dar es Salaam, Tanzania</li>

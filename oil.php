@@ -49,7 +49,7 @@
                         <div class="col-sm-12 col-md-8 col-lg-7 col-12">
                             <div class="card">
                                 <div class="card-body">
-                                    <p>With an increasing interest among International Oil Companies (IOCs) in oil and gas exploration and development activities in Tanzania, Lawhill & Co. Advocates provides
+                                    <p style="text-align: justify;">With an increasing interest among International Oil Companies (IOCs) in oil and gas exploration and development activities in Tanzania, Lawhill & Co. Advocates provides
                                         services to companies engaging in the upstream, midstream, and downstream activities at international standards.<br>
                                         We assist clients in negotiating Production Sharing Agreements (PSAs); advising clients on the most beneficial fiscal clauses in PSAs while keeping abreast with our clients’ tax affairs; we also ensure that our clients secure the most favourable deals
                                         that are sustainable and endure the parties’ long-term relationship as well as representing our clients in national and international arbitration.<br>

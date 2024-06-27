@@ -37,7 +37,7 @@
                         <img src="assets/images/newlawhill.png" class="img-fluid card-img-top" width="90">
                     </div>
                     <div class="col-sm-12 col-md-8 col-lg-8 col-12 mb-2">
-                        <p><span style="color: #2e5072">LAWHILL</span> is a fully fledged Tax and Corporate Law Firm based in Dar es Salaam, the Tanzania’s business city. The Firm has been established to cater for the acute needs of multi-jurisdictional clients in various sectors, on a wide range of policy and legal issues. It is a one-stop centre for your corporate and tax services for both, those intending to set up businesses and those with existing business establishments. The Firm is well placed to service regional and international markets leveraging on its well-established contacts with local law firms in various jurisdiction and through collaborating and member firms of Andersen Global.<br><br>
+                        <p style="text-align: justify;"><span style="color: #2e5072">LAWHILL</span> is a fully fledged Tax and Corporate Law Firm based in Dar es Salaam, the Tanzania’s business city. The Firm has been established to cater for the acute needs of multi-jurisdictional clients in various sectors, on a wide range of policy and legal issues. It is a one-stop centre for your corporate and tax services for both, those intending to set up businesses and those with existing business establishments. The Firm is well placed to service regional and international markets leveraging on its well-established contacts with local law firms in various jurisdiction and through collaborating and member firms of Andersen Global.<br><br>
                         The Firm is comprised of reputable and highly ranked and experienced attorneys with vast experiences in their areas of specialization who are dedicated in offering quality, cost effective and efficient services at the acceptable international standards. At LAWHILL, you will be attended to and served by the finest legal minds who are highly specialized in their respective areas of practices. We attract and recruit the finest legal minds, attentive to details and who provides solutions to your troubling issues.<br><br>
                         Our areas of practice covers all aspects of corporate and commercial matters, including but not limited to Taxation; Corporate and Commercial Transactions; Aviation, Employment, Labour and Immigration; Construction Engineering and Infrastructure; Project Financing and Banking; Private Public Partnerships (P3s); Investment and International Trade; Trademarks, Patents and Copyright; Mining; Emerging areas of Oil and Gas, both Regulatory and Fiscal Regimes; Competition Law; Financial and Securities Regulation, Financial Leasing; Environmental Law and Telecommunications Law.</p>
                     </div>                
@@ -51,7 +51,7 @@
 
                     <div class="row" data-aos="zoom-in" data-aos-delay="500" data-aos-duration="1000">
                         <div class="col-sm-12 col-md-8 col-lg-5 col-12">
-                            <img src="assets/images/others/aa.jpg" class="img-fluid card-img-top" width="90">
+                            <img src="assets/images/others/aaa.jpg" class="img-fluid card-img-top" width="90">
                         </div>
 
                         <div class="col-sm-12 col-md-8 col-lg-7 col-12">
@@ -64,7 +64,7 @@
                                     </button>
                                 </h2>
                                 <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne" data-bs-parent="#accordionExample">
-                                    <div class="accordion-body">
+                                    <div class="accordion-body" style="text-align: justify;">
                                         <strong style="color:  #2e5072">The core purpose of an organization </strong><br> 
                                         At Lawhill, we help businesses navigate through the challenging taxation and corporate environment.<br><br>
                                         Our firm is committed to delivering top-notch traditional and non-traditional legal services tailored to clients of all financial abilities.
@@ -80,7 +80,7 @@
                                     </button>
                                 </h2>
                                 <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#accordionExample">
-                                    <div class="accordion-body">
+                                    <div class="accordion-body" style="text-align: justify;">
                                         <strong style="color:  #2e5072">Lawhill </strong><br>
                                         To remain the Premier Tax and Corporate Law Firm in Tanzania with a global reach that provides professional legal services in a timely, cost effective and efficient manner.
                                     </div>
@@ -116,7 +116,7 @@
                                     </button>
                                 </h2>
                                 <div id="collapseFour" class="accordion-collapse collapse" aria-labelledby="headingFour" data-bs-parent="#accordionExample">
-                                    <div class="accordion-body">
+                                    <div class="accordion-body" style="text-align: justify;">
                                         <strong style="color:  #2e5072">Putting Ourselves in Our Client’s Shoes! </strong><br>
                                         Putting ourselves in our clients’ shoes and striving at meeting our clients’ expectation. Our team always strives at exceeding our clients’ expectations by providing accurate, timely and services at international standards.<br>
                                         We take ownership of your legal affairs pertaining to your businesses and in so doing, we indirectly take ownership of your businesses. By putting ourselves in your shoes, we own the process and the output, this gives us a rare opportunity of understanding your needs and strive at ensuring that they are realized in the most cost-effective way.<br>
@@ -132,7 +132,7 @@
                                     </button>
                                 </h2>
                                 <div id="collapseFive" class="accordion-collapse collapse" aria-labelledby="headingFive" data-bs-parent="#accordionExample">
-                                    <div class="accordion-body">
+                                    <div class="accordion-body" style="text-align: justify;">
                                         <strong style="color:  #2e5072">Lawhill </strong><br> 
                                         Dr. Erasmo is tasked with the overall overseeing of the quality of outputs generated by the Firm’s professional and non-professional workforce. In practice, all complex and legal assignments, especially those involving contentious matters, the responsible Partner subjects all correspondences with clients and court documents to a process of quality control before being sent out.<br><br>
                                         As a professional rule, LAWHILL acts on actual or potential conflict of interest in servicing clients. If a possible conflict is likely to arise, it will be up to the Firm, taking account of legal constraints, applicable professional rules and other clients’ interests and wishes, to decide whether it may properly act for both parties, for one only, or for neither of them.
@@ -147,7 +147,7 @@
                                     </button>
                                 </h2>
                                 <div id="collapseSix" class="accordion-collapse collapse" aria-labelledby="headingSix" data-bs-parent="#accordionExample">
-                                    <div class="accordion-body">
+                                    <div class="accordion-body" style="text-align: justify;">
                                         <strong style="color:  #2e5072">Lawhill </strong><br>
                                         Our Attorneys can be reached at short notices and would effectively and efficiently serve clients as required. The Firm periodically updates clients on laws/regulations and recent court decisions affecting their particular industries as part of value addition.<br><br>
                                         Whenever a client feels aggrieved, the Firm’s policy is to urge the client initially raise the matter with the person(s) concerned, and if the client is unwilling to speak to the person(s) concerned - clients can contact the person with overall responsibility for the matter. If the client is still dissatisfied, they can opt to contact the Firm’s Our Client Champion, Dr. Erasmo Nyika. Where the cause of complaint is the Firm’s Our Client Champion, then clients can take up their matter with any of the other partners.<br><br>
@@ -166,9 +166,9 @@
     <section id="call-to-action" class="call-to-action">
       <div class="container" data-aos="fade-up">
         <div class="row justify-content-center">
-          <div class="col-lg-6 text-center">
+          <div class="col-lg-6 text-center" style="text-align: justify;">
             <h3>Meet Our Lawyers</h3>
-            <p>These are the people who are all at your service, individually and collectively. At LAWHILL we will put together the team bespoke to your needs, in terms of our expertise to suit your peculiar needs. Behind the partners, there are dedicated Associates and Legal Counsels who are well versed with the various aspects of law that befits your needs. We are proud of highly knowledgeable and ethical lawyers. At LAWHILL, you will be served by the following.</p>
+            <p style="text-align: justify;">These are the people who are all at your service, individually and collectively. At LAWHILL we will put together the team bespoke to your needs, in terms of our expertise to suit your peculiar needs. Behind the partners, there are dedicated Associates and Legal Counsels who are well versed with the various aspects of law that befits your needs. We are proud of highly knowledgeable and ethical lawyers. At LAWHILL, you will be served by the following.</p>
             <a class="cta-btn text-decoration-none" href="team.php">View Our Lawyer</a>
           </div>
         </div>

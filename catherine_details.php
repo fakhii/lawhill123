@@ -30,7 +30,7 @@
         <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
       </div>
       <div class="modal-body">
-        <div class="container">
+        <div class="container" style="text-align: justify;">
             <ul type="square" style="color: #2e5072;">
                 <li>A. Banking and Financing Arrangements<br>
                     <span class="text-dark">Assisted Commercial Banks in preparing several crucial Mortgage documents for
@@ -117,14 +117,14 @@
                         <div class="col-sm-12 col-md-8 col-lg-7 col-12">
                             <div class="card">
                                 <div class="card-body">
-                                    <p>Catherine Vincent Mhina is a Legal Counsel whose areas of expertise are Banking and Corporate & Commercial Law. Throughout her career she has managed to provide
+                                    <p style="text-align: justify;">Catherine Vincent Mhina is a Legal Counsel whose areas of expertise are Banking and Corporate & Commercial Law. Throughout her career she has managed to provide
                                         comprehensive legal advice and strategic guidance to corporate clients on matters including regulatory compliances, corporate governance, intellectual property rights. In addition, she
                                         has been structuring complex financing arrangements and perfection of several financing agreements. She has also proven to have experience in matters of Law related to Matrimonial, 
                                         Labour, Mergers & Acquisitions and Court litigation. In addition to her professional pursuits, she is also actively involved in various legal associations and community initiatives sharing
                                         her expertise and giving back to the Legal Profession.
                                     </p><br>
                                         <h4 style="color: #2e5072;">Credentials</h4>
-                                        <p>
+                                        <p style="text-align: justify;">
                                             <ul type="square" style="color: #2e5072;">
                                                 <li>Bachelor of Laws (LL.B.), Tumaini University Dar es Salaam, Tanzania.</li>
                                                 <li>Postgraduate Diploma in Legal Practice (PGDLP), the Law School of Tanzania, Dar es Salaam, Tanzania.</li>

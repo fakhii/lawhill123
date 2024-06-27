@@ -117,7 +117,7 @@
                         <div class="col-sm-12 col-md-8 col-lg-7 col-12">
                             <div class="card">
                                 <div class="card-body">
-                                    <p>Rose Joshua Milimo is a Legal Counsel Trainee at Tax Law, Data Protection and Dispute Resolution departments. She holds a Bachelor of Laws from the University of Dar es Salaam
+                                    <p style="text-align: justify;">Rose Joshua Milimo is a Legal Counsel Trainee at Tax Law, Data Protection and Dispute Resolution departments. She holds a Bachelor of Laws from the University of Dar es Salaam
                                         and a Postgraduate Diploma in Legal Practice from the Law School of Tanzania. In 2023, Rose was admitted to the bar as an advocate of the High Court and Courts Subordinate
                                         thereto, marking a significant milestone in her career. As a valued member of the Lawhill team, Rose is a dedicated Legal Professional with a
                                         strong passion for delivering exceptional legal services to clients. Known for her strong work ethic and attention to detail, she assists the Firm with a variety of
@@ -125,7 +125,7 @@
                                         mere legal practice, she aims to contribute meaningfully to the legal profession and society at large.
                                     </p><br>
                                         <h4 style="color: #2e5072;">Credentials</h4>
-                                        <p>
+                                        <p style="text-align: justify;">
                                             <ul type="square" style="color: #2e5072;">
                                                 <li>Bachelor of Laws (LL.B.), University of Dar es Salaam, Tanzania.</li>
                                                 <li>Postgraduate Diploma in Legal Practice (PGDLP), the Law School of Tanzania, Dar es Salaam, Tanzania.</li>

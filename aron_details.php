@@ -30,7 +30,7 @@
         <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
       </div>
       <div class="modal-body">
-        <div class="container">
+        <div class="container" style="text-align: justify;">
             <ul type="square" style="color: #2e5072;">
                 <li>JSC Atomredmetzoloto (ARMZ)<br>
                     <span class="text-dark">Successfully advised and represented ARMZ, a uranium exploration 
@@ -224,13 +224,13 @@
                         <div class="col-sm-12 col-md-8 col-lg-7 col-12">
                             <div class="card">
                                 <div class="card-body">
-                                    <p>Dr. Aron Kinunda is a Senior Partner and our Head of Real Estate, EPC, Data Protection and FDI practice.
+                                    <p style="text-align: justify;">Dr. Aron Kinunda is a Senior Partner and our Head of Real Estate, EPC, Data Protection and FDI practice.
                                         His areas of practice include mortgage perfection, real estate, EPC, loan syndication and data protection
                                         and other related transactions. He possesses knowledge and skills in land transactions, mortgages, EPC contracts,
                                         data protection, investments, and foreign direct investments. He also has experience in mortgage financing,
                                         corporate governance, and corporate financing.</p><br>
                                         <h4 style="color: #2e5072;">Credentials</h4>
-                                        <p>
+                                        <p style="text-align: justify;">
                                             <ul type="square" style="color: #2e5072;">
                                                 <li>Doctor of Philosophy in Laws (Ph.D.), University of Dar es Salaam, Tanzania.</li>
                                                 <li>Master of Laws (LL.M.), University of Dar es Salaam, Tanzania.</li>

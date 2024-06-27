@@ -116,11 +116,11 @@
                         <div class="col-sm-12 col-md-8 col-lg-7 col-12">
                             <div class="card">
                                 <div class="card-body">
-                                    <p>Miss Rehema Ally, is in charge of above position at the firm since 2019, her high communication skills, warm, hospitality, charisma is the key to interacting with colleagues,
+                                    <p style="text-align: justify;">Miss Rehema Ally, is in charge of above position at the firm since 2019, her high communication skills, warm, hospitality, charisma is the key to interacting with colleagues,
                                         clients and all visitors who approach the office during hours and through the phone. She is reliable and enthusiastic with experience in client engagement, skilled in problem solving.
                                         Known for remaining poised and calm in busy environments, results driven with solid administrative skills.
                                     </p>
-                                    <ul type="square">
+                                    <ul type="square" style="text-align: justify;">
                                                 <li>Best at handling procurement and logistics of firm supplies.</li>
                                                 <li>Performing daily task such as data entry, inventory management and mail handling.</li>
                                                 <li>Receiving and service of different documents coming to and from the office in a professional and timely manner.</li>
@@ -129,7 +129,7 @@
                                                 <li>Miss Rehema is the best in interacting with her fellow colleagues (Team Work).</li>                                                
                                             </ul>
                                         <h4 style="color: #2e5072;">Credentials</h4>
-                                        <p>
+                                        <p style="text-align: justify;">
                                             <ul type="square" style="color: #2e5072;">
                                                 <li>Bachelor of Business Administration on Marketing, The Open university of Tanzania.</li>
                                                 <li>International Diploma in logistics and Transport, Chartered Institute of Logistics and Transport collaborating with Nation Institute Of Transport.</li>
