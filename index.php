@@ -3,7 +3,7 @@
 <head>
 	<meta charset="utf-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<title>Lawhill</title>
+	<title>LAWHILL</title>
 	<link rel="stylesheet" type="text/css" href="assets/css/main.css">
 	<?php include_once 'include/links.php'; ?>
   <link rel="stylesheet" type="text/css" href="others.css">
@@ -86,7 +86,7 @@
                 <span class="post-author"> / Issued on this 4th day of March 2022</span>
               </div>
               <h6 class="post-title">Notice to our Esteemed Clients and General Public on Office Relocation</h6>
-              <p class="text-sm-start fs-6">Relocation To New Office Premises Lawhill House...</p>
+              <p class="text-sm-start fs-6">Relocation To New Office Premises LLAWHILL House...</p>
               <a href="blog-details.html" class="readmore stretched-link"><span>Read More</span><i class="bi bi-arrow-right"></i></a>
             </div>
           </div>

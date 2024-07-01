@@ -38,7 +38,7 @@
                 <div class="col-md-3 text-center p-3">
                     <i class="bi bi-phone fw-bold" style="color: #2e5072"></i>
                     <h6>Phone Number</h6>
-                    <a href="tel:+255759247118" class="text-decoration-none" style="color: #2e5072">+255759247118 | +255682497475</a>
+                    <a href="tel:+255759247118" class="text-decoration-none" style="color: #2e5072">+255 (0) 222 700 594</a>
                 </div>
 
                 <div class="col-md-3 text-center p-3">
@@ -47,10 +47,12 @@
                     <a href="mailto:info@lawhill.co.tz" class="text-decoration-none" style="color: #2e5072">info@lawhill.co.tz</a>
                 </div>
 
-                <div class="col-md-3 text-center p-3">
+                <div class="col-md-3 text-justify p-3">
                     <i class="bi bi-geo-alt fw-bold" style="color: #2e5072"></i>
                     <h6>Address</h6>
-                    <p style="color: #2e5072">14112 | Regent Estate | Lukuledi Street Plot No. 198 | House No. 12 P. O. Box 105646, Dar es Salaam</p>
+                    <p style="color: #2e5072">14112 | Regent Estate | Mikocheni Lukuledi Street<br>
+                         Plot No. 198 | House No. 12.<br>
+                         P.O.Box 105646, Dar es Salaam.</p>
                 </div>
 
                 <div class="col-md-3 text-center p-3">

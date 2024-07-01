@@ -16,6 +16,10 @@
   border: 2px solid #2e5072;
   border-radius: 5px;
 }
+img {
+  -webkit-filter: grayscale(100%); /* Safari 6.0 - 9.0 */
+  filter: grayscale(100%);
+}
 </style>
 <body>
 	<?php include_once 'include/top-social.php'; ?>
@@ -122,7 +126,7 @@
                   <div class="card-body">
                     <h5 class="card-title">Oil and Gas Law</h5>
                     <p class="card-text">With an increasing interest among International Oil Companies (IOCs) in oil and gas exploration
-                       and development activities in Tanzania, Lawhill & Co. Advocates provides services to companies engaging in the upstream,
+                       and development activities in Tanzania, LAWHILL provides services to companies engaging in the upstream,
                         midstream, and downstream activities...</p>
                     <a href="oil.php" class="btn btn-primary">Read More</a>
                   </div>
@@ -134,7 +138,8 @@
                   <img src="assets/images/members/cor.jpg" class="card-img-top" alt="...">
                   <div class="card-body">
                     <h5 class="card-title">Corporate & Commercial transactions</h5>
-                    <p class="card-text">Key partners of the Firm lead all transactions and remain actively engaged with the client, providing innovative solutions during the registration process, growing, and maintaining successful businesses. We provide services on a wide range of areas..</p>
+                    <p class="card-text">Key partners of the Firm lead all transactions and remain actively engaged with the client, providing innovative solutions during the registration process,
+                       growing, and maintaining successful businesses. We provide services on a wide range of areas..</p>
                     <a href="corporate.php" class="btn btn-primary">Read More</a>
                   </div>
                 </div>
@@ -157,7 +162,7 @@
                   <img src="assets/images/members/cons.jpeg" class="card-img-top" alt="...">
                   <div class="card-body">
                     <h5 class="card-title">Construction Engineering and Infrastructure</h5>
-                    <p class="card-text">Lawhill & Co. Advocates manages legal aspects of major construction initiatives, infrastructure projects, as well as providing counsel to developers, architects, insurance carriers, contractors, and lenders.</p>
+                    <p class="card-text">LAWHILL manages legal aspects of major construction initiatives, infrastructure projects, as well as providing counsel to developers, architects, insurance carriers, contractors, and lenders.</p>
                     <a href="costruction.php" class="btn btn-primary">Read More</a>
                   </div>
                 </div>
@@ -168,7 +173,7 @@
                   <img src="assets/images/members/inv2.jpg" class="card-img-top" alt="...">
                   <div class="card-body">
                     <h5 class="card-title">Investment and International Trade</h5>
-                    <p class="card-text">Lawhill & Co. Advocates has a high-quality investment and international trade legal team, focused on helping organizations attain their
+                    <p class="card-text">LAWHILL has a high-quality investment and international trade legal team, focused on helping organizations attain their
                        international business goals. The Firm’s services extends beyond the leading trade blocks including,
                         SADC, EAC...</p>
                     <a href="investment.php" class="btn btn-primary">Read More</a>
@@ -181,7 +186,7 @@
                   <img src="assets/images/members/proj.png" class="card-img-top" alt="...">
                   <div class="card-body">
                     <h5 class="card-title">Project Finance and Banking</h5>
-                    <p class="card-text">Lawhill & Co. Advocates represents organizations and financial institutions in aspects of capital debt markets,
+                    <p class="card-text">LAWHILL represents organizations and financial institutions in aspects of capital debt markets,
                        capital lending, private and public securities, lease finance, project finance and debt fund management - as borrower's counsels
                         with respect to secured and unsecured credit...</p>
                     <a href="project.php" class="btn btn-primary">Read More</a>
@@ -194,7 +199,7 @@
                   <img src="assets/images/members/ppp.jpg" class="card-img-top" alt="...">
                   <div class="card-body">
                     <h5 class="card-title">Private Public Partnership (P3s)</h5>
-                    <p class="card-text">Lawhill & Co. Advocates provides legal advice on structuring; development; construction; financing; procurement; dispute resolution;
+                    <p class="card-text">LAWHILL provides legal advice on structuring; development; construction; financing; procurement; dispute resolution;
                        and taxation issues in PPPs. The Firm’s Partners have depth of experience in legislation and in the appropriations process for P3 projects.</p>
                     <a href="private.php" class="btn btn-primary">Read More</a>
                   </div>
@@ -251,7 +256,7 @@
                 </div>
             </div>
 
-            <div class="col-sm-12 col-md-4 col-12 mb-2" data-aos="fade-left" data-aos-delay="500" data-aos-duration="1000">
+            <div class="col-sm-12 col-md-4 col-12 mb-2" data-aos="fade-right" data-aos-delay="500" data-aos-duration="1000">
                 <div class="card" style="width: 22rem;">
                   <img src="assets/images/others/ins.jpg" class="card-img-top" alt="...">
                   <div class="card-body">
@@ -265,7 +270,7 @@
                 </div>
             </div>
 
-            <div class="col-sm-12 col-md-4 col-12 mb-2" data-aos="fade-left" data-aos-delay="500" data-aos-duration="1000">
+            <div class="col-sm-12 col-md-4 col-12 mb-2" data-aos="fade-in" data-aos-delay="500" data-aos-duration="1000">
                 <div class="card" style="width: 22rem;">
                   <img src="assets/images/others/cap.jpg" class="card-img-top" alt="...">
                   <div class="card-body">
@@ -291,7 +296,7 @@
                 </div>
             </div>
 
-            <div class="col-sm-12 col-md-4 col-12 mb-2" data-aos="fade-left" data-aos-delay="500" data-aos-duration="1000">
+            <div class="col-sm-12 col-md-4 col-12 mb-2" data-aos="fade-right" data-aos-delay="500" data-aos-duration="1000">
                 <div class="card" style="width: 22rem;">
                   <img src="assets/images/others/env1.jpeg" class="card-img-top" alt="...">
                   <div class="card-body">
@@ -304,7 +309,7 @@
                 </div>
             </div>
 
-            <div class="col-sm-12 col-md-4 col-12 mb-2" data-aos="fade-left" data-aos-delay="500" data-aos-duration="1000">
+            <div class="col-sm-12 col-md-4 col-12 mb-2" data-aos="fade-in" data-aos-delay="500" data-aos-duration="1000">
                 <div class="card" style="width: 22rem;">
                   <img src="assets/images/others/tel1.jpg" class="card-img-top" alt="...">
                   <div class="card-body">

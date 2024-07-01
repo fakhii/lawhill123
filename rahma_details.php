@@ -98,7 +98,7 @@
                                     <div class="col ps-2">
                                     <span><i class="bi bi-telephone-fill" style="font-size: 15px; color: #2e5072;"></i> Office - General: <a href="tel:+25522270059" class="d-inline-block text-dark text-decoration-none">+255 (0) 222 700 594</a></span><br>
                                     <span><i class="bi bi-telephone-fill" style="font-size: 15px; color: #2e5072;"></i> Office - Direct: <a href="tel:+255222700591" class="d-inline-block text-dark text-decoration-none">+255 (0) 222 700 591</a></span><br>
-                                    <span><i class="bi bi-telephone-fill" style="font-size: 15px; color: #2e5072;"></i> Mobile: <a href="tel:+255719851763" class="d-inline-block text-dark text-decoration-none">+255 (0) 754 594 145</a></span><br>
+                                    <span><i class="bi bi-telephone-fill" style="font-size: 15px; color: #2e5072;"></i> Mobile: <a href="tel:+255719851763" class="d-inline-block text-dark text-decoration-none">+255 (0) 676 133 448</a></span><br>
                                     </div>
                                 </div>
                                 <div class="address row align-items-center mt-3">
@@ -124,9 +124,7 @@
                                         <h4 style="color: #2e5072;">Credentials</h4>
                                         <p style="text-align: justify;">
                                             <ul type="square" style="color: #2e5072;">
-                                                <li>Bachelor of Laws (LL.B.), Mzumbe University, Tanzania.</li>
-                                                <li>Postgraduate Diploma in Legal Practice (PGDLP), the Law School of Tanzania, Dar es Salaam, Tanzania</li>
-                                                <li>Admitted as an Advocate in Tanzania Mainland.</li>                                                
+                                                <li>Bachelor of commerce In Accounting, University of Dar es salaam, Tanzania</li>                                                
                                             </ul>
                                         </p>
                                         <!-- <button type="button" class="btn btn-dark shadow-none" data-bs-toggle="modal" data-bs-target="#exampleModal" style="background-color: #2e5072;">
