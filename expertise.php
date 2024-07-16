@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Lawhill</title>
+    <title>Lawhill - Expertise</title>
     <link rel="stylesheet" type="text/css" href="assets/css/main.css">
     <link rel="stylesheet" type="text/css" href="others.css">
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
@@ -115,7 +115,7 @@ img {
                   <div class="card-body">
                     <h5 class="card-title">Taxation</h5>
                     <p class="card-text">With a highly skilled and unassailable tax team, LAWHILL tax department provides top-notch legal services on a wide range of tax issues to multinational corporations, partnerships, family businesses, non-profit institutions, foreign missions as well as the government of Tanzania..</p>
-                    <a href="taxation.php" class="btn btn-primary">Read More</a>
+                    <a href="taxation.php" class="btn text-decoration-none" style="background-color: #2e5072; color: white;">Read More</a>
                   </div>
                 </div>
             </div>
@@ -128,7 +128,7 @@ img {
                     <p class="card-text">With an increasing interest among International Oil Companies (IOCs) in oil and gas exploration
                        and development activities in Tanzania, LAWHILL provides services to companies engaging in the upstream,
                         midstream, and downstream activities...</p>
-                    <a href="oil.php" class="btn btn-primary">Read More</a>
+                    <a href="oil.php" class="btn text-decoration-none" style="background-color: #2e5072; color: white;">Read More</a>
                   </div>
                 </div>
             </div>
@@ -140,7 +140,7 @@ img {
                     <h5 class="card-title">Corporate & Commercial transactions</h5>
                     <p class="card-text">Key partners of the Firm lead all transactions and remain actively engaged with the client, providing innovative solutions during the registration process,
                        growing, and maintaining successful businesses. We provide services on a wide range of areas..</p>
-                    <a href="corporate.php" class="btn btn-primary">Read More</a>
+                    <a href="corporate.php" class="btn text-decoration-none" style="background-color: #2e5072; color: white;">Read More</a>
                   </div>
                 </div>
             </div>
@@ -152,7 +152,7 @@ img {
                     <h5 class="card-title">Employment, Labour & Immigration</h5>
                     <p class="card-text">LAWHILL handles employment, labour and immigration cases having accumulated extensive experience and knowledge
                        of Tanzania’s employment and labour laws. The Firm serves any industry and in connection..</p>
-                    <a href="employment.php" class="btn btn-primary">Read More</a>
+                    <a href="employment.php" class="btn text-decoration-none" style="background-color: #2e5072; color: white;">Read More</a>
                   </div>
                 </div>
             </div>
@@ -163,7 +163,7 @@ img {
                   <div class="card-body">
                     <h5 class="card-title">Construction Engineering and Infrastructure</h5>
                     <p class="card-text">LAWHILL manages legal aspects of major construction initiatives, infrastructure projects, as well as providing counsel to developers, architects, insurance carriers, contractors, and lenders.</p>
-                    <a href="costruction.php" class="btn btn-primary">Read More</a>
+                    <a href="costruction.php" class="btn text-decoration-none" style="background-color: #2e5072; color: white;">Read More</a>
                   </div>
                 </div>
             </div>
@@ -176,7 +176,7 @@ img {
                     <p class="card-text">LAWHILL has a high-quality investment and international trade legal team, focused on helping organizations attain their
                        international business goals. The Firm’s services extends beyond the leading trade blocks including,
                         SADC, EAC...</p>
-                    <a href="investment.php" class="btn btn-primary">Read More</a>
+                    <a href="investment.php" class="btn text-decoration-none" style="background-color: #2e5072; color: white;">Read More</a>
                   </div>
                 </div>
             </div>
@@ -189,7 +189,7 @@ img {
                     <p class="card-text">LAWHILL represents organizations and financial institutions in aspects of capital debt markets,
                        capital lending, private and public securities, lease finance, project finance and debt fund management - as borrower's counsels
                         with respect to secured and unsecured credit...</p>
-                    <a href="project.php" class="btn btn-primary">Read More</a>
+                    <a href="project.php" class="btn text-decoration-none" style="background-color: #2e5072; color: white;">Read More</a>
                   </div>
                 </div>
             </div>
@@ -201,7 +201,7 @@ img {
                     <h5 class="card-title">Private Public Partnership (P3s)</h5>
                     <p class="card-text">LAWHILL provides legal advice on structuring; development; construction; financing; procurement; dispute resolution;
                        and taxation issues in PPPs. The Firm’s Partners have depth of experience in legislation and in the appropriations process for P3 projects.</p>
-                    <a href="private.php" class="btn btn-primary">Read More</a>
+                    <a href="private.php" class="btn text-decoration-none" style="background-color: #2e5072; color: white;">Read More</a>
                   </div>
                 </div>
             </div>
@@ -214,7 +214,7 @@ img {
                     <p class="card-text">We provide full-service trademark prosecution and litigation practice. The Firm’s clients come
                         from diverse industries with a wide variety of trademark issues.In addition, the legal team
                         administers international trademark registration programs.</p>
-                    <a href="intellectual.php" class="btn btn-primary">Read More</a>
+                    <a href="intellectual.php" class="btn text-decoration-none" style="background-color: #2e5072; color: white;">Read More</a>
                   </div>
                 </div>
             </div>
@@ -226,7 +226,7 @@ img {
                     <h5 class="card-title">Mining</h5>
                     <p class="card-text">We provide legal services to all aspects of mining explorations activities and related business
                         matters, international deal structure, planning and negotiation, acquisition and disposition of mining assets, confidentiality agreements,</p>
-                    <a href="#" class="btn btn-primary">Read More</a>
+                    <a href="#" class="btn text-decoration-none" style="background-color: #2e5072; color: white;">Read More</a>
                   </div>
                 </div>
             </div>
@@ -239,7 +239,7 @@ img {
                     <p class="card-text">LAWHILL is reputed in general commercial litigation areas, both locally and internationally -
                         having amassed vast experience in a wide range of civil and criminal litigation, including
                         actions involving banking, securities, healthcare...</p>
-                    <a href="#" class="btn btn-primary">Read More</a>
+                    <a href="#" class="btn text-decoration-none" style="background-color: #2e5072; color: white;">Read More</a>
                   </div>
                 </div>
             </div>
@@ -251,7 +251,7 @@ img {
                     <h5 class="card-title">Competition</h5>
                     <p class="card-text">We advices clients on a broad range of matters relating to potentially anti-competitive
                           agreements and practices, as well as conducting audits on business practices and arrangements..</p>
-                    <a href="#" class="btn btn-primary">Read More</a>
+                    <a href="#" class="btn text-decoration-none" style="background-color: #2e5072; color: white;">Read More</a>
                   </div>
                 </div>
             </div>
@@ -265,7 +265,7 @@ img {
                         business as well as the legal issues that underpin the insurance sector. We offer a full range of
                         legal insurance services, including, commercial dispute resolution, claims, competition,
                         restructuring and litigation...</p>
-                    <a href="#" class="btn btn-primary">Read More</a>
+                    <a href="#" class="btn text-decoration-none" style="background-color: #2e5072; color: white;">Read More</a>
                   </div>
                 </div>
             </div>
@@ -278,7 +278,7 @@ img {
                     <p class="card-text">We are proud and confident in our capital markets practice which covers the full range of
                         capital markets products and incorporates specialists in equity, debt, regulatory capital and
                         equity-linked (convertible and exchangeable) bond issues....</p>
-                    <a href="#" class="btn btn-primary">Read More</a>
+                    <a href="#" class="btn text-decoration-none" style="background-color: #2e5072; color: white;">Read More</a>
                   </div>
                 </div>
             </div>
@@ -291,7 +291,7 @@ img {
                     <p class="card-text">The Firm’s legal team provides innovative finance leasing solutions to banks, lessees, lessors
                         and arranges relation to all types of local and cross-border financing of large and medium
                         assets and projects. We are familiar with all principal finance techniques.....</p>
-                    <a href="#" class="btn btn-primary">Read More</a>
+                    <a href="#" class="btn text-decoration-none" style="background-color: #2e5072; color: white;">Read More</a>
                   </div>
                 </div>
             </div>
@@ -304,7 +304,7 @@ img {
                     <p class="card-text">We provide administrative, civil, and criminal enforcement actions, and defend and prosecute
                           cases, including class action, cost recovery, and other complex litigation. The Firm defends or
                           prosecutes cost recovery claims.....</p>
-                    <a href="#" class="btn btn-primary">Read More</a>
+                    <a href="#" class="btn text-decoration-none" style="background-color: #2e5072; color: white;">Read More</a>
                   </div>
                 </div>
             </div>
@@ -317,7 +317,7 @@ img {
                     <p class="card-text">LAWHILL has in-depth legal experience in representing telecommunication corporations and
                         continuous monitoring the market to keep abreast with the rapid developing of the industry.
                         The Firm has developed useful relations with a variety of industry players......</p>
-                    <a href="#" class="btn btn-primary">Read More</a>
+                    <a href="#" class="btn text-decoration-none" style="background-color: #2e5072; color: white;">Read More</a>
                   </div>
                 </div>
             </div>
@@ -331,7 +331,7 @@ img {
                         processor and data controller of personal data provides advisory to entities on compliances
                         under Tanzanian data protection regime and all issues of personal data handling cross border
                         data transfers.......</p>
-                    <a href="#" class="btn btn-primary">Read More</a>
+                    <a href="#" class="btn text-decoration-none" style="background-color: #2e5072; color: white;">Read More</a>
                   </div>
                 </div>
             </div>

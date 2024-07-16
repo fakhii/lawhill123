@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Lawhill</title>
+    <title>Lawhill - Team</title>
     <link rel="stylesheet" type="text/css" href="assets/css/main.css">
     <link rel="stylesheet" type="text/css" href="others.css">
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
@@ -261,7 +261,7 @@
                     <div class="member-info">
                     <h4><a href="carine_details.php" class="text-decoration-none">Carine Bukene</a></h4>
                     <span style="color: black; font-weight: bold; font-size: 15px;">Legal Officer</span>
-                    <span style="color: black;">Tax law, Banking and Finance Law, Capital Markets and Securities Law.
+                    <span style="color: black;">Taxation and Corporate Law.
                          <!-- <p>International Law, Commercial and Corporate Law, Fiscal laws, Property Law, Procedural Law</p> -->
                     </span>
                     </div>

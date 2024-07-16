@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Lawhill</title>
+    <title>Lawhill - Contact</title>
     <link rel="stylesheet" type="text/css" href="assets/css/main.css">
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
     <?php include_once 'include/links.php'; ?>

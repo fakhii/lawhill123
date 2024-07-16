@@ -1,4 +1,9 @@
-<footer class="bg-body-tertiary text-justify text-lg-start" data-aos="zoom-in" data-aos-delay="500" data-aos-duration="1000">
+<footer class="bg-body-tertiary text-justify text-lg-start footer-section" data-aos="zoom-in" data-aos-delay="500" data-aos-duration="1000">
+<style>
+    .footer-section a:hover {
+      font-weight: bold;
+    }
+  </style>
   <!-- Grid container -->
   <div class="container p-4">
     <!--Grid row-->
@@ -17,7 +22,7 @@
 
       <!--Grid column-->
       <div class="col-lg-3 col-md-6 mb-4 mb-md-0">
-        <h5 class="text-decoration-underline mb-0 text-white">Quick Links</h5><br>
+        <h5 class="mb-0 text-white">Quick Links</h5><br>
 
         <ul class="list-unstyled">
           <li>
@@ -43,7 +48,7 @@
       <!--Grid column-->
  
       <div class="col-lg-2 col-md-6 mb-4 mb-md-0 text-white">
-        <h5 class="text-decoration-underline mb-0">Social Medias</h5><br>
+        <h5 class="mb-0">Social Medias</h5><br>
 
         <ul class="list-unstyled text-white">
           <li>
@@ -59,7 +64,7 @@
       </div>
       <!--Grid column-->
       <div class="col-lg-3 col-md-6 mb-4 mb-md-0">
-        <h5 class="text-decoration-underline mb-0 text-white">Contact Us</h5><br>
+        <h5 class="mb-0 text-white">Contact Us</h5><br>
           <p class="text-white" style="text-align: justify;">
             14112 Regent Estate, Mikocheni Lukuledi Street <br><br>
             Plot No. 198, House No. 12<br><br>

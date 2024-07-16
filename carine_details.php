@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Lawhill</title>
+    <title>Lawhill - Member</title>
     <link rel="stylesheet" type="text/css" href="assets/css/main.css">
     <link rel="stylesheet" type="text/css" href="others.css">
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
@@ -117,17 +117,18 @@
                         <div class="col-sm-12 col-md-8 col-lg-7 col-12">
                             <div class="card">
                                 <div class="card-body">
-                                    <p style="text-align: justify;">Carine is a Legal officer at Lawhill & Co. Advocates providing advisory services to our clients and acts as a firm’s researcher.
-                                         She is a graduate at St. Augustine University of Tanzania School of law with a Bachelor Degree in Law with Honours (LL.B. (Hons), 2018)
-                                         and has also completed her Postgraduate Diploma in Legal Practice at the Law School of Tanzania. Her areas of interest and expertise are Taxation, Commercial law, Intellectual Property and Insurance Law.
-                                        She assists the Firm with a variety of duties including drafting of various documentation and, conducting legal research.
-                                        Carine is an efficient Legal Officer who is very attentive to details and is extremely good in providing and assisting our clients in various issues.
-                                        The Firm sees a great potential in her professional career and has taken interest in her outstanding performance.
-                                         Carine is currently pursuing a Master of Laws in Taxation (LLM. Taxation) at the University of Dar es Salaam.
+                                    <p style="text-align: justify;">Carine is a Legal Counsel at LAWHILL, she provides legal and advisory services to our clients in matters relating to Taxation and Corporate. 
+                                        She is a graduate at the University of Dar es Salaam with a Masters of Laws in Taxation (LL.M 2021), St. Augustine University of Tanzania School of law with a Bachelor Degree in Law (LL.B., 2018) 
+                                        and has also completed her Postgraduate Diploma in Legal Practice at the Law School of Tanzania. 
+                                        Her areas of interest and expertise are Taxation, Commercial law, Intellectual Property and Insurance Law.<br>
+                                        She works hand in hand with the Associate Partners of the Firm with a variety of duties including drafting of various documentation to the courts of law. 
+                                        Carine is an efficient Legal Counsel who is very efficient, attentive, cooperative to the legal team, and is extremely good in providing and assisting our clients in various legal issues.
+                                         The Firm sees a great potential in her professional career and has taken interest in her outstanding performance within the tax and corporate department.
                                     </p><br>
                                         <h4 style="color: #2e5072;">Credentials</h4>
                                         <p style="text-align: justify;">
                                             <ul type="square" style="color: #2e5072;">
+                                                <li>Masters of Laws in Taxation (LL.M 2021), University of Dar es Salaam, Tanzania.</li>
                                                 <li>Bachelor Degree in Law with Honours (LL.B. (Hons)), St. Augustine University Dar es Salaam, Tanzania.</li>
                                                 <li>Postgraduate Diploma in Legal Practice (PGDLP), the Law School of Tanzania, Dar es Salaam, Tanzania.</li>
                                                 <li>Admitted as an Advocate in Tanzania Mainland.</li>                                                 

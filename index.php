@@ -3,7 +3,7 @@
 <head>
 	<meta charset="utf-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<title>LAWHILL</title>
+	<title>Lawhill - Home</title>
 	<link rel="stylesheet" type="text/css" href="assets/css/main.css">
 	<?php include_once 'include/links.php'; ?>
   <link rel="stylesheet" type="text/css" href="others.css">
@@ -75,9 +75,8 @@
 				<hr class="w-25 m-auto">
 			</div>
 		</div>
-
-    <div class="row gy-5">
-
+    <div class="container-fluid">
+      <div class="row  gy-5">
           <div class="col-xl-3 col-md-6" data-aos="fade-up" data-aos-delay="100" style="text-align: justify;">
             <div class="post-box">
               <div class="post-img"><img src="assets/images/members/19.jpg" class="img-fluid" alt=""></div>
@@ -87,10 +86,13 @@
               </div>
               <h6 class="post-title">Notice to our Esteemed Clients and General Public on Office Relocation</h6>
               <p class="text-sm-start fs-6">Relocation To New Office Premises LLAWHILL House...</p>
-              <a href="blog-details.html" class="readmore stretched-link"><span>Read More</span><i class="bi bi-arrow-right"></i></a>
+              <a href="blog-details.html" class="btn text-decoration-none" style="background-color: #2e5072; color: white;">
+                  <span>Read More</span>
+                  <!-- <i class="bi bi-arrow-right"></i> -->
+              </a>
+
             </div>
           </div>
-
           <div class="col-xl-3 col-md-6" data-aos="fade-up" data-aos-delay="200" style="text-align: justify;">
             <div class="post-box">
               <div class="post-img"><img src="assets/images/members/20.jpg" class="img-fluid" alt=""></div>
@@ -100,10 +102,13 @@
               </div>
               <h6 class="post-title">Ranked "Up and Coming" by Chambers and Partners in Global Guide 2022</h6>
               <p class="text-sm-start fs-6">Chambers and Partners is an independent research company operating across 200 jurisdictions delivering detailed rankings and insight into the world's leading lawyers...</p>
-              <a href="blog-details.html" class="readmore stretched-link"><span>Read More</span><i class="bi bi-arrow-right"></i></a>
+              <a href="blog-details.html" class="btn text-decoration-none" style="background-color: #2e5072; color: white;">
+                  <span>Read More</span>
+                  <!-- <i class="bi bi-arrow-right"></i> -->
+              </a>
+
             </div>
           </div>
-
           <div class="col-xl-3 col-md-6" data-aos="fade-up" data-aos-delay="300" style="text-align: justify;">
             <div class="post-box">
               <div class="post-img"><img src="assets/images/members/21.jpg" class="img-fluid" alt=""></div>
@@ -113,10 +118,13 @@
               </div>
               <h6 class="post-title">Tax Decisions: Board’s Jurisdiction Yet in Dilemma!</h6>
               <p class="text-sm-start fs-6">The Court of Appeal nullifies the Board’s and Tribunal’s decisions on grounds that the same had no jurisdiction to entertain an appeal against the Commissioner’s General’s Notice of existence of a tax liability...</p>
-              <a href="blog-details.html" class="readmore stretched-link"><span>Read More</span><i class="bi bi-arrow-right"></i></a>
+              <a href="blog-details.html" class="btn text-decoration-none" style="background-color: #2e5072; color: white;">
+                  <span>Read More</span>
+                  <!-- <i class="bi bi-arrow-right"></i> -->
+              </a>
+
             </div>
           </div>
-
           <div class="col-xl-3 col-md-6" data-aos="fade-up" data-aos-delay="400" style="text-align: justify;">
             <div class="post-box">
               <div class="post-img"><img src="assets/images/members/22.jpg" class="img-fluid" alt=""></div>
@@ -126,11 +134,15 @@
               </div>
               <h6 class="post-title">Legal Brief: Court of Appeal renders a Pro-Investment Decision</h6>
               <p class="text-sm-start fs-6">The Court of Appeal of Tanzania (the Court) has on 7th October 2022 decided against the Taxman in a tax dispute worth TZS 2.2 billion. This was in Civil Appeal No. 370 of 2021 between Commissioner General, Tanzania Revenue Authority and CRJE Estates Limited where the Court: ...</p>
-              <a href="blog-details.html" class="readmore stretched-link"><span>Read More</span><i class="bi bi-arrow-right"></i></a>
+              <a href="blog-details.html" class="btn text-decoration-none" style="background-color: #2e5072; color: white;">
+                  <span>Read More</span>
+                  <!-- <i class="bi bi-arrow-right"></i> -->
+              </a>
+
             </div>
           </div>
-
         </div>
+    </div>
 	</section>
 
 	<section id="features" class="features">
@@ -219,6 +231,26 @@
 	</section>
 	<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
 	<script> AOS.init(); </script>
+  <script>
+    document.addEventListener("DOMContentLoaded", function() {
+  const images = [
+    "assets/images/others/ab.jpeg",
+    "assets/images/others/aa.jpg",
+    "assets/images/others/aaaa.png"
+  ];
+
+  let currentIndex = 0;
+  const heroElement = document.getElementById('hero');
+
+  function changeBackground() {
+    currentIndex = (currentIndex + 1) % images.length;
+    heroElement.style.backgroundImage = `url(${images[currentIndex]})`;
+  }
+
+  setInterval(changeBackground, 2000); // Change image every 2 seconds
+});
+
+  </script>
 	<?php include_once 'include/scripts.php'; ?>
 
 </body>

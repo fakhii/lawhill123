@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>LAWHILL</title>
+    <title>Lawhill - About us</title>
     <link rel="stylesheet" type="text/css" href="assets/css/main.css">
     <link rel="stylesheet" type="text/css" href="others.css">
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
@@ -50,12 +50,37 @@
                     </div>
 
                     <div class="row" data-aos="zoom-in" data-aos-delay="500" data-aos-duration="1000">
-                        <div class="col-sm-12 col-md-8 col-lg-5 col-12">
-                            <img src="assets/images/others/aaa.jpg" class="img-fluid card-img-top" width="90">
+                    <div class="col-sm-12 col-md-8 col-lg-6 col-12">
+                        <div id="imageCarousel" class="carousel slide" data-ride="carousel">
+                            <ol class="carousel-indicators">
+                            <li data-target="#imageCarousel" data-slide-to="0" class="active"></li>
+                            <li data-target="#imageCarousel" data-slide-to="1"></li>
+                            <li data-target="#imageCarousel" data-slide-to="2"></li>
+                            </ol>
+                            <div class="carousel-inner">
+                            <div class="carousel-item active">
+                                <img src="assets/images/others/aaa.jpg" class="d-block w-100" alt="Slide 1">
+                            </div>
+                            <div class="carousel-item">
+                                <img src="assets/images/others/aaa.jpg" class="d-block w-100" alt="Slide 2">
+                            </div>
+                            <div class="carousel-item">
+                                <img src="assets/images/others/aaa.jpg" class="d-block w-100" alt="Slide 3">
+                            </div>
+                            </div>
+                            <a class="carousel-control-prev" href="#imageCarousel" role="button" data-slide="prev">
+                            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                            <span class="sr-only">Previous</span>
+                            </a>
+                            <a class="carousel-control-next" href="#imageCarousel" role="button" data-slide="next">
+                            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                            <span class="sr-only">Next</span>
+                            </a>
                         </div>
+                    </div>
                         
 
-                        <div class="col-sm-12 col-md-8 col-lg-7 col-12">
+                        <div class="col-sm-12 col-md-8 col-lg-6 col-12">
 
                             <div class="accordion" id="accordionExample">
                             <div class="accordion-item">
