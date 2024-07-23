@@ -90,8 +90,8 @@
                                 <div class="address row align-items-center mt-3">
                                     <div class="col ps-2">
                                         <h6 class="mb-1" style="color: #2e5072;"><span class="text-dark">Name:</span> Carine Bukene<br>
-                                        <span class="text-dark">Positio:</span> Legal Officer<br>
-                                        Tax law, Banking and Finance Law, Capital Markets and Securities Law.
+                                        <span class="text-dark">Positio:</span> Legal Counsel<br>
+                                        Tax Law and Contracts.
                                         </h6>
                                     </div>
                                 </div>

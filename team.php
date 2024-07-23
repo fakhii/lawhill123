@@ -87,7 +87,7 @@
                         </div>
                     </div>
                     <div class="member-info">
-                    <h4><a href="aron_details.php" class="text-decoration-none">Dr. Aron Kinunda</a></h4>
+                    <h4><a href="members/aron_details.php" class="text-decoration-none">Dr. Aron Kinunda</a></h4>
                         <span style="color: black; font-weight: bold; font-size: 15px;">Practice Head, Senior Partner</span>
                         <span style="color: black;">Real Estate, EPC, Data Protection and FDI</span>
                     </div>
@@ -206,7 +206,28 @@
                     <span style="color: black;">Corporate & Commercial Law and Intellectual Property</span>
                     </div>
                 </div>
-            </div><!-- End Team Member -->
+                </div><!-- End Team Member -->
+
+                    <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="400">
+                        <div class="team-member">
+                            <div class="member-img">
+                                <img src="assets/images/members/6.png" class="img-fluid" alt="">
+                                <div class="social">
+                                    <a href=""><i class="bi bi-twitter"></i></a>
+                                    <a href=""><i class="bi bi-facebook"></i></a>
+                                    <a href=""><i class="bi bi-instagram"></i></a>
+                                    <a href=""><i class="bi bi-linkedin"></i></a>
+                                </div>
+                            </div>
+                            <div class="member-info">
+                            <h4><a href="carine_details.php" class="text-decoration-none">Carine Bukene</a></h4>
+                            <span style="color: black; font-weight: bold; font-size: 15px;">Legal Counsel.</span>
+                            <span style="color: black;">Tax Law and Contracts.
+                                <!-- <p>International Law, Commercial and Corporate Law, Fiscal laws, Property Law, Procedural Law</p> -->
+                            </span>
+                            </div>
+                        </div>
+                    </div><!-- End Team Member -->
 
             <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="400">
                 <div class="team-member">
@@ -223,47 +244,6 @@
                     <h4><a href="catherine_details.php" class="text-decoration-none">Catherine Vincent Mhina</a></h4>
                     <span style="color: black; font-weight: bold; font-size: 15px;">Legal Counsel</span>
                     <span style="color: black;">Banking, Corporate & Commercial</span>
-                    </div>
-                </div>
-            </div><!-- End Team Member -->
-
-            <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="400">
-                <div class="team-member">
-                    <div class="member-img">
-                        <img src="assets/images/members/i.png" class="img-fluid" alt="">
-                        <div class="social">
-                            <a href=""><i class="bi bi-twitter"></i></a>
-                            <a href=""><i class="bi bi-facebook"></i></a>
-                            <a href=""><i class="bi bi-instagram"></i></a>
-                            <a href=""><i class="bi bi-linkedin"></i></a>
-                        </div>
-                    </div>
-                    <div class="member-info">
-                    <h4><a href="godfrey_details.php" class="text-decoration-none">Godfrey Silvester</a></h4>
-                    <span style="color: black; font-weight: bold; font-size: 15px;">Legal Officer</span>
-                    <span style="color: black;">Telecommunication law, Conveyancing, Employment law, Media law, and Investment law
-                    and Procedures.</span>
-                    </div>
-                </div>
-            </div><!-- End Team Member -->
-
-            <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="400">
-                <div class="team-member">
-                    <div class="member-img">
-                        <img src="assets/images/members/6.png" class="img-fluid" alt="">
-                        <div class="social">
-                            <a href=""><i class="bi bi-twitter"></i></a>
-                            <a href=""><i class="bi bi-facebook"></i></a>
-                            <a href=""><i class="bi bi-instagram"></i></a>
-                            <a href=""><i class="bi bi-linkedin"></i></a>
-                        </div>
-                    </div>
-                    <div class="member-info">
-                    <h4><a href="carine_details.php" class="text-decoration-none">Carine Bukene</a></h4>
-                    <span style="color: black; font-weight: bold; font-size: 15px;">Legal Officer</span>
-                    <span style="color: black;">Taxation and Corporate Law.
-                         <!-- <p>International Law, Commercial and Corporate Law, Fiscal laws, Property Law, Procedural Law</p> -->
-                    </span>
                     </div>
                 </div>
             </div><!-- End Team Member -->
@@ -302,6 +282,26 @@
                     <h4><a href="faustine_details.php" class="text-decoration-none">Faustine Q. Mbunda</a></h4>
                     <span style="color: black; font-weight: bold; font-size: 15px;">Legal Counsel Trainee</span>
                     <span style="color: black;">Dispute Resolution and Tax Law.</span>
+                    </div>
+                </div>
+            </div><!-- End Team Member -->
+
+            <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="400">
+                <div class="team-member">
+                    <div class="member-img">
+                        <img src="assets/images/members/i.png" class="img-fluid" alt="">
+                        <div class="social">
+                            <a href=""><i class="bi bi-twitter"></i></a>
+                            <a href=""><i class="bi bi-facebook"></i></a>
+                            <a href=""><i class="bi bi-instagram"></i></a>
+                            <a href=""><i class="bi bi-linkedin"></i></a>
+                        </div>
+                    </div>
+                    <div class="member-info">
+                    <h4><a href="godfrey_details.php" class="text-decoration-none">Godfrey Silvester</a></h4>
+                    <span style="color: black; font-weight: bold; font-size: 15px;">Legal Officer</span>
+                    <span style="color: black;">Telecommunication law, Conveyancing, Employment law, Media law, and Investment law
+                    and Procedures.</span>
                     </div>
                 </div>
             </div><!-- End Team Member -->
