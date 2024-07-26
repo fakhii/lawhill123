@@ -16,10 +16,10 @@
   border: 2px solid #2e5072;
   border-radius: 5px;
 }
-img {
-  -webkit-filter: grayscale(100%); /* Safari 6.0 - 9.0 */
+/* img {
+  -webkit-filter: grayscale(100%); Safari 6.0 - 9.0
   filter: grayscale(100%);
-}
+} */
 </style>
 <body>
 	<?php include_once 'include/top-social.php'; ?>
