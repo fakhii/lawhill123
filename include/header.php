@@ -45,6 +45,9 @@
                    || (basename($_SERVER['PHP_SELF']) == 'rehema_details.php')  ? 'active' : ''; ?>">
           <a class="nav-link text-dark" href="team.php">Team</a>
         </li>
+        <li class="nav-item <?= (basename($_SERVER['PHP_SELF']) == 'news.php') ? 'active' : ''; ?>">
+          <a class="nav-link text-dark" href="news.php">News & Events</a>
+        </li>
         <li class="nav-item <?= (basename($_SERVER['PHP_SELF']) == 'career.php') ? 'active' : ''; ?>">
           <a class="nav-link text-dark" href="career.php">Careers</a>
         </li>
