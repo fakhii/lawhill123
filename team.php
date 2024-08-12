@@ -35,7 +35,7 @@
         </div>
     </div>
 
-    <section class="container-fluid team">
+    <section class="container team">
         <div class="container" data-aos="fade-up">
             <div class="section-header mt-4">
                 <h4 class="text-center fw-bold" style="color: #2e5072">Our Team</h4>

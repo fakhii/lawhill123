@@ -59,13 +59,13 @@
                             </ol>
                             <div class="carousel-inner">
                             <div class="carousel-item active">
-                                <img src="assets/images/others/aaa.jpg" class="d-block w-100" alt="Slide 1">
+                                <img src="assets/images/others/aaa.jpg" class="d-block w-100" alt="Slide 1" style="height: auto;">
                             </div>
                             <div class="carousel-item">
-                                <img src="assets/images/others/aaa.jpg" class="d-block w-100" alt="Slide 2">
+                                <img src="assets/images/others/aaa.jpg" class="d-block w-100" alt="Slide 2" style="height: auto;">
                             </div>
                             <div class="carousel-item">
-                                <img src="assets/images/others/aaa.jpg" class="d-block w-100" alt="Slide 3">
+                                <img src="assets/images/others/aaa.jpg" class="d-block w-100" alt="Slide 3" style="height: auto;">
                             </div>
                             </div>
                             <a class="carousel-control-prev" href="#imageCarousel" role="button" data-slide="prev">

@@ -5,6 +5,11 @@ if (!isset($_SESSION['email'])) {
 	header("Location: index.php");
 	exit();
 }
+    $email = $_SESSION['email'];
+    $query = "SELECT fullname FROM admin_tbl WHERE email = '$email'";
+    $result = mysqli_query($connection, $query);
+    $row = mysqli_fetch_assoc($result);
+    $fullname = $row['fullname'];
 ?>
 <!DOCTYPE html>
 <html lang="en">
@@ -19,103 +24,47 @@ if (!isset($_SESSION['email'])) {
 </head>
 <body>
     <?php require('include/header.php'); ?>
-    <?php require('include/sidebar.php'); ?>
-
-    <div class="wrapper">
-        <aside id="sidebar">
-            <div class="d-flex">
-                <button id="toggle-btn" type="button">
-                <i class="bi bi-grid"></i>
-                </button>
-                <div class="sidebar-logo">
-                    <a href="#">CodzSword</a>
-                </div>
-            </div>
-            <ul class="sidebar-nav">
-                <li class="sidebar-item">
-                    <a href="profile.php" class="sidebar-link">
-                        <i class="bi bi-person"></i>
-                        <span>Profile</span>
-                    </a>
-                </li>
-                
-                <li class="sidebar-item">
-                    <a href="#" class="sidebar-link">
-                        <i class="bi bi-table"></i>
-                        <span>Task</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#" class="sidebar-link has-dropdown collapsed" data-bs-toggle="collapse" data-bs-target="#auth" aria-expanded="false" aria-controls="auth">
-                        <i class="bi bi-shield-check"></i>
-                        <span>Auth</span>
-                    </a>
-                    <ul id="auth" class="sidebar-dropdown list-unstyled collapse" data-bs-parent="#sidebar">
-                        <li class="sidebar-item">
-                            <a href="#" class="sidebar-link">Login</a>
-                        </li>
-                        <li class="sidebar-item">
-                            <a href="#" class="sidebar-link">Register</a>
-                        </li>
-                    </ul>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#" class="sidebar-link has-dropdown collapsed" data-bs-toggle="collapse" data-bs-target="#multi" aria-expanded="false" aria-controls="multi">
-                        <i class="bi bi-columns"></i>
-                        <span>Multi Level</span>
-                    </a>
-                    <ul id="multi" class="sidebar-dropdown list-unstyled collapse" data-bs-parent="#sidebar">
-                        <li class="sidebar-item">
-                            <a href="#" class="sidebar-link collapsed" data-bs-toggle="collapse" data-bs-target="#multi-two" aria-expanded="false" aria-controls="multi-two">
-                                Two Links
-                            </a>
-                            <ul id="multi-two" class="sidebar-dropdown list-unstyled collapse">
-                                <li class="sidebar-item">
-                                    <a href="#" class="sidebar-link">Link 1</a>
-                                </li>
-                                <li class="sidebar-item">
-                                    <a href="#" class="sidebar-link">Link 2</a>
-                                </li>
-                            </ul>
-                        </li>
-                    </ul>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#" class="sidebar-link">
-                        <i class="bi bi-bell"></i>
-                        <span>Notification</span>
-                    </a>
-                </li>
-                <li class="sidebar-item">
-                    <a href="#" class="sidebar-link">
-                        <i class="bi bi-gear"></i>
-                        <span>Setting</span>
-                    </a>
-                </li>
-            </ul>
-            <div class="sidebar-footer">
-                <a href="#" class="sidebar-link">
-                    <i class="bi bi-box-arrow-left"></i>
-                    <span>Logout</span>
-                </a>
-            </div>
-        </aside>
-        <div class="main p-3">
-            <div class="text-center">
-                <h1>
-                    Sidebar Bootstrap 5
-                </h1>
-            </div>
-        </div>
-    </div>
-    
-    <script>
-        const hamburger = document.querySelector("#toggle-btn");
-
-        hamburger.addEventListener("click",function () {
-            document.querySelector("#sidebar").classList.toggle("expand");
-        });
-    </script>
+    <div class="container mt-5">
+    		<div class="d-flex justify-content-between align-items-center">
+    			<h6 class="mb-0 p-3"><span class="fw-bold">Hello: </span> <?php echo $fullname; ?></h6>
+    			<h6 class="mb-0 p-3"><a href="dashboard.php" class="text-primary text-decoration-none">Dashboard</a></h6>
+			</div>
+	            	<div class="row" data-aos="zoom-in" data-aos-delay="500" data-aos-duration="1000">
+	            		<div class="col-md-4 mb-4">
+	            			<div class="card shadow p-4">
+	            			
+			                <div class="card-body">
+			                    <i class="fs-4 bi bi-book" style="font-size: 2rem; color: blue; "></i> <!-- Bootstrap Icon -->
+			                    <h5 class="card-title d-inline-block ml-2">Articles</h5> <!-- Card Title -->
+			                    <p class="card-text">Number of Articles: 0</p>
+			                    <a href="articles.php" class="card-link text-decoration-none">Manage Articles</a> <!-- Text Link -->
+			                </div>
+	            			</div>
+	            		</div>
+	            		<div class="col-md-4 mb-4">
+	            			<div class="card shadow p-4">
+	            			
+			                <div class="card-body">
+			                    <i class="fs-4 bi-house" style="font-size: 2rem; color: blue; "></i> <!-- Bootstrap Icon -->
+			                    <h5 class="card-title d-inline-block ml-2">News and Events</h5> <!-- Card Title -->
+			                    <p class="card-text">Number of News and Events: 0</p>
+			                    <a href="news_events.php" class="card-link text-decoration-none">Manage News and Events</a> <!-- Text Link -->
+			                </div>
+	            			</div>
+	            		</div>
+	            		<div class="col-md-4 mb-4">
+	            			<div class="card shadow p-4">
+	            			
+			                <div class="card-body">
+			                    <i class="fs-4 bi bi-people" style="font-size: 2rem; color: blue; "></i> <!-- Bootstrap Icon -->
+			                    <h5 class="card-title d-inline-block ml-2">Lecturers</h5> <!-- Card Title -->
+			                    <p class="card-text">Number of Lecturers: 0</p>
+			                    <a href="lecturer.php" class="card-link text-decoration-none">Manage Lecturers</a> <!-- Text Link -->
+			                </div>
+	            			</div>
+	            		</div>
+	            	</div>
+	            </div>
     
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
     <script> AOS.init(); </script>

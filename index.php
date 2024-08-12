@@ -1,3 +1,7 @@
+<?php
+require ("admin_lawhill/include/connection.php");
+?>
+
 <!DOCTYPE html>
 <html>
 <head>
@@ -105,72 +109,48 @@
 				<hr class="w-25 m-auto">
 			</div>
 		</div>
-    <div class="container-fluid">
+    <div class="container">
       <div class="row  gy-5">
-          <div class="col-xl-3 col-md-6" data-aos="fade-up" data-aos-delay="100" style="text-align: justify;">
-            <div class="post-box">
-              <div class="post-img"><img src="assets/images/members/19.jpg" class="img-fluid" alt=""></div>
-              <div class="meta">
-                <span class="post-date">4th March 2022</span>
-                <span class="post-author"> / Issued on this 4th day of March 2022</span>
-              </div>
-              <h6 class="post-title">Notice to our Esteemed Clients and General Public on Office Relocation</h6>
-              <p class="text-sm-start fs-6">Relocation To New Office Premises LLAWHILL House...</p>
-              <a href="blog-details.html" class="btn text-decoration-none" style="background-color: #2e5072; color: white;">
-                  <!-- <span>Read More</span> -->
-                  <!-- <i class="bi bi-arrow-right"></i> -->
-              </a>
+      <?php
+// Database connection
 
-            </div>
-          </div>
-          <div class="col-xl-3 col-md-6" data-aos="fade-up" data-aos-delay="200" style="text-align: justify;">
-            <div class="post-box">
-              <div class="post-img"><img src="assets/images/members/20.jpg" class="img-fluid" alt=""></div>
-              <div class="meta">
-                <span class="post-date">1st March 2022</span>
-                <span class="post-author"> / Issue on 2022</span>
-              </div>
-              <h6 class="post-title">Ranked "Up and Coming" by Chambers and Partners in Global Guide 2022</h6>
-              <p class="text-sm-start fs-6">Chambers and Partners is an independent research company operating across 200 jurisdictions delivering detailed rankings and insight into the world's leading lawyers...</p>
-              <a href="blog-details.html" class="btn text-decoration-none" style="background-color: #2e5072; color: white;">
-                  <span>Read More</span>
-                  <!-- <i class="bi bi-arrow-right"></i> -->
-              </a>
 
-            </div>
-          </div>
-          <div class="col-xl-3 col-md-6" data-aos="fade-up" data-aos-delay="300" style="text-align: justify;">
-            <div class="post-box">
-              <div class="post-img"><img src="assets/images/members/21.jpg" class="img-fluid" alt=""></div>
-              <div class="meta">
-                <span class="post-date">23rd March 2022</span>
-                <span class="post-author"> / Issue No.2 of 2022</span>
-              </div>
-              <h6 class="post-title">Tax Decisions: Board’s Jurisdiction Yet in Dilemma!</h6>
-              <p class="text-sm-start fs-6">The Court of Appeal nullifies the Board’s and Tribunal’s decisions on grounds that the same had no jurisdiction to entertain an appeal against the Commissioner’s General’s Notice of existence of a tax liability...</p>
-              <a href="blog-details.html" class="btn text-decoration-none" style="background-color: #2e5072; color: white;">
-                  <span>Read More</span>
-                  <!-- <i class="bi bi-arrow-right"></i> -->
-              </a>
+// Query to retrieve articles
+$query = "SELECT * FROM article_tbl ORDER BY article_date DESC";
+$result = mysqli_query($connection, $query);
 
-            </div>
-          </div>
-          <div class="col-xl-3 col-md-6" data-aos="fade-up" data-aos-delay="400" style="text-align: justify;">
+// Loop through each article and display it
+if (mysqli_num_rows($result) > 0) {
+    while ($row = mysqli_fetch_assoc($result)) {
+        $article_name = htmlspecialchars($row['article_name']);
+        $article_desc = htmlspecialchars($row['article_desc']);
+        $article_img = htmlspecialchars($row['article_img']);
+        $article_date = htmlspecialchars(date("jS F Y", strtotime($row['article_date'])));
+        $article_id = $row['id']; // Assuming you have an id field for the articles
+        ?>
+        <div class="col-xl-3 col-md-6" data-aos="fade-up" data-aos-delay="100" style="text-align: justify;">
             <div class="post-box">
-              <div class="post-img"><img src="assets/images/members/22.jpg" class="img-fluid" alt=""></div>
-              <div class="meta">
-                <span class="post-date">7th October 2022</span>
-                <span class="post-author"> / Issue No 11 of 2022.</span>
-              </div>
-              <h6 class="post-title">Legal Brief: Court of Appeal renders a Pro-Investment Decision</h6>
-              <p class="text-sm-start fs-6">The Court of Appeal of Tanzania (the Court) has on 7th October 2022 decided against the Taxman in a tax dispute worth TZS 2.2 billion. This was in Civil Appeal No. 370 of 2021 between Commissioner General, Tanzania Revenue Authority and CRJE Estates Limited where the Court: ...</p>
-              <a href="blog-details.html" class="btn text-decoration-none" style="background-color: #2e5072; color: white;">
-                  <span>Read More</span>
-                  <!-- <i class="bi bi-arrow-right"></i> -->
-              </a>
-
+                <div class="post-img">
+                  <?php echo '<img src="admin_lawhill/assets/images/articleimg/' . htmlspecialchars($row['article_img']) . '" class="img-fluid" alt="Article Image">';?>
+                </div>
+                <div class="meta">
+                    <span class="post-date"><?php echo $article_date; ?></span>
+                    <span class="post-author"> / Issued on this</span>
+                </div>
+                <h6 class="post-title"><?php echo $article_name; ?></h6>
+                <p class="text-sm-start fs-6"><?php echo substr($article_desc, 0, 100); ?>...</p>
+                <a href="blog-details.php?id=<?php echo $article_id; ?>" class="btn text-decoration-none" style="background-color: #2e5072; color: white;">
+                    <span>Read More</span>
+                </a>
             </div>
-          </div>
+        </div>
+        <?php
+    }
+} else {
+    echo "<p>No articles found.</p>";
+}
+?>
+
         </div>
     </div>
 	</section>
