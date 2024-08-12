@@ -117,7 +117,7 @@
               <h6 class="post-title">Notice to our Esteemed Clients and General Public on Office Relocation</h6>
               <p class="text-sm-start fs-6">Relocation To New Office Premises LLAWHILL House...</p>
               <a href="blog-details.html" class="btn text-decoration-none" style="background-color: #2e5072; color: white;">
-                  <span>Read More</span>
+                  <!-- <span>Read More</span> -->
                   <!-- <i class="bi bi-arrow-right"></i> -->
               </a>
 
