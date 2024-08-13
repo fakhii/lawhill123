@@ -38,7 +38,7 @@
             <a href="team.php" class="text-white text-decoration-none">Our People</a>
           </li><br>
           <li>
-            <a href="career.php" class="text-white text-decoration-none">News & Events</a>
+            <a href="news.php" class="text-white text-decoration-none">News & Events</a>
           </li><br>
           <li>
             <a href="career.php" class="text-white text-decoration-none">Careers</a>

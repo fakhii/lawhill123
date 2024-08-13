@@ -12,8 +12,9 @@
         <li class="nav-item <?= (basename($_SERVER['PHP_SELF']) == 'about_us.php') ? 'active' : ''; ?>">
           <a class="nav-link text-dark" href="about_us.php">About us</a>
         </li>
-        <li class="nav-item <?= (basename($_SERVER['PHP_SELF']) == 'expertise.php')
+        <li class="nav-item dropdown <?= (basename($_SERVER['PHP_SELF']) == 'expertise.php')
                                 || (basename($_SERVER['PHP_SELF']) == 'oil.php')
+                                || (basename($_SERVER['PHP_SELF']) == 'sector.php')
                                 || (basename($_SERVER['PHP_SELF']) == 'private.php')
                                 || (basename($_SERVER['PHP_SELF']) == 'project.php')
                                 || (basename($_SERVER['PHP_SELF']) == 'taxation.php')
@@ -21,19 +22,30 @@
                                 || (basename($_SERVER['PHP_SELF']) == 'employment.php')
                                 || (basename($_SERVER['PHP_SELF']) == 'corporate.php')
                                 || (basename($_SERVER['PHP_SELF']) == 'costruction.php')
+                                || (basename($_SERVER['PHP_SELF']) == 'intellectual.php')
+                                || (basename($_SERVER['PHP_SELF']) == 'mining.php')
+                                || (basename($_SERVER['PHP_SELF']) == 'litigation.php')
+                                || (basename($_SERVER['PHP_SELF']) == 'competition.php')
+                                || (basename($_SERVER['PHP_SELF']) == 'insurance.php')
+                                || (basename($_SERVER['PHP_SELF']) == 'capital.php')
+                                || (basename($_SERVER['PHP_SELF']) == 'finance.php')
+                                || (basename($_SERVER['PHP_SELF']) == 'environment.php')
+                                || (basename($_SERVER['PHP_SELF']) == 'telecommunication.php')
+                                || (basename($_SERVER['PHP_SELF']) == 'data.php')
         ? 'active' : ''; ?>">
           <!-- <a class="nav-link text-dark" href="expertise.php">Expertise</a> -->
-        </li>
-        <li class="nav-item dropdown">
           <a class="nav-link dropdown-toggle text-dark" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
           Expertise
           </a>
           <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
-            <li><a class="dropdown-item" href="#">Action</a></li>
-            <li><a class="dropdown-item" href="#">Another action</a></li>
-            <li><hr class="dropdown-divider"></li>
-            <li><a class="dropdown-item" href="#">Something else here</a></li>
+            <li><a class="dropdown-item" href="expertise.php">Practise Area</a></li>
+            <li><a class="dropdown-item" href="sector.php">Sectors involved</a></li>
+            <!-- <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="#">Something else here</a></li> -->
           </ul>
+        </li>
+        <li class="nav-item dropdown">
+          
         </li>
         <li class="nav-item <?= (basename($_SERVER['PHP_SELF']) == 'team.php')
                    || (basename($_SERVER['PHP_SELF']) == 'erasmon_details.php')

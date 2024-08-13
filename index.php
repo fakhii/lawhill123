@@ -111,46 +111,39 @@ require ("admin_lawhill/include/connection.php");
 		</div>
     <div class="container">
       <div class="row  gy-5">
-      <?php
-// Database connection
-
-
-// Query to retrieve articles
-$query = "SELECT * FROM article_tbl ORDER BY article_date DESC";
-$result = mysqli_query($connection, $query);
-
-// Loop through each article and display it
-if (mysqli_num_rows($result) > 0) {
-    while ($row = mysqli_fetch_assoc($result)) {
-        $article_name = htmlspecialchars($row['article_name']);
-        $article_desc = htmlspecialchars($row['article_desc']);
-        $article_img = htmlspecialchars($row['article_img']);
-        $article_date = htmlspecialchars(date("jS F Y", strtotime($row['article_date'])));
-        $article_id = $row['id']; // Assuming you have an id field for the articles
-        ?>
-        <div class="col-xl-3 col-md-6" data-aos="fade-up" data-aos-delay="100" style="text-align: justify;">
-            <div class="post-box">
-                <div class="post-img">
-                  <?php echo '<img src="admin_lawhill/assets/images/articleimg/' . htmlspecialchars($row['article_img']) . '" class="img-fluid" alt="Article Image">';?>
-                </div>
-                <div class="meta">
-                    <span class="post-date"><?php echo $article_date; ?></span>
-                    <span class="post-author"> / Issued on this</span>
-                </div>
-                <h6 class="post-title"><?php echo $article_name; ?></h6>
-                <p class="text-sm-start fs-6"><?php echo substr($article_desc, 0, 100); ?>...</p>
-                <a href="blog-details.php?id=<?php echo $article_id; ?>" class="btn text-decoration-none" style="background-color: #2e5072; color: white;">
-                    <span>Read More</span>
-                </a>
-            </div>
-        </div>
         <?php
-    }
-} else {
-    echo "<p>No articles found.</p>";
-}
-?>
-
+              $query = "SELECT * FROM article_tbl ORDER BY article_date DESC";
+              $result = mysqli_query($connection, $query);
+              if (mysqli_num_rows($result) > 0) {
+                  while ($row = mysqli_fetch_assoc($result)) {
+                      $article_name = htmlspecialchars($row['article_name']);
+                      $article_desc = htmlspecialchars($row['article_desc']);
+                      $article_img = htmlspecialchars($row['article_img']);
+                      $article_date = htmlspecialchars(date("jS F Y", strtotime($row['article_date'])));
+                      $article_id = $row['id'];
+                      ?>
+                      <div class="col-xl-3 col-md-6" data-aos="fade-up" data-aos-delay="100" style="text-align: justify;">
+                          <div class="post-box">
+                              <div class="post-img">
+                                <?php echo '<img src="admin_lawhill/' . htmlspecialchars($row['article_img']) . '" class="img-fluid" alt="Article Image">';?>
+                              </div>
+                              <div class="meta">
+                                  <span class="post-date"><?php echo $article_date; ?></span>
+                                  <span class="post-author"> / Issued on this</span>
+                              </div>
+                              <h6 class="post-title"><?php echo $article_name; ?></h6>
+                              <p class="text-sm-start fs-6"><?php echo substr($article_desc, 0, 100); ?>...</p>
+                              <a href="blog-details.php?id=<?php echo $article_id; ?>" class="btn text-decoration-none" style="background-color: #2e5072; color: white;">
+                                  <span>Read More</span>
+                              </a>
+                          </div>
+                      </div>
+                      <?php
+                  }
+              } else {
+                  echo "<p>No articles found.</p>";
+              }
+              ?>
         </div>
     </div>
 	</section>
@@ -166,60 +159,57 @@ if (mysqli_num_rows($result) > 0) {
                   <i class="bi bi-credit-card-2-front" style="color: #ffbb2c;"></i>
                   <span>Taxation</span>
                 </div>
-              </div><!-- End Icon List Item-->
+              </div>
               <div class="col-md-6">
                 <div class="icon-list d-flex">
                   <i class="bi bi-clipboard-data" style="color: #5578ff;"></i>
                   <span>Oil and Gas</span>
                 </div>
-              </div><!-- End Icon List Item-->
+              </div>
               <div class="col-md-6">
                 <div class="icon-list d-flex">
                   <i class="bi bi-calendar3-range" style="color: #e80368;"></i>
                   <span>Corporate & Commercial Transaction</span>
                 </div>
-              </div><!-- End Icon List Item-->
+              </div>
               <div class="col-md-6">
                 <div class="icon-list d-flex">
                   <i class="bi bi-brush" style="color: #e361ff;"></i>
                   <span>Employment, Labour & Immigration</span>
                 </div>
-              </div><!-- End Icon List Item-->
+              </div>
               <div class="col-md-6">
                 <div class="icon-list d-flex">
                   <i class="bi bi-database" style="color: #47aeff;"></i>
                   <span>Construction Engineering & Infrastructure</span>
                 </div>
-              </div><!-- End Icon List Item-->
+              </div>
               <div class="col-md-6">
                 <div class="icon-list d-flex">
                   <i class="bi bi-receipt" style="color: #ffa76e;"></i>
                   <span>Investment and International Trade</span>
                 </div>
-              </div><!-- End Icon List Item-->
+              </div>
               <div class="col-md-6">
                 <div class="icon-list d-flex">
                 <i class="bi bi-file-earmark" style="color: #11dbcf;"></i>
                   <span>Project Finance & Banking</span>
                 </div>
-              </div><!-- End Icon List Item-->
+              </div>
               <div class="col-md-6">
                 <div class="icon-list d-flex">
                   <i class="bi bi-pc-horizontal" style="color: #ff5828;"></i>
                   <span>Telecommunications Law</span>
                 </div>
-              </div><!-- End Icon List Item-->
+              </div>
             </div>
           </div>
           <div class="col-lg-5 position-relative" data-aos="fade-up" data-aos-delay="200">
-            <!-- <div class="phone-wrap">
-              <img src="assets/img/iphone.png" alt="Image" class="img-fluid">
-            </div> -->
           </div>
         </div>
       </div>
     </section><br><br>
-    <!-- End Features Section -->
+    
 	<section class="footer mt-2" style="background-color: #2e5072">
 		<div class="row">
 			<?php require("include/footer.php"); ?>

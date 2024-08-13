@@ -21,7 +21,7 @@ if (isset($_POST['submit_article'])) {
     }
 
     // Handle file upload
-    $upload_dir = 'assets/images/articleimg/';
+    $upload_dir = 'assets/images/article_img/';
     if (!is_dir($upload_dir)) {
         mkdir($upload_dir, 0755, true);
     }
@@ -155,7 +155,6 @@ $fullname = $row['fullname'];
                         $article_name = $row['article_name'];
                         $article_desc = $row['article_desc'];
                         $article_date = $row['article_date'];
-
                         echo '<tr>';
                         echo '<td>' . $counter . '</td>';
                         echo '<td><img src="' . htmlspecialchars($article_img) . '" alt="' . htmlspecialchars($article_name) . '" style="width:100px; height:auto;"></td>';
