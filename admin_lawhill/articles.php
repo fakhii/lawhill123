@@ -162,7 +162,7 @@ $fullname = $row['fullname'];
                         echo '<td>' . htmlspecialchars($article_desc) . '</td>';
                         echo '<td>' . htmlspecialchars($article_date) . '</td>';
                         echo '<td>';
-                        echo '<a href="edit_table.php?id=' . urlencode($id) . '" class="btn btn-outline-info"><i class="bi bi-pencil-square"></i></a> ';
+                        echo '<a href="edit_article.php?id=' . urlencode($id) . '" class="btn btn-outline-info"><i class="bi bi-pencil-square"></i></a> ';
                         echo '<a href="delete_article.php?id=' . urlencode($id) . '" class="btn btn-outline-danger"><i class="bi bi-trash"></i></a>';
                         echo '</td>';
                         echo '</tr>';
