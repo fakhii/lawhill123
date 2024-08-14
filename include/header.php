@@ -32,6 +32,16 @@
                                 || (basename($_SERVER['PHP_SELF']) == 'environment.php')
                                 || (basename($_SERVER['PHP_SELF']) == 'telecommunication.php')
                                 || (basename($_SERVER['PHP_SELF']) == 'data.php')
+                                || (basename($_SERVER['PHP_SELF']) == 'aviation.php')
+                                || (basename($_SERVER['PHP_SELF']) == 'energy.php')
+                                || (basename($_SERVER['PHP_SELF']) == 'financial.php')
+                                || (basename($_SERVER['PHP_SELF']) == 'hotel.php')
+                                || (basename($_SERVER['PHP_SELF']) == 'industrial.php')
+                                || (basename($_SERVER['PHP_SELF']) == 'infrastructure.php')
+                                || (basename($_SERVER['PHP_SELF']) == 'private_equity.php')
+                                || (basename($_SERVER['PHP_SELF']) == 'real.php')
+                                || (basename($_SERVER['PHP_SELF']) == 'retail.php')
+                                || (basename($_SERVER['PHP_SELF']) == 'telecom.php')
         ? 'active' : ''; ?>">
           <!-- <a class="nav-link text-dark" href="expertise.php">Expertise</a> -->
           <a class="nav-link dropdown-toggle text-dark" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
