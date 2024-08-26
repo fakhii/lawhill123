@@ -123,7 +123,7 @@ require ("admin_lawhill/include/connection.php");
                       $article_id = $row['id'];
                       ?>
                       <div class="col-xl-3 col-md-6" data-aos="fade-up" data-aos-delay="100" style="text-align: justify;">
-                          <div class="post-box">
+                          <div class="post-box shadow p-3">
                               <div class="post-img">
                                 <?php echo '<img src="admin_lawhill/' . htmlspecialchars($row['article_img']) . '" class="img-fluid" alt="Article Image">';?>
                               </div>

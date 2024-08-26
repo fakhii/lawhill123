@@ -43,14 +43,7 @@
             
         </div>
         <div class="row px-4">
-            <!-- <span class="d-flex">
-                <h6 class="me-5"> 
-                    <a href="" id="show-lawyers" class="d-inline-block text-decoration-none" style="color: #2e5072">Careers</a>
-                </h6>
-            </span> -->
-
         </div><br>
-
         <div class="container d-flex justify-content-center">
             <div>
                 <p style="text-align: justify;">

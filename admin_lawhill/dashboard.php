@@ -51,9 +51,14 @@ if (!isset($_SESSION['email'])) {
 	            			
 			                <div class="card-body">
 			                    <i class="fs-4 bi-house" style="font-size: 2rem; color: blue; "></i> <!-- Bootstrap Icon -->
-			                    <h5 class="card-title d-inline-block ml-2">News and Events</h5> <!-- Card Title -->
-			                    <p class="card-text">Number of News and Events: 0</p>
-			                    <a href="news_events.php" class="card-link text-decoration-none">Manage News and Events</a> <!-- Text Link -->
+			                    <h5 class="card-title d-inline-block ml-2">News</h5> <!-- Card Title -->
+			                    <?php
+									$query = "SELECT * FROM news_tbl";
+									$result = mysqli_query($connection, $query);
+									$allCount = mysqli_num_rows($result);
+								?>
+			                    <p class="card-text">Number of News: <?php echo $allCount; ?></p>
+			                    <a href="news.php" class="card-link text-decoration-none">Manage News</a> <!-- Text Link -->
 			                </div>
 	            			</div>
 	            		</div>
@@ -62,9 +67,9 @@ if (!isset($_SESSION['email'])) {
 	            			
 			                <div class="card-body">
 			                    <i class="fs-4 bi bi-people" style="font-size: 2rem; color: blue; "></i> <!-- Bootstrap Icon -->
-			                    <h5 class="card-title d-inline-block ml-2">Lecturers</h5> <!-- Card Title -->
+			                    <h5 class="card-title d-inline-block ml-2">Events</h5> <!-- Card Title -->
 			                    <p class="card-text">Number of Lecturers: 0</p>
-			                    <a href="lecturer.php" class="card-link text-decoration-none">Manage Lecturers</a> <!-- Text Link -->
+			                    <a href="lecturer.php" class="card-link text-decoration-none">Manage Events</a> <!-- Text Link -->
 			                </div>
 	            			</div>
 	            		</div>

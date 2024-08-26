@@ -87,7 +87,7 @@
                         </div>
                     </div>
                     <div class="member-info">
-                    <h4><a href="members/aron_details.php" class="text-decoration-none">Dr. Aron Kinunda</a></h4>
+                    <h4><a href="aron_details.php" class="text-decoration-none">Dr. Aron Kinunda</a></h4>
                         <span style="color: black; font-weight: bold; font-size: 15px;">Practice Head, Senior Partner</span>
                         <span style="color: black;">Real Estate, EPC, Data Protection and FDI</span>
                     </div>

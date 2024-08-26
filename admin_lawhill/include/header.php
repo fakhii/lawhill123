@@ -24,7 +24,10 @@
           <a class="nav-link text-dark <?php if(basename($_SERVER['PHP_SELF']) == 'articles.php' || basename($_SERVER['PHP_SELF']) == 'edit_article.php'){echo 'active-link';} ?>" href="articles.php">Articles</a>
         </li>
         <li class="nav-item">
-          <a class="nav-link text-dark <?php if(basename($_SERVER['PHP_SELF']) == 'news_events.php'){echo 'active-link';} ?>" href="news_events.php">News and Events</a>
+          <a class="nav-link text-dark <?php if(basename($_SERVER['PHP_SELF']) == 'news.php'){echo 'active-link';} ?>" href="news.php">News</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link text-dark <?php if(basename($_SERVER['PHP_SELF']) == 'events.php'){echo 'active-link';} ?>" href="events.php">Events</a>
         </li>
         <li class="nav-item">
           <a class="nav-link text-dark <?php if(basename($_SERVER['PHP_SELF']) == 'profile.php'){echo 'active-link';} ?>" href="profile.php">My Account</a>
