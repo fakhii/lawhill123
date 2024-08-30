@@ -13,39 +13,36 @@ $result = mysqli_query($connection, $query);
 $row = mysqli_fetch_assoc($result);
 $fullname = $row['fullname'];
 
-if (isset($_POST['submit_news'])) {
+if (isset($_POST['submit_event'])) {
     // Get form data
-    $news_title = mysqli_real_escape_string($connection, $_POST['news_title']);
-    $news_details = mysqli_real_escape_string($connection, $_POST['news_details']);
+    $event_title = mysqli_real_escape_string($connection, $_POST['event_title']);
+    $event_details = mysqli_real_escape_string($connection, $_POST['event_details']);
 
     // Handle image uploads
-    $news_img_one = $_FILES['news_img_one']['name'];
-    $news_img_two = $_FILES['news_img_two']['name'];
-    $news_img_three = $_FILES['news_img_three']['name'];
+    $event_img = $_FILES['event_img']['name'];
+    
 
     // Set the target directory for image uploads
-    $target_dir = "assets/images/news_img/";
+    $target_dir = "assets/images/events_img/";
     
     // Generate unique filenames and move uploaded files
-    $target_file_one = $target_dir . basename($news_img_one);
-    $target_file_two = $target_dir . basename($news_img_two);
-    $target_file_three = $target_dir . basename($news_img_three);
+    $target_file_one = $target_dir . basename($event_img);
+    ;
 
-    move_uploaded_file($_FILES["news_img_one"]["tmp_name"], $target_file_one);
-    move_uploaded_file($_FILES["news_img_two"]["tmp_name"], $target_file_two);
-    move_uploaded_file($_FILES["news_img_three"]["tmp_name"], $target_file_three);
+    move_uploaded_file($_FILES["event_img"]["tmp_name"], $target_file_one);
+    
 
     // Insert data into the database
-    $query = "INSERT INTO news_tbl (news_title, news_details, news_img_one, news_img_two, news_img_three, news_date) 
-              VALUES ('$news_title', '$news_details', '$target_file_one', '$target_file_two', '$target_file_three', NOW())";
+    $query = "INSERT INTO events_tbl (event_title, event_details, event_img, event_date) 
+              VALUES ('$event_title', '$event_details', '$target_file_one', NOW())";
     
     if (mysqli_query($connection, $query)) {
         // Redirect with success status
-        header("Location: events_news.php?status=success");
+        header("Location: events.php?status=success");
         exit();
 
     }else {
-        echo '<script>alert("Error: ' . $stmt->error . '"); window.location.href="news.php";</script>';
+        echo '<script>alert("Error: ' . $stmt->error . '"); window.location.href="events.php";</script>';
     }
     $stmt->close(); 
 }
@@ -116,7 +113,7 @@ if (isset($_POST['submit_news'])) {
         <div class="row">
             <div class="col-lg-12 col-md-8 mt-3 table-container">
                 <?php
-                $query = "SELECT * FROM news_tbl";
+                $query = "SELECT * FROM events_tbl";
                 $course_run = mysqli_query($connection, $query);
                 if ($course_run) {
                     echo '<table id="news_tbl" class="table table-bordered table-hover">';
@@ -134,20 +131,18 @@ if (isset($_POST['submit_news'])) {
                     $counter = 1;
                     while ($row = mysqli_fetch_assoc($course_run)) {
                         $id = $row['id'];
-                        $news_img_one = $row['news_img_one'];
-                        $news_img_two = $row['news_img_two'];
-                        $news_img_three = $row['news_img_three'];
-                        $news_title = $row['news_title'];
-                        $news_details = $row['news_details'];
-                        $news_date = $row['news_date'];
+                        $event_img = $row['event_img'];
+                        $event_title = $row['event_title'];
+                        $event_details = $row['event_details'];
+                        $event_date = $row['event_date'];
                         echo '<tr>';
                         echo '<td>' . $counter . '</td>';
-                        echo '<td><img src="' . htmlspecialchars($news_img_one) . '" alt="' . htmlspecialchars($news_title) . '" style="width:100px; height:auto;"></td>';
-                        echo '<td>' . htmlspecialchars($news_title) . '</td>';
-                        echo '<td>' . htmlspecialchars($news_details) . '</td>';
-                        echo '<td>' . htmlspecialchars($news_date) . '</td>';
+                        echo '<td><img src="' . htmlspecialchars($event_img) . '" alt="' . htmlspecialchars($event_title) . '" style="width:100px; height:auto;"></td>';
+                        echo '<td>' . htmlspecialchars($event_title) . '</td>';
+                        echo '<td>' . htmlspecialchars($event_details) . '</td>';
+                        echo '<td>' . htmlspecialchars($event_date) . '</td>';
                         echo '<td>';
-                        echo '<a href="edit_news.php?id=' . urlencode($id) . '" class="btn btn-outline-info"><i class="bi bi-pencil-square"></i></a> ';
+                        echo '<a href="edit_event.php?id=' . urlencode($id) . '" class="btn btn-outline-info"><i class="bi bi-pencil-square"></i></a> ';
                         echo '<a href="delete_news.php?id=' . urlencode($id) . '" class="btn btn-outline-danger"><i class="bi bi-trash"></i></a>';
                         echo '</td>';
                         echo '</tr>';

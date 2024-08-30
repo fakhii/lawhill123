@@ -34,7 +34,7 @@ if (!isset($_SESSION['email'])) {
 	            			<div class="card shadow p-4">
 	            			
 			                <div class="card-body">
-			                    <i class="fs-4 bi bi-book" style="font-size: 2rem; color: blue; "></i> <!-- Bootstrap Icon -->
+			                    <i class="bi bi-book" style="font-size: 2rem; color: blue; "></i> <!-- Bootstrap Icon -->
 			                    <h5 class="card-title d-inline-block ml-2">Articles</h5> <!-- Card Title -->
 								<?php
 									$query = "SELECT * FROM article_tbl";
@@ -50,7 +50,7 @@ if (!isset($_SESSION['email'])) {
 	            			<div class="card shadow p-4">
 	            			
 			                <div class="card-body">
-			                    <i class="fs-4 bi-house" style="font-size: 2rem; color: blue; "></i> <!-- Bootstrap Icon -->
+			                    <i class="bi bi-newspaper" style="font-size: 2rem; color: blue; "></i> <!-- Bootstrap Icon -->
 			                    <h5 class="card-title d-inline-block ml-2">News</h5> <!-- Card Title -->
 			                    <?php
 									$query = "SELECT * FROM news_tbl";
@@ -66,10 +66,15 @@ if (!isset($_SESSION['email'])) {
 	            			<div class="card shadow p-4">
 	            			
 			                <div class="card-body">
-			                    <i class="fs-4 bi bi-people" style="font-size: 2rem; color: blue; "></i> <!-- Bootstrap Icon -->
+			                    <i class="bi bi-calendar-event" style="font-size: 2rem; color: blue; "></i> <!-- Bootstrap Icon -->
 			                    <h5 class="card-title d-inline-block ml-2">Events</h5> <!-- Card Title -->
-			                    <p class="card-text">Number of Lecturers: 0</p>
-			                    <a href="lecturer.php" class="card-link text-decoration-none">Manage Events</a> <!-- Text Link -->
+			                    <?php
+									$query = "SELECT * FROM events_tbl";
+									$result = mysqli_query($connection, $query);
+									$allCount = mysqli_num_rows($result);
+								?>
+			                    <p class="card-text">Number of News: <?php echo $allCount; ?></p>
+			                    <a href="events.php" class="card-link text-decoration-none">Manage Events</a> <!-- Text Link -->
 			                </div>
 	            			</div>
 	            		</div>

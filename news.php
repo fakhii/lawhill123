@@ -2,7 +2,7 @@
 require ("admin_lawhill/include/connection.php");
 
 // Fetch images from the database
-$query = "SELECT news_title, news_details, news_img_one, news_img_two, news_img_three FROM news_tbl";
+$query = "SELECT news_title, news_details, news_img_one FROM news_tbl ORDER BY news_date DESC LIMIT 1";
 $result = mysqli_query($connection, $query);
 
 $images = [];
@@ -10,8 +10,7 @@ if ($result) {
     while ($row = mysqli_fetch_assoc($result)) {
         $images[] = [
             'news_img_one' => $row['news_img_one'],
-            'news_img_two' => $row['news_img_two'],
-            'news_img_three' => $row['news_img_three']
+            
         ];
         $newsTitle[] = $row['news_title'];
         $newsDetails[] = $row['news_details'];
@@ -21,7 +20,7 @@ if ($result) {
 }
 
 
-$query = "SELECT event_title, event_img, event_details FROM events_tbl";
+$query = "SELECT event_title, event_img, event_details FROM events_tbl ORDER BY event_date DESC LIMIT 1";
 $result = mysqli_query($connection, $query);
 
 $events = [];

@@ -1,7 +1,25 @@
 <?php
 require ("admin_lawhill/include/connection.php");
-?>
 
+// Pagination variables
+$articlesPerPage = 4;
+$totalArticlesQuery = "SELECT COUNT(*) AS total FROM article_tbl";
+$totalArticlesResult = mysqli_query($connection, $totalArticlesQuery);
+$totalArticlesRow = mysqli_fetch_assoc($totalArticlesResult);
+$totalArticles = $totalArticlesRow['total'];
+
+$totalPages = ceil($totalArticles / $articlesPerPage);
+
+$currentPage = isset($_GET['page']) ? (int)$_GET['page'] : 1;
+$currentPage = max(1, min($totalPages, $currentPage)); // Ensure current page is within valid range
+
+$offset = ($currentPage - 1) * $articlesPerPage;
+
+// Fetch articles for the current page
+$query = "SELECT * FROM article_tbl ORDER BY article_date DESC LIMIT $articlesPerPage OFFSET $offset";
+$result = mysqli_query($connection, $query);
+
+?>
 <!DOCTYPE html>
 <html>
 <head>
@@ -110,41 +128,65 @@ require ("admin_lawhill/include/connection.php");
 			</div>
 		</div>
     <div class="container">
-      <div class="row  gy-5">
+    <div class="row gy-5">
         <?php
-              $query = "SELECT * FROM article_tbl ORDER BY article_date DESC";
-              $result = mysqli_query($connection, $query);
-              if (mysqli_num_rows($result) > 0) {
-                  while ($row = mysqli_fetch_assoc($result)) {
-                      $article_name = htmlspecialchars($row['article_name']);
-                      $article_desc = htmlspecialchars($row['article_desc']);
-                      $article_img = htmlspecialchars($row['article_img']);
-                      $article_date = htmlspecialchars(date("jS F Y", strtotime($row['article_date'])));
-                      $article_id = $row['id'];
-                      ?>
-                      <div class="col-xl-3 col-md-6" data-aos="fade-up" data-aos-delay="100" style="text-align: justify;">
-                          <div class="post-box shadow p-3">
-                              <div class="post-img">
-                                <?php echo '<img src="admin_lawhill/' . htmlspecialchars($row['article_img']) . '" class="img-fluid" alt="Article Image">';?>
-                              </div>
-                              <div class="meta">
-                                  <span class="post-date"><?php echo $article_date; ?></span>
-                                  <span class="post-author"> / Issued on this</span>
-                              </div>
-                              <h6 class="post-title"><?php echo $article_name; ?></h6>
-                              <p class="text-sm-start fs-6"><?php echo substr($article_desc, 0, 100); ?>...</p>
-                              <a href="blog-details.php?id=<?php echo $article_id; ?>" class="btn text-decoration-none" style="background-color: #2e5072; color: white;">
-                                  <span>Read More</span>
-                              </a>
-                          </div>
-                      </div>
-                      <?php
-                  }
-              } else {
-                  echo "<p>No articles found.</p>";
-              }
-              ?>
-        </div>
+        if (mysqli_num_rows($result) > 0) {
+            while ($row = mysqli_fetch_assoc($result)) {
+                $article_name = htmlspecialchars($row['article_name']);
+                $article_desc = htmlspecialchars($row['article_desc']);
+                $article_img = htmlspecialchars($row['article_img']);
+                $article_date = htmlspecialchars(date("jS F Y", strtotime($row['article_date'])));
+                $article_id = $row['id'];
+                ?>
+                <div class="col-xl-3 col-md-6" data-aos="fade-up" data-aos-delay="100" style="text-align: justify;">
+                    <div class="post-box shadow p-3">
+                        <div class="post-img">
+                          <?php echo '<img src="admin_lawhill/' . htmlspecialchars($row['article_img']) . '" class="img-fluid" alt="Article Image">';?>
+                        </div>
+                        <div class="meta">
+                            <span class="post-date"><?php echo $article_date; ?></span>
+                            <span class="post-author"> / Issued on this</span>
+                        </div>
+                        <h6 class="post-title"><?php echo $article_name; ?></h6>
+                        <p class="text-sm-start fs-6"><?php echo substr($article_desc, 0, 100); ?>...</p>
+                        <a href="blog-details.php?id=<?php echo $article_id; ?>" class="btn text-decoration-none" style="background-color: #2e5072; color: white;">
+                            <span>Read More</span>
+                        </a>
+                    </div>
+                </div>
+                <?php
+            }
+        } else {
+            echo "<p>No articles found.</p>";
+        }
+        ?>
+    </div>
+
+    <div class="pagination mt-4">
+        <ul class="pagination justify-content-center">
+            <?php if ($currentPage > 1): ?>
+                <li class="page-item">
+                    <a class="page-link" href="?page=<?php echo $currentPage - 1; ?>" aria-label="Previous">
+                        <span aria-hidden="true">&laquo;</span>
+                    </a>
+                </li>
+            <?php endif; ?>
+
+            <?php for ($i = 1; $i <= $totalPages; $i++): ?>
+                <li class="page-item <?php if ($i == $currentPage) echo 'active'; ?>">
+                    <a class="page-link" href="?page=<?php echo $i; ?>"><?php echo $i; ?></a>
+                </li>
+            <?php endfor; ?>
+
+            <?php if ($currentPage < $totalPages): ?>
+                <li class="page-item">
+                    <a class="page-link" href="?page=<?php echo $currentPage + 1; ?>" aria-label="Next">
+                        <span aria-hidden="true">&raquo;</span>
+                    </a>
+                </li>
+            <?php endif; ?>
+        </ul>
+    </div>
     </div>
 	</section>
 	<section id="features" class="features">

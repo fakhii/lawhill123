@@ -1,0 +1,131 @@
+<?php
+require("include/connection.php");
+session_start();
+
+if (!isset($_SESSION['email'])) {
+    header("Location: index.php");
+    exit();
+}
+
+if (isset($_GET['id']) && is_numeric($_GET['id'])) {
+    $eventId = $_GET['id'];
+
+    $query = "SELECT * FROM events_tbl WHERE id = ?";
+    $stmt = $connection->prepare($query);
+    $stmt->bind_param("i", $eventId);
+    $stmt->execute();
+    $result = $stmt->get_result();
+
+    if ($result && $result->num_rows > 0) {
+        $row = $result->fetch_assoc();
+        $eventTitle = htmlspecialchars($row['event_title']);
+        $eventContent = htmlspecialchars($row['event_details']);
+        $eventImg = htmlspecialchars($row['event_img']);
+    } else {
+        $_SESSION['error_message'] = "Event not found.";
+        header("Location: events.php");
+        exit();
+    }
+} else {
+    $_SESSION['error_message'] = "Invalid request.";
+    header("Location: events.php");
+    exit();
+}
+
+if ($_SERVER["REQUEST_METHOD"] == "POST") {
+    $new_article_title = mysqli_real_escape_string($connection, $_POST['event_title']);
+    $new_article_content = mysqli_real_escape_string($connection, $_POST['event_details']);
+    $new_event_img = $eventImg; 
+
+    
+    if (isset($_FILES['event_img']) && $_FILES['event_img']['error'] == 0) {
+        $targetDirectory = "assets/images/event_img/"; 
+        $uploaded_file_name = basename($_FILES['event_img']['name']);
+        $targetFile = $targetDirectory . $uploaded_file_name;
+        $imageFileType = strtolower(pathinfo($targetFile, PATHINFO_EXTENSION));
+
+        
+        $allowedTypes = ['jpg', 'jpeg', 'png', 'gif'];
+        if (in_array($imageFileType, $allowedTypes)) {
+            
+            if (move_uploaded_file($_FILES['event_img']['tmp_name'], $targetFile)) {
+                $new_event_img = $targetDirectory.$uploaded_file_name;
+            } else {
+                echo '<script>alert("Fail: There was an error uploading the file.");</script>';
+                exit();
+            }
+        } else {
+            echo '<script>alert("Fail: Invalid file type. Only JPG, JPEG, PNG, and GIF are allowed.");</script>';
+            exit();
+        }
+    }
+
+    $updateQuery = "UPDATE events_tbl SET event_title = ?, event_details = ?, event_img = ? WHERE id = ?";
+    $stmt = $connection->prepare($updateQuery);
+    $stmt->bind_param("sssi", $new_article_title, $new_article_content, $new_event_img, $eventId);
+    $updateResult = $stmt->execute();
+
+    if ($updateResult) {
+        echo '<script>alert("Success: Event updated successfully.");</script>';
+        echo '<script>window.location.href="events.php";</script>';
+        exit();
+    } else {
+        echo '<script>alert("Fail: Event not updated.");</script>';
+        exit();
+    }
+}
+?>
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lawhill - Control Panel</title>
+    <?php require('include/links.php'); ?>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="assets/images/lawhill_icon.ico">
+    <link href="assets/css/main.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+<?php require('include/header.php'); ?>
+    <div class="container">
+        <div class="row m-1 p-4 bg-white shadow mt-3">
+            <div class="d-flex justify-content-between align-items-center">
+                <h6 class="mb-0 p-3">Update Article</h6>
+                <h6 class="mb-0 p-3"><a href="dashboard.php" class="text-primary text-decoration-none">Dashboard</a> / Update Article</h6>
+            </div>
+            <hr>
+            <div class="col-lg-12 col-md-8 mt-3">
+                <form action="" method="POST" enctype="multipart/form-data">
+                    <div class="row">
+                    <div class="col-md-6 ps-0 mb-3">
+                        <label class="form-label">Article Title</label>
+                        <input type="text" class="form-control shadow-none" name="event_title" value="<?php echo $eventTitle; ?>">
+                    </div>
+                    <div class="col-md-6 ps-0 mb-3">
+                        <label class="form-label">Article Content</label>
+                        <textarea name="event_details" class="form-control" rows="5"><?php echo $eventContent; ?></textarea>
+                    </div>
+                    </div>
+                    <div class="row">
+                    <div class="col-md-6 ps-0 mb-3">
+                        <label class="form-label">Current Image</label><br>
+                        <img src="<?php echo $eventImg; ?>" alt="Event Image" width="220">
+                    </div>
+                    <div class="col-md-6 ps-0 mb-3">
+                        <label class="form-label">Update Image</label>
+                        <input type="file" class="form-control shadow-none" name="event_img">
+                    </div>
+                    </div>
+                    <div class="col-md-3">
+                        <button class="btn btn-outline-success">Update Event</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script> AOS.init(); </script>
+    <?php include_once 'include/scripts.php'; ?>
+</body>
+</html>

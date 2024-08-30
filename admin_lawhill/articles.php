@@ -210,7 +210,7 @@ $fullname = $row['fullname'];
                 }
             ],
             "pagingType": "full_numbers",
-            "pageLength": 5, // Set the number of rows per page
+            "pageLength": 3, // Set the number of rows per page
         });
 
         // Add the search functionality

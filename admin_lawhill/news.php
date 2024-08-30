@@ -20,28 +20,23 @@ if (isset($_POST['submit_news'])) {
 
     // Handle image uploads
     $news_img_one = $_FILES['news_img_one']['name'];
-    $news_img_two = $_FILES['news_img_two']['name'];
-    $news_img_three = $_FILES['news_img_three']['name'];
+    
 
     // Set the target directory for image uploads
     $target_dir = "assets/images/news_img/";
     
     // Generate unique filenames and move uploaded files
     $target_file_one = $target_dir . basename($news_img_one);
-    $target_file_two = $target_dir . basename($news_img_two);
-    $target_file_three = $target_dir . basename($news_img_three);
 
     move_uploaded_file($_FILES["news_img_one"]["tmp_name"], $target_file_one);
-    move_uploaded_file($_FILES["news_img_two"]["tmp_name"], $target_file_two);
-    move_uploaded_file($_FILES["news_img_three"]["tmp_name"], $target_file_three);
 
     // Insert data into the database
-    $query = "INSERT INTO news_tbl (news_title, news_details, news_img_one, news_img_two, news_img_three, news_date) 
-              VALUES ('$news_title', '$news_details', '$target_file_one', '$target_file_two', '$target_file_three', NOW())";
+    $query = "INSERT INTO news_tbl (news_title, news_details, news_img_one, news_date) 
+              VALUES ('$news_title', '$news_details', '$target_file_one', NOW())";
     
     if (mysqli_query($connection, $query)) {
         // Redirect with success status
-        header("Location: events_news.php?status=success");
+        header("Location: news.php?status=success");
         exit();
 
     }else {
@@ -95,14 +90,6 @@ if (isset($_POST['submit_news'])) {
                                     <label class="form-label">News Image One</label>
                                     <input type="file" name="news_img_one" class="form-control" required>
                             </div>
-                            <div class="col-md-4 ps-3 mb-3">
-                                    <label class="form-label">News Image Two</label>
-                                    <input type="file" name="news_img_two" class="form-control" required>
-                            </div>
-                            <div class="col-md-4 ps-3 mb-3">
-                                    <label class="form-label">News Image Three</label>
-                                    <input type="file" name="news_img_three" class="form-control" required>
-                            </div>
                         </div>
                         <div class="modal-footer">
                             <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
@@ -116,7 +103,7 @@ if (isset($_POST['submit_news'])) {
     <div class="container mt-5">
     	 <div class="d-flex justify-content-between align-items-center">
     		<h6 class="mb-0 p-3"><span class="fw-bold">Hello: </span> <?php echo $fullname; ?></h6>
-    		<h6 class="mb-0 p-3"><a href="dashboard.php" class="text-primary text-decoration-none">Dashboard</a> / Events and News</h6>
+    		<h6 class="mb-0 p-3"><a href="dashboard.php" class="text-primary text-decoration-none">Dashboard</a> / News</h6>
 		</div>
         <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal">
             <i class="bi bi-plus fw-bold"></i> Add News
@@ -143,8 +130,6 @@ if (isset($_POST['submit_news'])) {
                     while ($row = mysqli_fetch_assoc($course_run)) {
                         $id = $row['id'];
                         $news_img_one = $row['news_img_one'];
-                        $news_img_two = $row['news_img_two'];
-                        $news_img_three = $row['news_img_three'];
                         $news_title = $row['news_title'];
                         $news_details = $row['news_details'];
                         $news_date = $row['news_date'];
