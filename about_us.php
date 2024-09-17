@@ -11,7 +11,23 @@
     <link href="assets/swiper/swiper-bundle.min.css" rel="stylesheet">
 	<link rel="icon" type="image/x-icon" href="assets/images/lawhill_icon.ico">
 </head>
-<style type="text/css">  
+<style type="text/css"> 
+
+body {
+  font-family: 'Times New Roman', sans-serif;
+}
+
+/* Specific styling for titles */
+h2, h3, h4, h5, h6 {
+  font-family: 'Times New Roman', sans-serif;
+  font-weight: 700;
+}
+
+/* Paragraphs and general text */
+p {
+  font-family: 'Times New Roman', sans-serif;
+  font-weight: 400;
+} 
 </style>
 <body>
     <?php include_once 'include/top-social.php'; ?>
@@ -193,7 +209,7 @@
       <div class="container" data-aos="fade-up">
         <div class="row justify-content-center">
           <div class="col-lg-6 text-center" style="text-align: justify;">
-            <h3>Meet Our Lawyers</h3>
+            <h3>Meet Our Team</h3>
             <p style="text-align: justify;">These are the people who are all at your service, individually and collectively. At LAWHILL we will put together the team bespoke to your needs, in terms of our expertise to suit your peculiar needs. Behind the partners, there are dedicated Associates and Legal Counsels who are well versed with the various aspects of law that befits your needs. We are proud of highly knowledgeable and ethical lawyers. At LAWHILL, you will be served by the following.</p>
             <a class="cta-btn text-decoration-none" href="team.php">View Our Lawyer</a>
           </div>

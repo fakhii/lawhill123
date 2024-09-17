@@ -10,6 +10,21 @@
 	<link rel="icon" type="image/x-icon" href="assets/images/lawhill_icon.ico">
 </head>
 <style type="text/css">  
+body {
+  font-family: 'Times New Roman', sans-serif;
+}
+
+/* Specific styling for titles */
+h2, h3, h4, h5, h6 {
+  font-family: 'Times New Roman', sans-serif;
+  font-weight: 700;
+}
+
+/* Paragraphs and general text */
+p {
+  font-family: 'Times New Roman', sans-serif;
+  font-weight: 400;
+} 
   .nav-item.active > .nav-link, .nav-item.dropdown.active > .nav-link {
   border: 2px solid #2e5072;
   border-radius: 5px;
@@ -19,7 +34,7 @@
     <?php include_once 'include/top-social.php'; ?>
     <?php include_once 'include/header.php'; ?>
     <div class="container-fluid">
-        <div class="jumbotron jumbotron p-5" id="contact" style="background: linear-gradient(rgba(27, 47, 69, 0.8), rgba(27, 47, 69, 0.8)), url('assets/images/others/contact-header.jpg') center center; background-size: cover;padding: 100px 0;">
+        <div class="jumbotron jumbotron p-5" id="contact" style="background: linear-gradient(rgba(27, 47, 69, 0.8), rgba(27, 47, 69, 0.8)), url('assets/images/others/11.png') center center; background-size: cover;padding: 100px 0;">
             <div class="container">
                 <h1 class="display-4 text-white text-center">Contact us</h1>
                 <p class="lead text-white text-center"><a href="index.php" class="text-decoration-none text-white">Home</a> / <a href="contact.php" class="text-decoration-none">Contact Us</a></p>

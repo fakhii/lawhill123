@@ -12,6 +12,21 @@
     <link rel="icon" type="image/x-icon" href="assets/images/lawhill_icon.ico">
 </head>
 <style type="text/css">  
+body {
+  font-family: 'Times New Roman', sans-serif;
+}
+
+/* Specific styling for titles */
+h2, h3, h4, h5, h6 {
+  font-family: 'Times New Roman', sans-serif;
+  font-weight: 700;
+}
+
+/* Paragraphs and general text */
+p {
+  font-family: 'Times New Roman', sans-serif;
+  font-weight: 400;
+} 
   .nav-item.active > .nav-link, .nav-item.dropdown.active > .nav-link {
   border: 2px solid #2e5072;
   border-radius: 5px;
@@ -46,7 +61,7 @@
         <div class="row px-4">
             <span class="d-flex">
                 <h6 class="me-5"> 
-                    <a href="" id="show-lawyers" class="d-inline-block text-decoration-none" style="color: #2e5072">Our Lawyers</a>
+                    <a href="" id="show-lawyers" class="d-inline-block text-decoration-none" style="color: #2e5072">Lawyers</a>
                 </h6>
                 <h6> 
                     <a href="" id="show-supporting-staff" class="d-inline-block text-decoration-none" style="color: #2e5072">Supporting Staff</a>
@@ -331,7 +346,7 @@
             <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="100">
                 <div class="team-member">
                     <div class="member-img">
-                        <img src="assets/images/members/18.png" class="img-fluid" alt="">
+                        <img src="assets/images/members/18.jpg" class="img-fluid" alt="">
                         <div class="social">
                             <a href=""><i class="bi bi-twitter"></i></a>
                             <a href=""><i class="bi bi-facebook"></i></a>

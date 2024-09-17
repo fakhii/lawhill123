@@ -16,9 +16,10 @@ if (isset($_POST['submit_article'])) {
     $career_post = htmlspecialchars($_POST['career_post']); // New field
     $career_desc = htmlspecialchars($_POST['career_desc']); // New field
     $career_file = $_FILES['career_file'];
+    $career_expire = htmlspecialchars($_POST['career_expire']);
 
     // Validate form data
-    if (empty($career_title) || empty($career_location) || empty($career_type) || empty($career_post) || empty($career_desc) || empty($career_file['name'])) {
+    if (empty($career_title) || empty($career_location) || empty($career_type) || empty($career_post) || empty($career_desc) || empty($career_file['name']) || empty($career_expire)) {
         echo '<script>alert("Please fill all the fields."); window.location.href="careers.php";</script>';
         exit();
     }
@@ -43,10 +44,10 @@ if (isset($_POST['submit_article'])) {
     }
 
     // Prepare and execute SQL query to insert article
-    $query = "INSERT INTO careers_tbl (career_title, career_location, career_post, career_type, career_desc, career_file, career_date) VALUES (?, ?, ?, ?, ?, ?, NOW())";
+    $query = "INSERT INTO careers_tbl (career_title, career_location, career_post, career_type, career_desc, career_file, career_expire, career_date) VALUES (?, ?, ?, ?, ?, ?,?, NOW())";
     $stmt = $connection->prepare($query);
     if ($stmt) {
-        $stmt->bind_param("ssssss", $career_title, $career_location, $career_type, $career_post,$career_desc, $upload_file);
+        $stmt->bind_param("sssssss", $career_title, $career_location, $career_type, $career_post,$career_desc, $upload_file, $career_expire);
         if ($stmt->execute()) {
             header("Location: careers.php?status=success");
             exit();
@@ -106,15 +107,15 @@ $fullname = $row['fullname'];
                     <form method="POST" action="" enctype="multipart/form-data">
                         <div class="form">
                             <label class="form-label">Career's Title</label>
-                            <input type="text" name="career_title" class="form-control" placeholder="Article name" required>
+                            <input type="text" name="career_title" class="form-control" placeholder="Career name" required>
                         </div>
                         <div class="form">
                             <label class="form-label">Career's Location</label>
-                            <input type="text" name="career_location" class="form-control" placeholder="Article name" required>
+                            <input type="text" name="career_location" class="form-control" placeholder="Career location" required>
                         </div>
                         <div class="form">
                             <label class="form-label">Career's Description</label>
-                            <textarea name="career_desc" class="form-control" placeholder="Article description" required></textarea>
+                            <textarea name="career_desc" class="form-control" placeholder="Career description" required></textarea>
                         </div>
                         <div class="row">
                             <div class="col-md-6 mb-2">
@@ -140,9 +141,15 @@ $fullname = $row['fullname'];
                                 </select>
                             </div>
                         </div>
-                        <div class="form mb-2">
-                            <label class="form-label">Career's File</label>
-                            <input type="file" name="career_file" class="form-control" required>
+                        <div class="row">
+                            <div class="col-md-6 mb-2">
+                                <label class="form-label">Career's File</label>
+                                <input type="file" name="career_file" class="form-control" required>
+                            </div>
+                            <div class="col-md-6 mb-2">
+                                <label class="form-label">Career's Expire Date</label>
+                                <input type="date" name="career_expire" class="form-control" required>
+                            </div>
                         </div>
                         <div class="modal-footer">
                             <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
@@ -176,6 +183,7 @@ $fullname = $row['fullname'];
                     echo '<th>Job Location</th>';
                     echo '<th>Job Post</th>';
                     echo '<th>Description</th>';
+                    echo '<th>Expire Date</th>';
                     echo '<th>Date</th>';
                     echo '<th>Action</th>';
                     echo '</tr>';
@@ -190,6 +198,7 @@ $fullname = $row['fullname'];
                         $career_location = $row['career_location'];
                         $career_type = $row['career_type'];
                         $career_desc = $row['career_desc'];
+                        $career_expire = $row['career_expire'];
                         $article_date = $row['career_date'];
                         echo '<tr>';
                         echo '<td>' . $counter . '</td>';
@@ -198,10 +207,11 @@ $fullname = $row['fullname'];
                         echo '<td>' . htmlspecialchars($career_location) . '</td>';
                         echo '<td>' . htmlspecialchars($career_type) . '</td>';
                         echo '<td>' . htmlspecialchars($career_desc) . '</td>';
+                        echo '<td>' . htmlspecialchars($career_expire) . '</td>';
                         echo '<td>' . htmlspecialchars($article_date) . '</td>';
                         echo '<td>';
                         // echo '<a href="#" class="btn btn-sm btn-success">View</a>';
-                        echo '<a href="edit_careers.php?id=' . $id . '" class="btn btn-sm btn-info"><i class="bi bi-pencil-square"></i></a>';
+                        echo '<a href="edit_career.php?id=' . $id . '" class="btn btn-sm btn-info"><i class="bi bi-pencil-square"></i></a>';
                         echo '<a href="delete_carrer.php?id=' . $id . '" class="btn btn-sm btn-danger" onclick="return confirm(\'Are you sure you want to delete this Career?\')"><i class="bi bi-trash"></i></a>';
                         echo '</td>';
                         echo '</tr>';

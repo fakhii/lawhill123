@@ -12,10 +12,12 @@ if (isset($_POST['submit_article'])) {
     // Retrieve and sanitize form data
     $article_name = htmlspecialchars($_POST['article_name']);
     $article_desc = htmlspecialchars($_POST['article_desc']);
+    $article_publisher = htmlspecialchars($_POST['article_publisher']);
+    $article_declimer =htmlspecialchars($_POST['article_declimer']);
     $article_img = $_FILES['article_img'];
 
     // Validate form data
-    if (empty($article_name) || empty($article_desc) || empty($article_img['name'])) {
+    if (empty($article_name) || empty($article_desc) || empty($article_publisher) || empty($article_declimer) ||empty($article_img['name'])) {
         echo '<script>alert("Please fill all the fields."); window.location.href="articles.php";</script>';
         exit();
     }
@@ -40,10 +42,10 @@ if (isset($_POST['submit_article'])) {
     }
 
     // Prepare and execute SQL query to insert article
-    $query = "INSERT INTO article_tbl (article_name, article_desc, article_img, article_date) VALUES (?, ?, ?, NOW())";
+    $query = "INSERT INTO article_tbl (article_name, article_desc,article_publisher, article_declimer, article_img, article_date) VALUES (?, ?, ?, ?, ?, NOW())";
     $stmt = $connection->prepare($query);
     if ($stmt) {
-        $stmt->bind_param("sss", $article_name, $article_desc, $upload_file);
+        $stmt->bind_param("sssss", $article_name, $article_desc,$article_publisher, $article_declimer, $upload_file);
         if ($stmt->execute()) {
             header("Location: articles.php?status=success");
             exit();
@@ -108,6 +110,14 @@ $fullname = $row['fullname'];
                         <div class="form">
                             <label class="form-label">Article Description</label>
                             <textarea name="article_desc" class="form-control" placeholder="Article description" required></textarea>
+                        </div>
+                        <div class="form">
+                            <label class="form-label">Article Publisher</label>
+                            <input type="text" name="article_publisher" class="form-control" placeholder="Article Publisher" required>
+                        </div>
+                        <div class="form">
+                            <label class="form-label">Article Declimer</label>
+                            <input type="text" name="article_declimer" class="form-control" placeholder="Article Declimer" required>
                         </div>
                         <div class="form">
                             <label class="form-label">Article Image</label>

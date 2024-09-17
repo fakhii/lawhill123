@@ -11,7 +11,22 @@
     <link href="assets/swiper/swiper-bundle.min.css" rel="stylesheet">
     <link rel="icon" type="image/x-icon" href="assets/images/lawhill_icon.ico">
 </head>
-<!-- <style type="text/css">  
+<style type="text/css">  
+body {
+  font-family: 'Times New Roman', sans-serif;
+}
+
+/* Specific styling for titles */
+h2, h3, h4, h5, h6 {
+  font-family: 'Times New Roman', sans-serif;
+  font-weight: 700;
+}
+
+/* Paragraphs and general text */
+p {
+  font-family: 'Times New Roman', sans-serif;
+  font-weight: 400;
+} 
   .nav-item.active > .nav-link, .nav-item.dropdown.active > .nav-link {
   border: 2px solid #2e5072;
   border-radius: 5px;
@@ -20,7 +35,7 @@
     border-bottom: 2px solid #2e5072;
     padding-bottom: 5px;
 }
-</style> -->
+</style>
 <body>
 
 <?php include_once 'include/top-social.php'; ?>

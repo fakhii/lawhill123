@@ -12,6 +12,21 @@
     <link rel="icon" type="image/x-icon" href="assets/images/lawhill_icon.ico">
 </head>
 <style type="text/css">  
+body {
+  font-family: 'Times New Roman', sans-serif;
+}
+
+/* Specific styling for titles */
+h2, h3, h4, h5, h6 {
+  font-family: 'Times New Roman', sans-serif;
+  font-weight: 700;
+}
+
+/* Paragraphs and general text */
+p {
+  font-family: 'Times New Roman', sans-serif;
+  font-weight: 400;
+} 
   .nav-item.active > .nav-link, .nav-item.dropdown.active > .nav-link {
   border: 2px solid #2e5072;
   border-radius: 5px;
@@ -85,7 +100,7 @@
 
                     <div class="row" data-aos="zoom-in" data-aos-delay="500" data-aos-duration="1000">
                         <div class="col-sm-12 col-md-8 col-lg-5 col-12">
-                            <img src="assets/images/members/18.png" class="img-fluid card-img-top" width="90">
+                            <img src="assets/images/members/18.jpg" class="img-fluid card-img-top" width="90">
                             <div class="row"> 
                                 <div class="address row align-items-center mt-3">
                                     <div class="col ps-2">

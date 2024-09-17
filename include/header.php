@@ -1,3 +1,21 @@
+<style>
+  /* Change background color and text color on hover for the dropdown */
+.navbar-nav .dropdown:hover .dropdown-toggle {
+  background-color: #f8f9fa; /* Light background on hover */
+  color: #007bff; /* Change text color */
+}
+
+/* Display dropdown on hover */
+.navbar-nav .dropdown:hover .dropdown-menu {
+  display: block;
+  margin-top: 0; /* Remove margin for smooth dropdown */
+}
+
+/* Optional: Add transition for smooth hover effect */
+.navbar-nav .dropdown .dropdown-toggle {
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+</style>
 <nav class="navbar navbar-expand-lg navbar-light bg-white px-5 shadow sticky-top">
   <div class="container">
     <a class="navbar-brand" href="index.php"><img src="assets/images/newlawhill.png" class="img-fluid" width="100" alt="Brand Logo"></a>
@@ -78,7 +96,8 @@
                    || (basename($_SERVER['PHP_SELF']) == 'rehema_details.php')  ? 'active' : ''; ?>">
           <a class="nav-link text-dark" href="team.php">Team</a>
         </li>
-        <li class="nav-item <?= (basename($_SERVER['PHP_SELF']) == 'news.php') ? 'active' : ''; ?>">
+        <li class="nav-item <?= (basename($_SERVER['PHP_SELF']) == 'news.php')
+                   || (basename($_SERVER['PHP_SELF']) == 'news_details.php') ? 'active' : ''; ?>">
           <a class="nav-link text-dark" href="news.php">News & Events</a>
         </li>
         <li class="nav-item <?= (basename($_SERVER['PHP_SELF']) == 'career.php') ? 'active' : ''; ?>">

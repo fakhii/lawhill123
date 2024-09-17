@@ -12,6 +12,21 @@
     <link rel="icon" type="image/x-icon" href="assets/images/lawhill_icon.ico">
 </head>
 <style type="text/css">  
+body {
+  font-family: 'Times New Roman', sans-serif;
+}
+
+/* Specific styling for titles */
+h2, h3, h4, h5, h6 {
+  font-family: 'Times New Roman', sans-serif;
+  font-weight: 700;
+}
+
+/* Paragraphs and general text */
+p {
+  font-family: 'Times New Roman', sans-serif;
+  font-weight: 400;
+} 
   .nav-item.active > .nav-link, .nav-item.dropdown.active > .nav-link {
   border: 2px solid #2e5072;
   border-radius: 5px;
@@ -44,7 +59,7 @@
         </div>
         <div class="row px-4">
         </div><br>
-        <div class="container d-flex justify-content-center">
+        <div class="container bg-light p-3 d-flex justify-content-center">
             <div>
                 <p style="text-align: justify;">
                         As a Premier Tax and Corporate Attorneys – Our principal rallying call, whether you are an experienced lawyer, a judicial clerk, or a law student, if you believe in our principal rallying
@@ -60,8 +75,112 @@
                 </p>
             </div>
         </div>
-    </section>
 
+        <div class="container mt-5">
+            <h4 class="mb-4">Job Opportunities Offered</h4>
+
+            <div id="career-list">
+                <?php
+                require("admin_lawhill/include/connection.php");
+
+                // Define how many results you want per page
+                $results_per_page = 4;
+
+                // Find out the number of results stored in the database
+                $query = "SELECT COUNT(*) AS total FROM careers_tbl";
+                $result = mysqli_query($connection, $query);
+                $row = mysqli_fetch_assoc($result);
+                $total_results = $row['total'];
+
+                // Determine the total number of pages available
+                $total_pages = ceil($total_results / $results_per_page);
+
+                // Determine which page number the visitor is currently on
+                if (!isset($_GET['page']) || $_GET['page'] < 1 || $_GET['page'] > $total_pages) {
+                    $page = 1;
+                } else {
+                    $page = (int)$_GET['page'];
+                }
+
+                // Determine the SQL LIMIT starting number for the results on the displaying page
+                $starting_limit = ($page - 1) * $results_per_page;
+
+                // Retrieve selected results from database and display them on the page, ordered by career_date
+                $query = "SELECT career_title, career_location, career_desc, career_post, career_type, career_date, career_file, career_expire 
+                        FROM careers_tbl 
+                        ORDER BY career_date DESC 
+                        LIMIT $starting_limit, $results_per_page";
+                $result = mysqli_query($connection, $query);
+
+                // Debugging: Check if the query executed successfully
+                if (!$result) {
+                    die('Query failed: ' . mysqli_error($connection));
+                }
+
+                if ($result && mysqli_num_rows($result) > 0) {
+                    while ($row = mysqli_fetch_assoc($result)) {
+                        // Start of a new career box
+                        echo '<div class="border p-4 mb-4">';
+                        
+                        echo '<div class="row mb-3">';
+                        
+                        echo '<div class="col-md-3">';
+                        echo '<p class="mb-1"><strong>Job Title:</strong> ' . htmlspecialchars($row['career_title']) . '</p>';
+                        echo '</div>';
+                        
+                        echo '<div class="col-md-3">';
+                        echo '<p class="mb-1"><strong>Location:</strong> ' . htmlspecialchars($row['career_location']) . '</p>';
+                        echo '</div>';
+
+                        echo '<div class="col-md-3">';
+                        echo '<p class="mb-1"><strong>Job Type:</strong> ' . htmlspecialchars($row['career_post']) . '</p>';
+                        echo '</div>';
+
+                        echo '<div class="col-md-3">';
+                        echo '<p class="mb-1"><strong>Job Post:</strong> ' . htmlspecialchars($row['career_type']) . '</p>';
+                        echo '</div>';
+                        
+                        echo '<div class="col-md-3">';
+                        echo '<p class="mb-1"><strong>Job Posted:</strong> ' . htmlspecialchars($row['career_date']) . '</p>';
+                        echo '</div>';
+                        
+                        echo '<div class="col-md-6">';
+                        echo '<p class="mb-1"><strong>Job Post Expiry:</strong> ' . htmlspecialchars($row['career_expire']) . '</p>';
+                        echo '</div>';
+
+                        echo '<div class="col-md-12">';
+                        echo '<p class="mb-1"><strong>Job Description:</strong> ' . htmlspecialchars($row['career_desc']) . '</p>';
+                        echo '</div>';
+                        
+                        echo '</div>';
+                        
+                        // Button Container for Download and Apply Now
+                        echo '<div class="d-flex justify-content-end">';
+                        echo '<a href="admin_lawhill/' . htmlspecialchars($row['career_file']) . '" class="btn btn-info me-2" download>Read More</a>';
+                        echo '<a href="apply_form.php" class="btn btn-info">Apply Now</a>';
+                        echo '</div>';
+
+                        // End of a new career box
+                        echo '</div>';
+                    }
+                } else {
+                    echo '<p>No career opportunities available at the moment.</p>';
+                }
+
+                // Display links to the pages
+                echo '<nav aria-label="Page navigation example">';
+                echo '<ul class="pagination justify-content-center">';
+
+                for ($i = 1; $i <= $total_pages; $i++) {
+                    echo '<li class="page-item' . ($i == $page ? ' active' : '') . '"><a class="page-link" href="career.php?page=' . $i . '">' . $i . '</a></li>';
+                }
+
+                echo '</ul>';
+                echo '</nav>';
+                ?>
+            </div>
+        </div>
+    </section>
     <section class="footer mt-2" style="background-color: #2e5072">
         <div class="row">
             <?php require("include/footer.php"); ?>

@@ -27,25 +27,25 @@
         <ul class="list-unstyled">
           <li>
             <a href="index.php" class="text-white text-decoration-none">Home</a>
-          </li><br>
+          </li>
           <li>
             <a href="about_us.php" class="text-white text-decoration-none">About us</a>
-          </li><br>
+          </li>
           <li>
             <a href="expertise.php" class="text-white text-decoration-none">Expertise</a>
-          </li><br>
+          </li>
           <li>
             <a href="team.php" class="text-white text-decoration-none">Our People</a>
-          </li><br>
+          </li>
           <li>
             <a href="news.php" class="text-white text-decoration-none">News & Events</a>
-          </li><br>
+          </li>
           <li>
             <a href="career.php" class="text-white text-decoration-none">Careers</a>
-          </li><br>
+          </li>
           <li>
             <a href="contact.php" class="text-white text-decoration-none">Contact us</a>
-          </li><br>
+          </li>
         </ul>
       </div>
       <!--Grid column-->
@@ -69,11 +69,11 @@
       <div class="col-lg-3 col-md-6 mb-4 mb-md-0">
         <h5 class="mb-0 text-white">Contact Us</h5><br>
           <p class="text-white" style="text-align: justify;">
-            14112 Regent Estate, Mikocheni Lukuledi Street <br><br>
-            Plot No. 198, House No. 12<br><br>
-            P. O. Box 105646; Dar es Salaam <br><br>
-            <strong>Phone:</strong> +255(0) 222 700 594<br><br>
-            <strong>Email:</strong> info@lawhill.co.tz<br><br>
+            14112 Regent Estate, Mikocheni Lukuledi Street <br>
+            Plot No. 198, House No. 12<br>
+            P. O. Box 105646; Dar es Salaam <br>
+            <strong>Phone:</strong> +255(0) 222 700 594<br>
+            <strong>Email:</strong> info@lawhill.co.tz<br>
           </p>
       </div>
       <!--Grid column-->

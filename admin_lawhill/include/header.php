@@ -30,7 +30,7 @@
           <a class="nav-link text-dark <?php if(basename($_SERVER['PHP_SELF']) == 'events.php' || basename($_SERVER['PHP_SELF']) == 'edit_event.php'){echo 'active-link';} ?>" href="events.php">Events</a>
         </li>
         <li class="nav-item">
-          <a class="nav-link text-dark <?php if(basename($_SERVER['PHP_SELF']) == 'careers.php' || basename($_SERVER['PHP_SELF']) == 'edit_careers.php'){echo 'active-link';} ?>" href="careers.php">Careers</a>
+          <a class="nav-link text-dark <?php if(basename($_SERVER['PHP_SELF']) == 'careers.php' || basename($_SERVER['PHP_SELF']) == 'edit_career.php'){echo 'active-link';} ?>" href="careers.php">Careers</a>
         </li>
         <li class="nav-item">
           <a class="nav-link text-dark <?php if(basename($_SERVER['PHP_SELF']) == 'profile.php'){echo 'active-link';} ?>" href="profile.php">My Account</a>

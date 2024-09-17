@@ -1,28 +1,45 @@
-  .nav-item.active > .nav-link, .nav-item.dropdown.active > .nav-link {
+
+body {
+  font-family: 'Times New Roman', sans-serif;
+}
+
+/* Specific styling for titles */
+h2, h3, h4, h5, h6 {
+  font-family: 'Times New Roman', sans-serif;
+  font-weight: 700;
+}
+
+/* Paragraphs and general text */
+p {
+  font-family: 'Times New Roman', sans-serif;
+  font-weight: 400;
+}
+
+.nav-item.active > .nav-link, .nav-item.dropdown.active > .nav-link {
   border: 2px solid #2e5072;
   border-radius: 5px;
 }
 .jumbotron{
-    background: linear-gradient(rgba(27, 47, 69, 0.8), rgba(27, 47, 69, 0.8)), url("assets/images/others/25.jpg") center center;
+    background: linear-gradient(rgba(27, 47, 69, 0.8), rgba(27, 47, 69, 0.8)), url("assets/images/others/11.png") center center;
   background-size: cover;
   padding: 100px 0;
 }
 
 #expertise{
-    background: linear-gradient(rgba(27, 47, 69, 0.8), rgba(27, 47, 69, 0.8)), url("assets/images/others/expertise.jpg") center center;
+    background: linear-gradient(rgba(27, 47, 69, 0.8), rgba(27, 47, 69, 0.8)), url("assets/images/others/11.png") center center;
   background-size: cover;
   padding: 100px 0;
 }
 
 
 #team{
-  background: linear-gradient(rgba(27, 47, 69, 0.8), rgba(27, 47, 69, 0.8)), url("assets/images/others/team-header.jpg") center center;
+  background: linear-gradient(rgba(27, 47, 69, 0.8), rgba(27, 47, 69, 0.8)), url("assets/images/others/11.png") center center;
   background-size: cover;
   padding: 100px 0;
 }
 
 #contact{
-  background: linear-gradient(rgba(27, 47, 69, 0.8), rgba(27, 47, 69, 0.8)), url("assets/images/others/contact-header.jpg") center center;
+  background: linear-gradient(rgba(27, 47, 69, 0.8), rgba(27, 47, 69, 0.8)), url("assets/images/others/11.png") center center;
   background-size: cover;
   padding: 100px 0;
 }
@@ -157,7 +174,7 @@
 --------------------------------------------------------------*/
 .hero {
   width: 100%;
-  min-height: 100vh;
+  min-height: 40vh;
   background: url("assets/images/others/ab.jpeg") top center;
   background-size: cover;
   position: relative;
