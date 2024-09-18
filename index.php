@@ -124,6 +124,47 @@ p {
         transform: scale(1.1); /* Zoom in the image on hover */
     }
 
+    .gallery-container {
+            display: flex;
+            justify-content: space-between;
+            gap: 10px;
+        }
+        .gallery-item {
+            position: relative;
+            overflow: hidden;
+            flex: 1;
+            max-width: 30%;
+            transition: transform 0.3s ease;
+        }
+        .gallery-item:hover {
+            transform: scale(1.05);
+        }
+        .gallery-item img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+        .gallery-item .title {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: rgba(0, 0, 0, 0.5);
+            color: #fff;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+            text-align: center;
+            padding: 10px;
+            font-size: 1.5rem;
+        }
+        .gallery-item:hover .title {
+            opacity: 1;
+        }
+
 </style>
 <body>
 	<?php include_once 'include/top-social.php'; ?>
@@ -152,9 +193,9 @@ p {
 	<section class="about my-5" id="about">
     <div class="container">
       <div class="row bg-light p-3">
-      <div class="text-center my-5">
+            <div class="text-start my-5">
                 <h2 data-aos="fade-up" data-aos-delay="500" data-aos-duration="1000"><span style="color: #2e5072" class="fw-bold">Get to Know Us More</span></h2>
-                <hr class="w-25 m-auto">
+                <!-- <hr class="w-25 m-auto"> -->
             </div>
         <div class="col-sm-12 col-md-4 col-lg-7 col-12 mb-2">
         <p style="text-align: justify;"><span style="color: #2e5072">LAWHILL</span> is a fully fledged Tax and Corporate Law Firm based in Dar es Salaam, the Tanzania’s business city. 
@@ -180,80 +221,89 @@ p {
         </div>
       </div>
     </div>
-  
+
+    
+
+    <div class="container-fluid" style="background-color: #2e5072;"><br>
     <div class="container">
-			<div class="text-center my-5">
-				<h4 data-aos="fade-up" data-aos-delay="500" data-aos-duration="1000"> <span style="color: #2e5072">Recent News</span></h4>
-				<hr class="m-auto" style="width: 100px; position: center;">
-			</div>
-		</div>
-    <div class="container" style="background-color: #2e5072;">
-      <div class="row gy-5">
-          <?php
-          if (mysqli_num_rows($newsResult) > 0) {
-              while ($row = mysqli_fetch_assoc($newsResult)) {
-                  $news_title = htmlspecialchars($row['news_title']);
-                  $news_details = htmlspecialchars($row['news_details']);
-                  $news_img_one = htmlspecialchars($row['news_img_one']);
-                  $news_date = htmlspecialchars(date("jS F Y", strtotime($row['news_date'])));
-                  $news_id = $row['id'];
-                  ?>
-                  <div class="col-xl-4 col-md-6" data-aos="fade-up" data-aos-delay="100" style="text-align: justify;">
-                    <div class="post-box p-3" style="position: relative; border: 2px solid white;">
-                        <div class="post-img">
-                            <?php echo '<img src="admin_lawhill/' . htmlspecialchars($row['news_img_one']) . '" class="img-fluid zoomable-image" alt="Article Image" style="width: 100%; height: 100%;  object-fit: cover;">'; ?>
+      <div class="text-center my-5">
+          <h4 data-aos="fade-up" data-aos-delay="500" data-aos-duration="1000">
+              <span style="color: white">Recent News</span>
+          </h4>
+          <hr class="m-auto" style="width: 100px; position: center;">
+      </div>
+    </div>
+    <div class="container" >
+        <div class="row gy-5">
+            <?php
+            if (mysqli_num_rows($newsResult) > 0) {
+                while ($row = mysqli_fetch_assoc($newsResult)) {
+                    $news_title = htmlspecialchars($row['news_title']);
+                    $news_details = htmlspecialchars($row['news_details']);
+                    $news_img_one = htmlspecialchars($row['news_img_one']);
+                    $news_date = htmlspecialchars(date("jS F Y", strtotime($row['news_date'])));
+                    $news_id = $row['id'];
+                    ?>
+                    <div class="col-xl-4 col-md-6" data-aos="fade-up" data-aos-delay="100" style="text-align: justify;">
+                        <div class="card shadow-lg h-100" style="border: none;">
+                            <img src="admin_lawhill/<?php echo $news_img_one; ?>" class="card-img-top" alt="News Image" style="height: 200px; object-fit: cover;">
+                            <div class="card-body text-white" style="background-color: #2e5072;">
+                                <h5 class="card-title text-white"><?php echo $news_title; ?></h5>
+                                <p class="card-text">
+                                    <?php echo substr($news_details, 0, 100); ?>...
+                                </p>
+                                <!-- <p class="card-text"><small><?php echo $news_date; ?></small></p> -->
+                                <a href="news_details.php?id=<?php echo $news_id; ?>" class="btn btn-light">Read More</a>
+                            </div>
                         </div>
-
-                        <!-- Positioned text over the image -->
-                        <a href="news_details.php?id=<?php echo $news_id; ?>" class="text-overlay text-decoration-none">
-                          <h6 class="post-title text-white mt-2"><?php echo $news_title; ?></h6>
-                        </a>
                     </div>
-                </div>
+                    <?php
+                }
+            } else {
+                echo '<p class="text-center bg-light p-4">No News Found.</p>';
+            }
+            ?>
+        </div>
 
-                  <?php
-              }
-          } else {
-              echo '<p class="text-center bg-light p-4">No News Found.</p>';
-          }
-          ?>
-      </div>
+        <!-- Pagination -->
+        <div class="pagination mt-4">
+            <ul class="pagination justify-content-center">
+                <?php if ($currentPage > 1): ?>
+                    <li class="page-item">
+                        <a class="page-link" href="?page=<?php echo $currentPage - 1; ?>" aria-label="Previous">
+                            <span aria-hidden="true">&laquo;</span>
+                        </a>
+                    </li>
+                <?php endif; ?>
 
-      <div class="pagination mt-4">
-          <ul class="pagination justify-content-center">
-              <?php if ($currentPage > 1): ?>
-                  <li class="page-item">
-                      <a class="page-link" href="?page=<?php echo $currentPage - 1; ?>" aria-label="Previous">
-                          <span aria-hidden="true">&laquo;</span>
-                      </a>
-                  </li>
-              <?php endif; ?>
+                <?php for ($i = 1; $i <= $totalPages; $i++): ?>
+                    <li class="page-item <?php if ($i == $currentPage) echo 'active'; ?>">
+                        <a class="page-link" href="?page=<?php echo $i; ?>"><?php echo $i; ?></a>
+                    </li>
+                <?php endfor; ?>
 
-              <?php for ($i = 1; $i <= $totalPages; $i++): ?>
-                  <li class="page-item <?php if ($i == $currentPage) echo 'active'; ?>">
-                      <a class="page-link" href="?page=<?php echo $i; ?>"><?php echo $i; ?></a>
-                  </li>
-              <?php endfor; ?>
-
-              <?php if ($currentPage < $totalPages): ?>
-                  <li class="page-item">
-                      <a class="page-link" href="?page=<?php echo $currentPage + 1; ?>" aria-label="Next">
-                          <span aria-hidden="true">&raquo;</span>
-                      </a>
-                  </li>
-              <?php endif; ?>
-          </ul>
-      </div>
+                <?php if ($currentPage < $totalPages): ?>
+                    <li class="page-item">
+                        <a class="page-link" href="?page=<?php echo $currentPage + 1; ?>" aria-label="Next">
+                            <span aria-hidden="true">&raquo;</span>
+                        </a>
+                    </li>
+                <?php endif; ?>
+            </ul>
+        </div>
+    </div>
     </div>
 
 
-		<div class="container mt-4 mb-3">
+
+		
+    <div class="container">
+    <div class="container mt-4 mb-3">
 			<div class="text-center my-5">
 				<h4 data-aos="fade-up" data-aos-delay="500" data-aos-duration="1000"> <span style="color: #2e5072">Recent Articles</span></h4>
 				<hr class="m-auto" style="width: 100px; position: center;">
 			</div>
 		</div>
-    <div class="container">
       <div class="row gy-5">
           <?php
           if (mysqli_num_rows($result) > 0) {
@@ -315,68 +365,28 @@ p {
       </div>
     </div>
 	</section>
-	<!-- <section id="features" class="features">
-      <div class="container" data-aos="fade-up">
-        <div class="row">
-          <div class="col-lg-12" data-aos="fade-up" data-aos-delay="100">
-            <h4 class="text-center" style="color: #2e5072">Our Practise Area</h4>
-            <hr class="w-25 m-auto">
-            <div class="row gy-4 mt-3">
-              <div class="col-md-6">
-                <div class="icon-list d-flex">
-                  <i class="bi bi-credit-card-2-front" style="color: #ffbb2c;"></i>
-                  <span>Taxation</span>
+
+                 <!-- New Section with Images -->
+        <section class="container mt-5">
+          <div class="text-center my-5">
+            <h4 data-aos="fade-up" data-aos-delay="500" data-aos-duration="1000"> <span style="color: #2e5072">Area Of Practice</span></h4>
+            <hr class="m-auto" style="width: 100px; position: center;">
+          </div>
+            <div class="gallery-container">
+                <div class="gallery-item">
+                    <img src="assets/images/others/1.jpg" alt="Image 1">
+                    <a class="cta-btn text-decoration-none" href="taxation.php"><div class="title">Taxation</div></a>
                 </div>
-              </div>
-              <div class="col-md-6">
-                <div class="icon-list d-flex">
-                  <i class="bi bi-clipboard-data" style="color: #5578ff;"></i>
-                  <span>Oil and Gas</span>
+                <div class="gallery-item">
+                    <img src="assets/images/others/2.jpg" alt="Image 2">
+                    <a class="cta-btn text-decoration-none" href="oil.php"><div class="title">Oil & Gas Law</div></a>
                 </div>
-              </div>
-              <div class="col-md-6">
-                <div class="icon-list d-flex">
-                  <i class="bi bi-calendar3-range" style="color: #e80368;"></i>
-                  <span>Corporate & Commercial Transaction</span>
+                <div class="gallery-item">
+                    <img src="assets/images/others/3.jpg" alt="Image 3">
+                    <a class="cta-btn text-decoration-none" href="corporate.php"><div class="title">Corporate & Commercial Transactions</div></a>
                 </div>
-              </div>
-              <div class="col-md-6">
-                <div class="icon-list d-flex">
-                  <i class="bi bi-brush" style="color: #e361ff;"></i>
-                  <span>Employment, Labour & Immigration</span>
-                </div>
-              </div>
-              <div class="col-md-6">
-                <div class="icon-list d-flex">
-                  <i class="bi bi-database" style="color: #47aeff;"></i>
-                  <span>Construction Engineering & Infrastructure</span>
-                </div>
-              </div>
-              <div class="col-md-6">
-                <div class="icon-list d-flex">
-                  <i class="bi bi-receipt" style="color: #ffa76e;"></i>
-                  <span>Investment and International Trade</span>
-                </div>
-              </div>
-              <div class="col-md-6">
-                <div class="icon-list d-flex">
-                <i class="bi bi-file-earmark" style="color: #11dbcf;"></i>
-                  <span>Project Finance & Banking</span>
-                </div>
-              </div>
-              <div class="col-md-6">
-                <div class="icon-list d-flex">
-                  <i class="bi bi-pc-horizontal" style="color: #ff5828;"></i>
-                  <span>Telecommunications Law</span>
-                </div>
-              </div>
             </div>
-          </div>
-          <div class="col-lg-5 position-relative" data-aos="fade-up" data-aos-delay="200">
-          </div>
-        </div>
-      </div>
-    </section><br><br> -->
+        </section>
     
 	<section class="footer mt-2" style="background-color: #2e5072">
 		<div class="row">

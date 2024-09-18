@@ -10,6 +10,8 @@
     <?php include_once 'include/links.php'; ?>
     <link href="assets/swiper/swiper-bundle.min.css" rel="stylesheet">
 	<link rel="icon" type="image/x-icon" href="assets/images/lawhill_icon.ico">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
 </head>
 <style type="text/css"> 
 
@@ -28,6 +30,78 @@ p {
   font-family: 'Times New Roman', sans-serif;
   font-weight: 400;
 } 
+
+/* Flip Card Container */
+.flip-card {
+  background-color: transparent;
+  width: 100%;
+  height: 300px;
+  perspective: 1000px; /* Remove this if not needed */
+}
+
+.flip-card-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  text-align: center;
+  transition: transform 0.8s;
+  transform-style: preserve-3d;
+}
+
+.flip-card:hover .flip-card-inner {
+  transform: rotateY(180deg);
+}
+
+.flip-card-front, .flip-card-back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  backface-visibility: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.flip-card-front {
+  background-color: #2e5072;
+  color: white;
+}
+
+.flip-card-back {
+  background-color: white;
+  color: black;
+  transform: rotateY(180deg);
+  text-align: justify;
+}
+
+/* Icon Styling */
+.icon {
+  font-size: 3rem;
+  margin-bottom: 10px;
+  color: white;
+}
+
+.affiliations img {
+    max-width: 60px;
+    max-height: 60px;
+    transition: transform 0.3s ease;
+}
+
+.affiliations img:hover {
+    transform: scale(1.1);
+}
+
+.affiliations p {
+    font-family: 'Times New Roman', sans-serif;
+    color: #2e5072;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    background-color: #2e5072;
+    border-radius: 50%;
+}
 </style>
 <body>
     <?php include_once 'include/top-social.php'; ?>
@@ -59,9 +133,87 @@ p {
                     </div>                
             </div>
 
+                <!-- Why Choose Us Flip Cards -->
+    <section class="about my-5" id="why-choose-us">
+        <div class="container">
+            <div class="text-center my-5">
+                <h2 data-aos="fade-up" data-aos-delay="500" data-aos-duration="1000">
+                    <span style="color: #2e5072" class="fw-bold">Why Choose Us</span>
+                </h2>
+                <hr class="w-25 m-auto">
+            </div>
+
             <div class="row">
+                <div class="container my-5">
+                    <div class="row justify-content-center">
+                            <!-- Mission Card -->
+                            <div class="col-md-4">
+                                <div class="flip-card">
+                                    <div class="flip-card-inner">
+                                        <!-- Front Side -->
+                                        <div class="flip-card-front">
+                                            <i class="fas fa-bullseye icon"></i>
+                                            <h3>Our Mission</h3>
+                                        </div>
+                                        <!-- Back Side -->
+                                        <div class="flip-card-back">
+                                            <p>
+                                            We help businesses navigate through the challenging taxation and corporate environment by providing clear and effective legal counsel that aligns with our client's business goals.
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Vision Card -->
+                            <div class="col-md-4">
+                                <div class="flip-card">
+                                    <div class="flip-card-inner">
+                                        <!-- Front Side -->
+                                        <div class="flip-card-front">
+                                            <i class="fas fa-eye icon"></i>
+                                            <h3>Our Vision</h3>
+                                        </div>
+                                        <!-- Back Side -->
+                                        <div class="flip-card-back">
+                                            <p>
+                                            To remain the Premier Tax and Corporate Law Firm in Tanzania with a global reach while ensuring our clients receive the highest quality service.
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Core Values Card -->
+                            <div class="col-md-4">
+                                <div class="flip-card">
+                                    <div class="flip-card-inner">
+                                        <!-- Front Side -->
+                                        <div class="flip-card-front">
+                                            <i class="fas fa-balance-scale icon"></i>
+                                            <h3>Our Core Values</h3>
+                                        </div>
+                                        <!-- Back Side -->
+                                        <div class="flip-card-back">
+                                            <ul style="list-style-type: none;">
+                                            <li>Accountability and Transparency</li>
+                                            <li>Professionalism</li>
+                                            <li>Teamwork and Empowerment</li>
+                                            <li>Responsiveness and Agility</li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="row">
                     <div class="my-5 px-4" data-aos="fade-up" data-aos-delay="500" data-aos-duration="1000">
-                        <h5 class="text-center fw-bold" style="color: #2e5072">Why Choose Us</h5>
+                        <h5 class="text-center fw-bold" style="color: #2e5072">Our Intergrity</h5>
                         <hr class="w-25 m-auto mt-2">
                     </div>
 
@@ -102,20 +254,20 @@ p {
                             <div class="accordion-item">
                                 <h2 class="accordion-header" id="headingOne">
                                     <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
-                                        <span style="color: #2e5072">Our Mission</span>
+                                        <span style="color: #2e5072">Our Intergrity</span>
                                     </button>
                                 </h2>
                                 <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne" data-bs-parent="#accordionExample">
                                     <div class="accordion-body" style="text-align: justify;">
-                                        <strong style="color:  #2e5072">The core purpose of an organization </strong><br> 
-                                        At LAWHILL, we help businesses navigate through the challenging taxation and corporate environment.<br><br>
-                                        Our firm is committed to delivering top-notch traditional and non-traditional legal services tailored to clients of all financial abilities.
-                                        We take our time to listen to and understand our clients’ concerns and customize an effective solution that directly responds to their individual needs and more importantly, addressing their taxation and corporate needs.
+                                        <strong style="color:  #2e5072">Putting Ourselves in Our Client’s Shoes! </strong><br>
+                                        Putting ourselves in our clients’ shoes and striving at meeting our clients’ expectation. Our team always strives at exceeding our clients’ expectations by providing accurate, timely and services at international standards.<br>
+                                        We take ownership of your legal affairs pertaining to your businesses and in so doing, we indirectly take ownership of your businesses. By putting ourselves in your shoes, we own the process and the output, this gives us a rare opportunity of understanding your needs and strive at ensuring that they are realized in the most cost-effective way.<br>
+                                        At LAWHILL, you will be accorded with the best services that drive our team’s vision.
                                     </div>
                                 </div>
                             </div>
 
-                            <div class="accordion-item">
+                            <!-- <div class="accordion-item">
                                 <h2 class="accordion-header" id="headingTwo">
                                     <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
                                         Our Vision
@@ -127,9 +279,9 @@ p {
                                         To remain the Premier Tax and Corporate Law Firm in Tanzania with a global reach that provides professional legal services in a timely, cost effective and efficient manner.
                                     </div>
                                 </div>
-                            </div>
+                            </div> -->
 
-                            <div class="accordion-item">
+                            <!-- <div class="accordion-item">
                                 <h2 class="accordion-header" id="headingThree">
                                     <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
                                     Our Core Value
@@ -149,15 +301,15 @@ p {
                                         </ol>
                                     </div>
                                 </div>
-                            </div>
+                            </div> -->
 
-                            <div class="accordion-item">
-                                <h2 class="accordion-header" id="headingFour">
-                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour">
+                            <!-- <div class="accordion-item">
+                                <h2 class="accordion-header" id="headingOne">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
                                     Our Philosophy
                                     </button>
                                 </h2>
-                                <div id="collapseFour" class="accordion-collapse collapse" aria-labelledby="headingFour" data-bs-parent="#accordionExample">
+                                <div id="collapseOne" class="accordion-collapse collapse" aria-labelledby="headingOne" data-bs-parent="#accordionExample">
                                     <div class="accordion-body" style="text-align: justify;">
                                         <strong style="color:  #2e5072">Putting Ourselves in Our Client’s Shoes! </strong><br>
                                         Putting ourselves in our clients’ shoes and striving at meeting our clients’ expectation. Our team always strives at exceeding our clients’ expectations by providing accurate, timely and services at international standards.<br>
@@ -165,7 +317,7 @@ p {
                                         At LAWHILL, you will be accorded with the best services that drive our team’s vision.
                                     </div>
                                 </div>
-                            </div>
+                            </div> -->
 
                             <div class="accordion-item">
                                 <h2 class="accordion-header" id="headingFive">
@@ -177,7 +329,9 @@ p {
                                     <div class="accordion-body" style="text-align: justify;">
                                         <strong style="color:  #2e5072">LAWHILL </strong><br> 
                                         Dr. Erasmo is tasked with the overall overseeing of the quality of outputs generated by the Firm’s professional and non-professional workforce. In practice, all complex and legal assignments, especially those involving contentious matters, the responsible Partner subjects all correspondences with clients and court documents to a process of quality control before being sent out.<br><br>
-                                        As a professional rule, LAWHILL acts on actual or potential conflict of interest in servicing clients. If a possible conflict is likely to arise, it will be up to the Firm, taking account of legal constraints, applicable professional rules and other clients’ interests and wishes, to decide whether it may properly act for both parties, for one only, or for neither of them.
+                                        As a professional rule, LAWHILL acts on actual or potential conflict of interest in servicing clients. If a possible conflict is likely to arise, it will be up to the Firm, taking account of 
+                                        legal constraints, applicable professional rules and other clients’ interests and wishes, to decide whether it may properly act for both parties, 
+                                        for one only, or for neither of them.
                                     </div>
                                 </div>
                             </div>
@@ -202,6 +356,8 @@ p {
                         </div>
                     </div>
               </div>
+
+
         </div>
     </section>
 
@@ -211,7 +367,7 @@ p {
           <div class="col-lg-6 text-center" style="text-align: justify;">
             <h3>Meet Our Team</h3>
             <p style="text-align: justify;">These are the people who are all at your service, individually and collectively. At LAWHILL we will put together the team bespoke to your needs, in terms of our expertise to suit your peculiar needs. Behind the partners, there are dedicated Associates and Legal Counsels who are well versed with the various aspects of law that befits your needs. We are proud of highly knowledgeable and ethical lawyers. At LAWHILL, you will be served by the following.</p>
-            <a class="cta-btn text-decoration-none" href="team.php">View Our Lawyer</a>
+            <a class="cta-btn text-decoration-none" href="team.php">View Full Team</a>
           </div>
         </div>
 
@@ -222,7 +378,7 @@ p {
       <div class="container" data-aos="fade-up">
 
         <div class="section-header mt-4">
-          <h4 class="text-center fw-bold" style="color: #2e5072">Our Lawyer</h4>
+          <h4 class="text-center fw-bold" style="color: #2e5072">The Partners</h4>
             <hr class="w-25 m-auto mt-2">
 
         </div>
@@ -305,7 +461,7 @@ p {
                 </div>
             </div><!-- End Team Member -->
 
-            <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="400">
+            <!-- <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="400">
                 <div class="team-member">
                     <div class="member-img">
                         <img src="assets/images/members/f.png" class="img-fluid" alt="">
@@ -322,7 +478,7 @@ p {
                     <span style="color: black;">Aviation, Capital Markets & Securities and M & As</span>
                     </div>
                 </div>
-            </div><!-- End Team Member -->
+            </div>
 
             <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="400">
                 <div class="team-member">
@@ -341,7 +497,7 @@ p {
                     <span style="color: black;">Banking and Financial Institutions & Corporate Financing</span>
                     </div>
                 </div>
-            </div><!-- End Team Member -->
+            </div>
 
             <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="400">
                 <div class="team-member">
@@ -360,7 +516,7 @@ p {
                     <span style="color: black;">Dispute Resolution, Corporate & Commercial Law</span>
                     </div>
                 </div>
-            </div><!-- End Team Member -->
+            </div>
 
             <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="400">
                 <div class="team-member">
@@ -379,12 +535,74 @@ p {
                     <span style="color: black;">Corporate & Commercial Law and Intellectual Property</span>
                     </div>
                 </div>
-            </div><!-- End Team Member -->
+            </div> -->
 
         </div>
 
       </div>
     </section><!-- End Team Section -->
+
+            <!-- Affiliations Section -->
+        <section class="affiliations mt-5">
+            <div class="container">
+                <h4 class="text-center mb-4" style="color: #2e5072;">Our Affiliations</h4>
+                <!-- <hr class="w-25 m-auto mb-5"> -->
+
+                <!-- Carousel for Affiliates -->
+                <div id="affiliationCarousel" class="carousel slide" data-ride="carousel">
+                    <div class="carousel-inner">
+                        <div class="carousel-item active">
+                            <div class="row justify-content-center">
+                                <!-- Affiliate 1 -->
+                                <div class="col-lg-4 col-md-6 col-sm-12 text-center">
+                                    <img src="assets/images/others/partner.png" class="img-fluid mb-3" alt="Affiliate 1 Logo">
+                                    <p><strong>Andersen Global.</strong></p>
+                                </div>
+                                <!-- Affiliate 2 -->
+                                <div class="col-lg-4 col-md-6 col-sm-12 text-center">
+                                    <img src="assets/images/others/partner1.png" class="img-fluid mb-3" alt="Affiliate 2 Logo">
+                                    <p><strong>One Pacific Hotel.</strong></p>
+                                </div>
+                                <!-- Affiliate 3 -->
+                                <div class="col-lg-4 col-md-6 col-sm-12 text-center">
+                                    <img src="assets/images/others/partner2.png" class="img-fluid mb-3" alt="Affiliate 3 Logo">
+                                    <p><strong>NMB</strong></p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="carousel-item">
+                            <div class="row justify-content-center">
+                                <!-- Affiliate 4 -->
+                                <div class="col-lg-4 col-md-6 col-sm-12 text-center">
+                                    <img src="assets/images/others/partner3.png" class="img-fluid mb-3" alt="Affiliate 4 Logo">
+                                    <p><strong>CRDB</strong></p>
+                                </div>
+                                <!-- Affiliate 5 -->
+                                <div class="col-lg-4 col-md-6 col-sm-12 text-center">
+                                    <img src="assets/images/others/partner4.png" class="img-fluid mb-3" alt="Affiliate 5 Logo">
+                                    <p><strong>Tigo.</strong></p>
+                                </div>
+                                <!-- Affiliate 6 -->
+                                <div class="col-lg-4 col-md-6 col-sm-12 text-center">
+                                    <img src="assets/images/others/partner5.png" class="img-fluid mb-3" alt="Affiliate 6 Logo">
+                                    <p><strong>NHC.</strong></p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Controls for the carousel -->
+                    <a class="carousel-control-prev" href="#affiliationCarousel" role="button" data-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <span class="sr-only">Previous</span>
+                    </a>
+                    <a class="carousel-control-next" href="#affiliationCarousel" role="button" data-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <span class="sr-only">Next</span>
+                    </a>
+                </div>
+            </div>
+        </section>
 
     
 

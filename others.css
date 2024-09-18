@@ -20,26 +20,26 @@ p {
   border-radius: 5px;
 }
 .jumbotron{
-    background: linear-gradient(rgba(27, 47, 69, 0.8), rgba(27, 47, 69, 0.8)), url("assets/images/others/11.png") center center;
+    background: linear-gradient(rgba(27, 47, 69, 0.8), rgba(27, 47, 69, 0.8)), url("assets/images/others/about-image.jpg") center center;
   background-size: cover;
   padding: 100px 0;
 }
 
 #expertise{
-    background: linear-gradient(rgba(27, 47, 69, 0.8), rgba(27, 47, 69, 0.8)), url("assets/images/others/11.png") center center;
+    background: linear-gradient(rgba(27, 47, 69, 0.8), rgba(27, 47, 69, 0.8)), url("assets/images/others/expertise.jpg") center center;
   background-size: cover;
   padding: 100px 0;
 }
 
 
 #team{
-  background: linear-gradient(rgba(27, 47, 69, 0.8), rgba(27, 47, 69, 0.8)), url("assets/images/others/11.png") center center;
+  background: linear-gradient(rgba(27, 47, 69, 0.8), rgba(27, 47, 69, 0.8)), url("assets/images/others/team-header.jpg") center center;
   background-size: cover;
   padding: 100px 0;
 }
 
 #contact{
-  background: linear-gradient(rgba(27, 47, 69, 0.8), rgba(27, 47, 69, 0.8)), url("assets/images/others/11.png") center center;
+  background: linear-gradient(rgba(27, 47, 69, 0.8), rgba(27, 47, 69, 0.8)), url("assets/images/others/contact-header.jpg") center center;
   background-size: cover;
   padding: 100px 0;
 }

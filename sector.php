@@ -35,6 +35,48 @@ p {
   -webkit-filter: grayscale(100%); Safari 6.0 - 9.0
   filter: grayscale(100%);
 } */
+
+ /* Container and grid styling */
+.sector-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.sector-card:hover {
+  transform: scale(1.05); /* Zoom effect on hover */
+}
+
+.sector-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-bottom: 2px solid #2e5072;
+}
+
+.sector-card h3 {
+  text-align: center;
+  margin-top: 10px;
+  font-size: 18px;
+  color: #2e5072;
+}
+
+/* Adding link styles */
+.sector-card a {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+}
+
+/* Responsive styling */
+@media (max-width: 768px) {
+  .sector-card img {
+    height: 150px;
+  }
+}
+
 </style>
 <body>
 	<?php include_once 'include/top-social.php'; ?>
@@ -49,43 +91,112 @@ p {
     </div>
 
     <section id="services-cards" class="services-cards p-2">
-      <div class="container" data-aos="fade-up" style="text-align: justify;">
+        <div class="container" data-aos="fade-up" style="text-align: justify;">
+                <div class="row justify-content-center">
+                    <h2 class="text-center mt-5" style="color: #2e5072;">Sectors</h2>
+                    <hr class="w-25 m-auto"><br><br>
+                    <p class="text-justify fs-6 mt-3">
+                        LAWHILL professional legal services transcend various key sectors of the economy. Our capabilities are in the following areas of law:
+                    </p>
+                </div>
             
-        <div class="row">
-            <div class="col-sm-12 col-md-4 col-lg-8 col-12 mb-2">
-            <h2 class="text-center mt-5" style="color: #2e5072;">Sectors</h2>
-            <hr class="w-25 m-auto"><br><br>
-                <!-- <img src="assets/images/members/tax1.jpg" class="card-img-top" alt="..."> -->
-                <p class="text-justify fs-6 mt-3" >
-                    LAWHILL professional legal services transcend through various key sectors of the economy.<br><br>
-                    LAWHILL possesses strong capabilities in the most challenging and emerging aspects of law. We assess each area
-                    of law with a third eye and provides practical solutions. We always strive to playing supportive role in ensuring that client’s
-                    objectives are achieved in the most practical and legal means. Our capabilities are in the following areas of law.
-                </p>
-            </div>
-
-            <div class="col-sm-12 col-md-4 col-lg-4 col-12 mb-2">
-                <div class="card">
-                    <div class="card-body">
-                        <div class="list-group">
-                            <a href="energy.php" class="list-group-item list-group-item-action" aria-current="false">Energy Sector</a><br>
-                            <a href="infrastructure.php" class="list-group-item list-group-item-action">Infrastructure and Transport</a><br>
-                            <a href="financial.php" class="list-group-item list-group-item-action">Financial Service</a><br>
-                            <a href="hotel.php" class="list-group-item list-group-item-action">Hotels and Leasure</a><br>
-                            <a href="industrial.php" class="list-group-item list-group-item-action">Industrial and Manufacturing</a><br>
-                            <a href="telecom.php" class="list-group-item list-group-item-action">Telecommunications, Media and Technology</a><br>
-                            <a href="private_equity.php" class="list-group-item list-group-item-action">Private Equity</a><br>
-                            <a href="real.php" class="list-group-item list-group-item-action">Real Estate</a><br>
-                            <a href="retail.php" class="list-group-item list-group-item-action">Retail and Consumer Goods</a><br>
-                            <a href="aviation.php" class="list-group-item list-group-item-action">Aviation Industry</a><br>
+                <!-- Cards Grid -->
+                <div class="row mt-4">
+                    <div class="col-lg-4 col-md-6 col-sm-12 mb-4">
+                        <div class="sector-card">
+                        <a href="energy.php">
+                            <img src="assets/images/others/ene1.jpg" alt="Energy Sector">
+                            <h3>Energy Sector</h3>
+                        </a>
                         </div>
                     </div>
-                </div>
-            </div>
 
+                    <div class="col-lg-4 col-md-6 col-sm-12 mb-4">
+                        <div class="sector-card">
+                        <a href="infrastructure.php">
+                            <img src="assets/images/others/inf1.jpg" alt="Infrastructure">
+                            <h3>Infrastructure and Transport</h3>
+                        </a>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-4 col-md-6 col-sm-12 mb-4">
+                        <div class="sector-card">
+                        <a href="financial.php">
+                            <img src="assets/images/others/fina.png" alt="Financial">
+                            <h3>Financial Services</h3>
+                        </a>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-4 col-md-6 col-sm-12 mb-4">
+                        <div class="sector-card">
+                        <a href="hotel.php">
+                            <img src="assets/images/others/hote.jpg" alt="Hotels">
+                            <h3>Hotels and Leasure</h3>
+                        </a>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-4 col-md-6 col-sm-12 mb-4">
+                        <div class="sector-card">
+                        <a href="industrial.php">
+                            <img src="assets/images/others/ind.jpg" alt="Industrial">
+                            <h3>Industrial and Manufacturing</h3>
+                        </a>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-4 col-md-6 col-sm-12 mb-4">
+                        <div class="sector-card">
+                        <a href="telecom.php">
+                            <img src="assets/images/others/tel1.jpg" alt="Telecommunications">
+                            <h3>Telecommunications</h3>
+                        </a>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-4 col-md-6 col-sm-12 mb-4">
+                        <div class="sector-card">
+                        <a href="private_equity.php">
+                            <img src="assets/images/others/pri1.jpg" alt="Private Equity">
+                            <h3>Private Equity</h3>
+                        </a>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-4 col-md-6 col-sm-12 mb-4">
+                        <div class="sector-card">
+                        <a href="real.php">
+                            <img src="assets/images/others/real.jpg" alt="Real Estate">
+                            <h3>Real Estate</h3>
+                        </a>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-4 col-md-6 col-sm-12 mb-4">
+                        <div class="sector-card">
+                        <a href="retail.php">
+                            <img src="assets/images/others/ret1.jpg" alt="Retail">
+                            <h3>Retail and Consumer Goods</h3>
+                        </a>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-4 col-md-6 col-sm-12 mb-4">
+                        <div class="sector-card">
+                        <a href="aviation.php">
+                            <img src="assets/images/others/avi1.jpg" alt="Aviation">
+                            <h3>Aviation Industry</h3>
+                        </a>
+                        </div>
+                    </div>
+
+                <!-- Add other sector cards here similarly -->
+                </div>
         </div>
-      </div>
-    </section><!-- End Services Cards Section -->
+    </section>
+
 
 
     <section class="footer mt-2" style="background-color: #2e5072">

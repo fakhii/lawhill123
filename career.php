@@ -10,6 +10,8 @@
     <?php include_once 'include/links.php'; ?>
     <link href="assets/swiper/swiper-bundle.min.css" rel="stylesheet">
     <link rel="icon" type="image/x-icon" href="assets/images/lawhill_icon.ico">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
 </head>
 <style type="text/css">  
 body {
@@ -34,6 +36,66 @@ p {
 #show-lawyers.active, #show-supporting-staff.active {
     border-bottom: 2px solid #2e5072;
     padding-bottom: 5px;
+}
+
+.slideshow-container {
+    position: relative;
+    width: 100%;
+    max-width: 800px;
+    margin: auto;
+    overflow: hidden;
+}
+
+.slideshow-wrapper {
+    display: flex;
+    transition: transform 0.5s ease-in-out;
+}
+
+.slideshow-item {
+    min-width: 100%;
+    box-sizing: border-box;
+    position: relative;
+}
+
+.slideshow-item img {
+    width: 100%;
+    height: auto;
+}
+
+.title {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    background: rgba(0, 0, 0, 0.5);
+    color: #fff;
+    padding: 10px;
+    font-size: 18px;
+}
+
+.cta-btn {
+    display: block;
+    text-decoration: none;
+}
+
+.prev, .next {
+    cursor: pointer;
+    position: absolute;
+    top: 50%;
+    width: auto;
+    padding: 16px;
+    margin-top: -22px;
+    color: white;
+    font-weight: bold;
+    font-size: 24px;
+    transition: background-color 0.6s ease;
+    border-radius: 0 3px 3px 0;
+    user-select: none;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+.next {
+    right: 0;
+    border-radius: 3px 0 0 3px;
 }
 
 </style>
@@ -181,6 +243,37 @@ p {
             </div>
         </div>
     </section>
+
+                <!-- New Section with Images -->
+<section class="container mt-5">
+    <h4 class="mb-4 text-center">Areas of Practice</h4>
+    <div class="slideshow-container">
+        <div class="slideshow-wrapper">
+            <div class="slideshow-item">
+                <img src="assets/images/others/1.jpg" alt="Image 1">
+                <a class="cta-btn text-decoration-none" href="taxation.php">
+                    <div class="title">Taxation</div>
+                </a>
+            </div>
+            <div class="slideshow-item">
+                <img src="assets/images/others/2.jpg" alt="Image 2">
+                <a class="cta-btn text-decoration-none" href="oil.php">
+                    <div class="title">Oil & Gas Law</div>
+                </a>
+            </div>
+            <div class="slideshow-item">
+                <img src="assets/images/others/3.jpg" alt="Image 3">
+                <a class="cta-btn text-decoration-none" href="corporate.php">
+                    <div class="title">Corporate & Commercial Transactions</div>
+                </a>
+            </div>
+            <!-- Add more items as needed -->
+        </div>
+        <a class="prev" onclick="moveSlide(-1)">&#10094;</a>
+        <a class="next" onclick="moveSlide(1)">&#10095;</a>
+    </div>
+</section>
+
     <section class="footer mt-2" style="background-color: #2e5072">
         <div class="row">
             <?php require("include/footer.php"); ?>
@@ -209,6 +302,31 @@ p {
         document.getElementById('show-lawyers').classList.remove('active');
     });
 
+    </script>
+    <script>
+        let slideIndex = 0;
+const slides = document.querySelectorAll('.slideshow-item');
+const totalSlides = slides.length;
+
+function showSlides() {
+    for (let i = 0; i < totalSlides; i++) {
+        slides[i].style.display = 'none';
+    }
+    slideIndex++;
+    if (slideIndex > totalSlides) { slideIndex = 1; }
+    slides[slideIndex - 1].style.display = 'block';
+}
+
+function moveSlide(n) {
+    slideIndex += n;
+    if (slideIndex > totalSlides) { slideIndex = 1; }
+    if (slideIndex < 1) { slideIndex = totalSlides; }
+    showSlides();
+}
+
+// Initialize the slideshow
+showSlides();
+setInterval(() => moveSlide(1), 3000); // Change slide every 3 seconds
     </script>
 </body>
 </html>

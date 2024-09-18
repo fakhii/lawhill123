@@ -65,14 +65,6 @@ p {
   font-family: 'Times New Roman', sans-serif;
   font-weight: 400;
 } 
-  .nav-item.active > .nav-link, .nav-item.dropdown.active > .nav-link {
-    border: 2px solid #2e5072;
-    border-radius: 5px;
-}
-#show-lawyers.active, #show-supporting-staff.active {
-    border-bottom: 2px solid #2e5072;
-    padding-bottom: 5px;
-}
 </style>
 <body>
     <?php include_once 'include/top-social.php'; ?>
