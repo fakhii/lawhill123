@@ -53,8 +53,8 @@ p {
     <section class="container team">
         <div class="container" data-aos="fade-up">
             <div class="section-header mt-4">
-                <h4 class="text-center fw-bold" style="color: #2e5072">Our Team</h4>
-                <hr class="w-25 m-auto mt-2">
+                <h3 class="text-center fw-bold" style="color: #2e5072">Our Team</h3>
+                <hr class="m-auto" style="width: 80px; position: center; color: #2e5072;">
             </div>
             <p class="text-justify mt-2">These are the people who are all at your service, individually and collectively. At Lawhill & Co. Advocates, we will put together the team bespoke to your needs, in terms of our expertise to suit your peculiar needs. Behind the partners, there are dedicated Associates and Legal Counsels who are well versed with the various aspects of law that befits your needs. We are proud of highly knowledgeable and ethical lawyers. At Lawhill & Co. Advocates, you will be served by the following</p>
         </div>
@@ -70,7 +70,7 @@ p {
 
         </div>
 
-        <div class="row gy-4 mt-2" id="our_lawyers">
+        <div class="row gy-4 mt-2 mb-5" id="our_lawyers">
             <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="100">
                 <div class="team-member">
                     <div class="member-img">
@@ -323,7 +323,7 @@ p {
 
         </div>
 
-        <div class="row gy-4 mt-2" id="our_supporting_staffs" style="display: none;">
+        <div class="row gy-4 mt-2 mb-5" id="our_supporting_staffs" style="display: none;">
 
             <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="100">
                 <div class="team-member">
@@ -427,8 +427,9 @@ p {
                         </div>
                     </div>
                     <div class="member-info">
-                        <h4>Miss. Sabrina Nassoro Kazingo</h4>
-                        <span>Accountant-Intern</span>
+                    <h4><a href="#" class="text-decoration-none">Miss. Sabrina Nassoro Kazingo</a></h4>
+                        <h4></h4>
+                        <span style="color: black; font-weight: bold; font-size: 15px;">Accountant-Intern</span>
                     </div>
                 </div>
             </div><!-- End Team Member -->

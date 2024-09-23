@@ -1,6 +1,6 @@
 <?php
 require ("admin_lawhill/include/connection.php");
-$newsPerPage = 4;
+$newsPerPage = 3;
 $totalNewsQuery = "SELECT COUNT(*) AS total FROM news_tbl";
 $totalNewsResult = mysqli_query($connection, $totalNewsQuery);
 $totalNewsRow = mysqli_fetch_assoc($totalNewsResult);
@@ -13,7 +13,7 @@ $currentPage = max(1, min($totalPages, $currentPage));
 
 $offset = ($currentPage - 1) * $newsPerPage;
 
-$query = "SELECT * FROM news_tbl ORDER BY news_date DESC LIMIT $newsPerPage OFFSET $offset";
+$query = "SELECT * FROM events_tbl ORDER BY event_date DESC LIMIT $newsPerPage OFFSET $offset";
 $newsResult = mysqli_query($connection, $query);
 
 
@@ -195,7 +195,7 @@ p {
       <div class="row bg-light p-3">
             <div class="text-start my-5">
                 <h2 data-aos="fade-up" data-aos-delay="500" data-aos-duration="1000"><span style="color: #2e5072" class="fw-bold">Get to Know Us More</span></h2>
-                <!-- <hr class="w-25 m-auto"> -->
+                <!-- <hr class="w-25"> -->
             </div>
         <div class="col-sm-12 col-md-4 col-lg-7 col-12 mb-2">
         <p style="text-align: justify;"><span style="color: #2e5072">LAWHILL</span> is a fully fledged Tax and Corporate Law Firm based in Dar es Salaam, the Tanzania’s business city. 
@@ -224,36 +224,35 @@ p {
 
     
 
-    <div class="container-fluid" style="background-color: #2e5072;"><br>
+    <div class="container-fluid mt-5" style="background-color: #2e5072;"><br>
     <div class="container">
       <div class="text-center my-5">
           <h4 data-aos="fade-up" data-aos-delay="500" data-aos-duration="1000">
-              <span style="color: white">Recent News</span>
+              <span style="color: white">Recent Posts</span>
           </h4>
-          <hr class="m-auto" style="width: 100px; position: center;">
+          <hr class="m-auto" style="width: 100px; position: center; color: #FFFFFFFF;">
       </div>
     </div>
-    <div class="container" >
+    <div class="container p-5" >
         <div class="row gy-5">
             <?php
             if (mysqli_num_rows($newsResult) > 0) {
                 while ($row = mysqli_fetch_assoc($newsResult)) {
-                    $news_title = htmlspecialchars($row['news_title']);
-                    $news_details = htmlspecialchars($row['news_details']);
-                    $news_img_one = htmlspecialchars($row['news_img_one']);
-                    $news_date = htmlspecialchars(date("jS F Y", strtotime($row['news_date'])));
+                    $news_title = htmlspecialchars($row['event_title']);
+                    $news_details = htmlspecialchars($row['event_details']);
+                    $news_img_one = htmlspecialchars($row['event_img']);
+                    $news_date = htmlspecialchars(date("jS F Y", strtotime($row['event_date'])));
                     $news_id = $row['id'];
                     ?>
                     <div class="col-xl-4 col-md-6" data-aos="fade-up" data-aos-delay="100" style="text-align: justify;">
-                        <div class="card shadow-lg h-100" style="border: none;">
-                            <img src="admin_lawhill/<?php echo $news_img_one; ?>" class="card-img-top" alt="News Image" style="height: 200px; object-fit: cover;">
-                            <div class="card-body text-white" style="background-color: #2e5072;">
-                                <h5 class="card-title text-white"><?php echo $news_title; ?></h5>
+                        <div class="card shadow-lg h-100" style="border: 2px solid white;">
+                            <img src="admin_lawhill/<?php echo $news_img_one; ?>" class="card-img-top" alt="News Image" style="height: 200px; object-fit: cover; background-color: #2e5072;">
+                            <div class="card-body">
+                                <h5 class="card-title"><?php echo $news_title; ?></h5>
                                 <p class="card-text">
-                                    <?php echo substr($news_details, 0, 100); ?>...
+                                    <?php echo substr($news_details, 0, 50); ?>...
                                 </p>
-                                <!-- <p class="card-text"><small><?php echo $news_date; ?></small></p> -->
-                                <a href="news_details.php?id=<?php echo $news_id; ?>" class="btn btn-light">Read More</a>
+                                <a href="event_news_details.php?id=<?php echo $news_id; ?>" class="btn btn-light text-white" style="background-color: #2e5072;">Read More</a>
                             </div>
                         </div>
                     </div>
@@ -263,45 +262,18 @@ p {
                 echo '<p class="text-center bg-light p-4">No News Found.</p>';
             }
             ?>
-        </div>
+            <div class="d-flex justify-content-center" data-aos="fade-down" data-aos-delay="500" data-aos-duration="1000">
+                <a href="news.php" class="btn text-decoration-none" style="background-color: #FFFFFF; color:#2e5072">More Posts</a>
+            </div>
 
-        <!-- Pagination -->
-        <div class="pagination mt-4">
-            <ul class="pagination justify-content-center">
-                <?php if ($currentPage > 1): ?>
-                    <li class="page-item">
-                        <a class="page-link" href="?page=<?php echo $currentPage - 1; ?>" aria-label="Previous">
-                            <span aria-hidden="true">&laquo;</span>
-                        </a>
-                    </li>
-                <?php endif; ?>
-
-                <?php for ($i = 1; $i <= $totalPages; $i++): ?>
-                    <li class="page-item <?php if ($i == $currentPage) echo 'active'; ?>">
-                        <a class="page-link" href="?page=<?php echo $i; ?>"><?php echo $i; ?></a>
-                    </li>
-                <?php endfor; ?>
-
-                <?php if ($currentPage < $totalPages): ?>
-                    <li class="page-item">
-                        <a class="page-link" href="?page=<?php echo $currentPage + 1; ?>" aria-label="Next">
-                            <span aria-hidden="true">&raquo;</span>
-                        </a>
-                    </li>
-                <?php endif; ?>
-            </ul>
         </div>
     </div>
     </div>
-
-
-
-		
     <div class="container">
     <div class="container mt-4 mb-3">
 			<div class="text-center my-5">
-				<h4 data-aos="fade-up" data-aos-delay="500" data-aos-duration="1000"> <span style="color: #2e5072">Recent Articles</span></h4>
-				<hr class="m-auto" style="width: 100px; position: center;">
+				<h4 data-aos="fade-up" data-aos-delay="500" data-aos-duration="1000"> <span style="color: #2e5072">Recent Article</span></h4>
+				<hr class="m-auto" style="width: 100px; position: center; color: #2e5072;">
 			</div>
 		</div>
       <div class="row gy-5">
@@ -338,41 +310,22 @@ p {
           ?>
       </div>
 
-      <div class="pagination mt-4">
-          <ul class="pagination justify-content-center">
-              <?php if ($currentPage > 1): ?>
-                  <li class="page-item">
-                      <a class="page-link" href="?page=<?php echo $currentPage - 1; ?>" aria-label="Previous">
-                          <span aria-hidden="true">&laquo;</span>
-                      </a>
-                  </li>
-              <?php endif; ?>
-
-              <?php for ($i = 1; $i <= $totalPages; $i++): ?>
-                  <li class="page-item <?php if ($i == $currentPage) echo 'active'; ?>">
-                      <a class="page-link" href="?page=<?php echo $i; ?>"><?php echo $i; ?></a>
-                  </li>
-              <?php endfor; ?>
-
-              <?php if ($currentPage < $totalPages): ?>
-                  <li class="page-item">
-                      <a class="page-link" href="?page=<?php echo $currentPage + 1; ?>" aria-label="Next">
-                          <span aria-hidden="true">&raquo;</span>
-                      </a>
-                  </li>
-              <?php endif; ?>
-          </ul>
-      </div>
+            <div class="d-flex justify-content-center mt-4" data-aos="fade-down" data-aos-delay="500" data-aos-duration="1000">
+                <a href="about_us.php" class="btn text-decoration-none" style="background-color: #2e5072; color: white;">
+                    <span>More Articles</span>
+                </a>
+                
+            </div>
     </div>
 	</section>
 
                  <!-- New Section with Images -->
-        <section class="container mt-5">
+        <section class="container mt-5 mb-5">
           <div class="text-center my-5">
-            <h4 data-aos="fade-up" data-aos-delay="500" data-aos-duration="1000"> <span style="color: #2e5072">Area Of Practice</span></h4>
-            <hr class="m-auto" style="width: 100px; position: center;">
+            <h4 data-aos="fade-up" data-aos-delay="500" data-aos-duration="1000"> <span style="color: #2e5072;">Area of Practice</span></h4>
+            <hr class="m-auto" style="width: 100px; position: center; color: #2e5072;">
           </div>
-            <div class="gallery-container">
+            <div class="gallery-container bg-light p-4">
                 <div class="gallery-item">
                     <img src="assets/images/others/1.jpg" alt="Image 1">
                     <a class="cta-btn text-decoration-none" href="taxation.php"><div class="title">Taxation</div></a>

@@ -90,12 +90,12 @@ p {
         </div>
     </div>
 
-    <section id="services-cards" class="services-cards p-2">
+    <section id="services-cards" class="services-cards p-2 mb-3">
         <div class="container" data-aos="fade-up" style="text-align: justify;">
                 <div class="row justify-content-center">
-                    <h2 class="text-center mt-5" style="color: #2e5072;">Sectors</h2>
-                    <hr class="w-25 m-auto"><br><br>
-                    <p class="text-justify fs-6 mt-3">
+                    <h2 class="text-center mt-5" style="color: #2e5072;">Variety Sectors</h2>
+                    <hr class="m-auto" style="width: 100px; position: center; color: #2e5072;">
+                    <p class="text-justify text-center fs-6 mt-3">
                         LAWHILL professional legal services transcend various key sectors of the economy. Our capabilities are in the following areas of law:
                     </p>
                 </div>

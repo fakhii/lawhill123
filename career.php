@@ -113,15 +113,15 @@ p {
 
     <section class="container-fluid team">
         <div class="container" data-aos="fade-up">
-            <div class="section-header mt-4">
-                <h4 class="text-center fw-bold" style="color: #2e5072">Careers</h4>
-                <hr class="w-25 m-auto mt-2">
+            <div class="section-header mt-4" data-aos="fade-up" data-aos-delay="500" data-aos-duration="1000">
+                <h3 class="text-center fw-bold" style="color: #2e5072">Careers</h3>
+                <hr class="m-auto" style="width: 60px; position: center; color: #2e5072;">
             </div>
             
         </div>
         <div class="row px-4">
         </div><br>
-        <div class="container bg-light p-3 d-flex justify-content-center">
+        <div class="container bg-light p-3 d-flex justify-content-center" data-aos="fade-down" data-aos-delay="500" data-aos-duration="1000">
             <div>
                 <p style="text-align: justify;">
                         As a Premier Tax and Corporate Attorneys – Our principal rallying call, whether you are an experienced lawyer, a judicial clerk, or a law student, if you believe in our principal rallying
@@ -139,7 +139,7 @@ p {
         </div>
 
         <div class="container mt-5">
-            <h4 class="mb-4">Job Opportunities Offered</h4>
+            <h4 class="mb-4" data-aos="fade-up" data-aos-delay="500" data-aos-duration="1000">Job Opportunities Offered</h4>
 
             <div id="career-list">
                 <?php
@@ -182,7 +182,7 @@ p {
                 if ($result && mysqli_num_rows($result) > 0) {
                     while ($row = mysqli_fetch_assoc($result)) {
                         // Start of a new career box
-                        echo '<div class="border p-4 mb-4">';
+                        echo '<div class="border p-4 mb-4" style="color: #2e5072;" data-aos="fade-right" data-aos-delay="500" data-aos-duration="1000">';
                         
                         echo '<div class="row mb-3">';
                         
@@ -222,7 +222,6 @@ p {
                         echo '<a href="apply_form.php" class="btn btn-info">Apply Now</a>';
                         echo '</div>';
 
-                        // End of a new career box
                         echo '</div>';
                     }
                 } else {
@@ -234,7 +233,7 @@ p {
                 echo '<ul class="pagination justify-content-center">';
 
                 for ($i = 1; $i <= $total_pages; $i++) {
-                    echo '<li class="page-item' . ($i == $page ? ' active' : '') . '"><a class="page-link" href="career.php?page=' . $i . '">' . $i . '</a></li>';
+                    echo '<li class="page-item mr-1' . ($i == $page ? ' active' : '') . '"><a class="page-link" href="career.php?page=' . $i . '">' . $i . '</a></li>';
                 }
 
                 echo '</ul>';
@@ -246,8 +245,9 @@ p {
 
                 <!-- New Section with Images -->
 <section class="container mt-5">
-    <h4 class="mb-4 text-center">Areas of Practice</h4>
-    <div class="slideshow-container">
+    <h4 class="mb-1 text-center" data-aos="fade-down" data-aos-delay="500" data-aos-duration="1000">Areas of Practice</h4>
+    <hr class="m-auto" style="width: 100px; position: center; color: #2e5072;">
+    <div class="slideshow-container mt-3" data-aos="fade-up" data-aos-delay="500" data-aos-duration="1000">
         <div class="slideshow-wrapper">
             <div class="slideshow-item">
                 <img src="assets/images/others/1.jpg" alt="Image 1">

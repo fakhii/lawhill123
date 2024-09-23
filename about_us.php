@@ -118,8 +118,8 @@ p {
     <section class="about my-5" id="about">
         <div class="container">
             <div class="text-center my-5">
-                <h2 data-aos="fade-up" data-aos-delay="500" data-aos-duration="1000"><span style="color: #2e5072" class="fw-bold">Get to Know Us More</span></h2>
-                <hr class="w-25 m-auto">
+                <h3 data-aos="fade-up" data-aos-delay="500" data-aos-duration="1000"><span style="color: #2e5072" class="fw-bold">Get to Know Us More</span></h3>
+                <hr class="m-auto" style="width: 150px; position: center; color: #2e5072;">
             </div>
 
             <div class="row mt-4 justify-content-center bg-light shadow-none p-4" data-aos="fade-right" data-aos-delay="500" data-aos-duration="1000">
@@ -137,14 +137,14 @@ p {
     <section class="about my-5" id="why-choose-us">
         <div class="container">
             <div class="text-center my-5">
-                <h2 data-aos="fade-up" data-aos-delay="500" data-aos-duration="1000">
+                <h3 data-aos="fade-up" data-aos-delay="500" data-aos-duration="1000">
                     <span style="color: #2e5072" class="fw-bold">Why Choose Us</span>
-                </h2>
-                <hr class="w-25 m-auto">
+                </h3>
+                <hr class="m-auto" style="width: 130px; position: center; color: #2e5072;">
             </div>
 
             <div class="row">
-                <div class="container my-5">
+                <div class="container my-4">
                     <div class="row justify-content-center">
                             <!-- Mission Card -->
                             <div class="col-md-4">
@@ -213,8 +213,8 @@ p {
 
     <div class="row">
                     <div class="my-5 px-4" data-aos="fade-up" data-aos-delay="500" data-aos-duration="1000">
-                        <h5 class="text-center fw-bold" style="color: #2e5072">Our Intergrity</h5>
-                        <hr class="w-25 m-auto mt-2">
+                        <h3 class="text-center fw-bold" style="color: #2e5072">Our Intergrity</h3>
+                        <hr class="m-auto" style="width: 100px; position: center; color: #2e5072;">
                     </div>
 
                     <div class="row" data-aos="zoom-in" data-aos-delay="500" data-aos-duration="1000">
@@ -375,11 +375,11 @@ p {
     </section>
 
     <section id="" class="team">
-      <div class="container" data-aos="fade-up">
+      <div class="container mt-5" data-aos="fade-up">
 
         <div class="section-header mt-4">
-          <h4 class="text-center fw-bold" style="color: #2e5072">The Partners</h4>
-            <hr class="w-25 m-auto mt-2">
+          <h3 class="text-center fw-bold" style="color: #2e5072">The Partners</h3>
+          <hr class="m-auto" style="width: 100px; position: center; color: #2e5072;">
 
         </div>
 
@@ -544,28 +544,27 @@ p {
 
             <!-- Affiliations Section -->
         <section class="affiliations mt-5">
-            <div class="container">
-                <h4 class="text-center mb-4" style="color: #2e5072;">Our Affiliations</h4>
-                <!-- <hr class="w-25 m-auto mb-5"> -->
-
+            <div class="container mt-5">
+                <h4 class="text-center mb-2" style="color: #2e5072;">Our Affiliations</h4>
+                <hr class="m-auto" style="width: 100px; position: center; color: #2e5072;">
                 <!-- Carousel for Affiliates -->
-                <div id="affiliationCarousel" class="carousel slide" data-ride="carousel">
+                <div id="affiliationCarousel" class="carousel slide mt-5 mb-5" data-ride="carousel">
                     <div class="carousel-inner">
                         <div class="carousel-item active">
                             <div class="row justify-content-center">
                                 <!-- Affiliate 1 -->
                                 <div class="col-lg-4 col-md-6 col-sm-12 text-center">
-                                    <img src="assets/images/others/partner.png" class="img-fluid mb-3" alt="Affiliate 1 Logo">
+                                    <img src="assets/images/others/partner.png" class="img-fluid mb-3" alt="Affiliate 1 Logo" style="width: auto;">
                                     <p><strong>Andersen Global.</strong></p>
                                 </div>
                                 <!-- Affiliate 2 -->
                                 <div class="col-lg-4 col-md-6 col-sm-12 text-center">
-                                    <img src="assets/images/others/partner1.png" class="img-fluid mb-3" alt="Affiliate 2 Logo">
+                                    <img src="assets/images/others/partner1.png" class="img-fluid mb-3" alt="Affiliate 2 Logo" style="width: auto;">
                                     <p><strong>One Pacific Hotel.</strong></p>
                                 </div>
                                 <!-- Affiliate 3 -->
                                 <div class="col-lg-4 col-md-6 col-sm-12 text-center">
-                                    <img src="assets/images/others/partner2.png" class="img-fluid mb-3" alt="Affiliate 3 Logo">
+                                    <img src="assets/images/others/partner2.png" class="img-fluid mb-3" alt="Affiliate 3 Logo" style="width: auto;">
                                     <p><strong>NMB</strong></p>
                                 </div>
                             </div>
@@ -575,17 +574,17 @@ p {
                             <div class="row justify-content-center">
                                 <!-- Affiliate 4 -->
                                 <div class="col-lg-4 col-md-6 col-sm-12 text-center">
-                                    <img src="assets/images/others/partner3.png" class="img-fluid mb-3" alt="Affiliate 4 Logo">
+                                    <img src="assets/images/others/partner3.png" class="img-fluid mb-3" alt="Affiliate 4 Logo" style="width: auto;">
                                     <p><strong>CRDB</strong></p>
                                 </div>
                                 <!-- Affiliate 5 -->
                                 <div class="col-lg-4 col-md-6 col-sm-12 text-center">
-                                    <img src="assets/images/others/partner4.png" class="img-fluid mb-3" alt="Affiliate 5 Logo">
+                                    <img src="assets/images/others/partner4.png" class="img-fluid mb-3" alt="Affiliate 5 Logo" style="width: auto;">
                                     <p><strong>Tigo.</strong></p>
                                 </div>
                                 <!-- Affiliate 6 -->
                                 <div class="col-lg-4 col-md-6 col-sm-12 text-center">
-                                    <img src="assets/images/others/partner5.png" class="img-fluid mb-3" alt="Affiliate 6 Logo">
+                                    <img src="assets/images/others/partner5.png" class="img-fluid mb-3" alt="Affiliate 6 Logo" style="width: auto;">
                                     <p><strong>NHC.</strong></p>
                                 </div>
                             </div>

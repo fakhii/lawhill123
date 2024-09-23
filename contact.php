@@ -45,8 +45,8 @@ p {
     <section class="about my-5" id="about">
         <div class="container">
             <div class="text-center my-5">
-                <h4 data-aos="fade-up" data-aos-delay="500" data-aos-duration="1000"><span style="color: #2e5072" class="text-uppercase fw-bold">Get in Touch with us</span></h4>
-                <hr class="w-25 m-auto">
+                <h3 data-aos="fade-up" data-aos-delay="500" data-aos-duration="1000"><span style="color: #2e5072" class="">Get in Touch with us</span></h3>
+                <hr class="m-auto" style="width: 150px; position: center; color: #2e5072;">
             </div>
 
             <div class="row mt-4 justify-content-center bg-light shadow-none p-4" data-aos="fade-right" data-aos-delay="500" data-aos-duration="1000">
@@ -79,12 +79,12 @@ p {
         </div>
     </section>
 
-    <div class="section container mt-5" id="contact">
+    <div class="section container mt-3" id="contact">
         <div class="row">
             <div class="mt-5 text-center" data-aos="fade-up" data-aos-delay="500" data-aos-duration="1000">
                 <h3 class="fw-bold" style="color: #2e5072">Let's Talk</h3>
-                <hr class="w-25 m-auto">
-                <p>Get in touch with us using the enquiry form or contact details below</p>
+                <hr class="m-auto" style="width: 80px; position: center; color: #2e5072;">
+                <p class="mt-4">Get in touch with us using the enquiry form or contact details below</p>
             </div>
             <div class="col-lg-6 col-md-6 mb-5 bg-white shadow" data-aos="zoom-in" data-aos-delay="500" data-aos-duration="1000" style="border-bottom: 3px solid #2e5072;">
                 <h5 class="m-4">Send message</h5>
@@ -137,8 +137,6 @@ p {
                             </div>
                         </div>
                         <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3961.9746451010237!2d39.257410174995194!3d-6.772940193223914!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x185c4dcc50c194ff%3A0x47a798eac7e9678d!2sLawhill%20%26%20Co.%20Advocates!5e0!3m2!1sen!2stz!4v1716571335375!5m2!1sen!2stz" width="100%" height="290" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" style="border:0; width: 100%; height: 290px;"></iframe>
-
-                        <!-- <iframe class="mt-2" src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d12097.433213460943!2d-74.0062269!3d40.7101282!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0xb89d1fe6bc499443!2sDowntown+Conference+Center!5e0!3m2!1smk!2sbg!4v1539943755621" frameborder="0" style="border:0; width: 100%; height: 290px;" allowfullscreen></iframe> -->
                     </div>
                 </div>
             </div>

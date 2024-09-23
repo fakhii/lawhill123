@@ -17,6 +17,7 @@ if (isset($_POST['submit_event'])) {
     // Get form data
     $event_title = mysqli_real_escape_string($connection, $_POST['event_title']);
     $event_details = mysqli_real_escape_string($connection, $_POST['event_details']);
+    $category = mysqli_real_escape_string($connection, $_POST['category']);
 
     // Handle image uploads
     $event_img = $_FILES['event_img']['name'];
@@ -33,8 +34,8 @@ if (isset($_POST['submit_event'])) {
     
 
     // Insert data into the database
-    $query = "INSERT INTO events_tbl (event_title, event_details, event_img, event_date) 
-              VALUES ('$event_title', '$event_details', '$target_file_one', NOW())";
+    $query = "INSERT INTO events_tbl (event_title, event_details, category, event_img, event_date) 
+              VALUES ('$event_title', '$event_details', '$category','$target_file_one', NOW())";
     
     if (mysqli_query($connection, $query)) {
         // Redirect with success status
@@ -80,16 +81,24 @@ if (isset($_POST['submit_event'])) {
                 <div class="modal-body">
                     <form method="POST" action="" enctype="multipart/form-data">
                         <div class="form">
-                            <label class="form-label">News Title</label>
+                            <label class="form-label">News/Event Title</label>
                             <textarea name="event_title" class="form-control" placeholder="News Title" required></textarea>
                         </div>
                         <div class="form">
-                            <label class="form-label">News Details</label>
+                            <label class="form-label">News/Event Details</label>
                             <textarea name="event_details" class="form-control" placeholder="News Details" required></textarea>
+                        </div>
+                        <div class="form">
+                            <label class="form-label">Select Category</label>
+                            <select class="form-control" name="category">
+                            <option value="" disabled selected>Select Category</option>
+                                <option value="News">News</option>
+                                <option value="Event">Event</option>
+                            </select>
                         </div>
                         <div class="row">
                             <div class="col-md-4 ps-3 mb-3">
-                                    <label class="form-label">News Image One</label>
+                                    <label class="form-label">News/Event Image One</label>
                                     <input type="file" name="event_img" class="form-control" required>
                             </div>
                         </div>
@@ -122,7 +131,8 @@ if (isset($_POST['submit_event'])) {
                     echo '<th>S.no</th>';
                     echo '<th>Images</th>';
                     echo '<th>News Title</th>';
-                    echo '<th style="width: 400px;">News Details</th>';
+                    echo '<th style="width: 300px;">News Details</th>';
+                    echo '<th>Category</th>';
                     echo '<th>Date</th>';
                     echo '<th>Action</th>';
                     echo '</tr>';
@@ -134,16 +144,18 @@ if (isset($_POST['submit_event'])) {
                         $event_img = $row['event_img'];
                         $event_title = $row['event_title'];
                         $event_details = $row['event_details'];
+                        $category = $row['category'];
                         $event_date = $row['event_date'];
                         echo '<tr>';
                         echo '<td>' . $counter . '</td>';
                         echo '<td><img src="' . htmlspecialchars($event_img) . '" alt="' . htmlspecialchars($event_title) . '" style="width:100px; height:auto;"></td>';
                         echo '<td>' . htmlspecialchars($event_title) . '</td>';
                         echo '<td>' . htmlspecialchars($event_details) . '</td>';
+                        echo '<td>' . htmlspecialchars($category) . '</td>';
                         echo '<td>' . htmlspecialchars($event_date) . '</td>';
                         echo '<td>';
                         echo '<a href="edit_event.php?id=' . urlencode($id) . '" class="btn btn-outline-info"><i class="bi bi-pencil-square"></i></a> ';
-                        echo '<a href="delete_news.php?id=' . urlencode($id) . '" class="btn btn-outline-danger"><i class="bi bi-trash"></i></a>';
+                        echo '<a href="delete_events.php?id=' . urlencode($id) . '" class="btn btn-outline-danger" onclick="return confirm(\'Are you sure you want to delete this event?\');"><i class="bi bi-trash"></i></a>';
                         echo '</td>';
                         echo '</tr>';
 
@@ -192,7 +204,7 @@ if (isset($_POST['submit_event'])) {
                 }
             ],
             "pagingType": "full_numbers",
-            "pageLength": 5, // Set the number of rows per page
+            "pageLength": 3, // Set the number of rows per page
         });
 
         // Add the search functionality

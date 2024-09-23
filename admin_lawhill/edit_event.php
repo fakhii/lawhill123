@@ -39,7 +39,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 
     
     if (isset($_FILES['event_img']) && $_FILES['event_img']['error'] == 0) {
-        $targetDirectory = "assets/images/event_img/"; 
+        $targetDirectory = "assets/images/events_img/"; 
         $uploaded_file_name = basename($_FILES['event_img']['name']);
         $targetFile = $targetDirectory . $uploaded_file_name;
         $imageFileType = strtolower(pathinfo($targetFile, PATHINFO_EXTENSION));
@@ -99,17 +99,17 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
                 <form action="" method="POST" enctype="multipart/form-data">
                     <div class="row">
                     <div class="col-md-6 ps-0 mb-3">
-                        <label class="form-label">Article Title</label>
+                        <label class="form-label">Event/News Title</label>
                         <input type="text" class="form-control shadow-none" name="event_title" value="<?php echo $eventTitle; ?>">
                     </div>
                     <div class="col-md-6 ps-0 mb-3">
-                        <label class="form-label">Article Content</label>
+                        <label class="form-label">Event/News Content</label>
                         <textarea name="event_details" class="form-control" rows="5"><?php echo $eventContent; ?></textarea>
                     </div>
                     </div>
                     <div class="row">
                     <div class="col-md-6 ps-0 mb-3">
-                        <label class="form-label">Current Image</label><br>
+                        <label class="form-label">Event/News Current Image</label><br>
                         <img src="<?php echo $eventImg; ?>" alt="Event Image" width="220">
                     </div>
                     <div class="col-md-6 ps-0 mb-3">

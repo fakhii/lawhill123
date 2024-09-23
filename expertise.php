@@ -50,8 +50,8 @@ p {
     
     <section id="services-cards" class="services-cards p-2">
       <div class="container" data-aos="fade-up" style="text-align: justify;">
-        <h2 class="text-center mt-5" style="color: #2e5072;">Our Practise Areas</h2>
-        <hr class="w-25 m-auto">
+        <h3 class="text-center mt-5" style="color: #2e5072;">Our Practise Areas</h3>
+        <hr class="m-auto" style="width: 150px; position: center; color: #2e5072;">
         <p class="text-justify fs-6 mt-3" >LAWHILL key practice areas and wealth of experiences is on a broad spectrum of innovative
               taxation, energy law, oil and gas law, mining law and general commercial law. Additionally, in keeping with the dictates of the market – our team’s agility and business dynamism has
               enabled the firm provide services in emerging areas and in record time.</p>

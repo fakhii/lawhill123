@@ -24,7 +24,8 @@
     </button>
     <div class="collapse navbar-collapse" id="navbarSupportedContent">
       <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
-        <li class="nav-item <?= (basename($_SERVER['PHP_SELF']) == 'index.php') ? 'active' : ''; ?>">
+        <li class="nav-item <?= (basename($_SERVER['PHP_SELF']) == 'index.php')
+                   || (basename($_SERVER['PHP_SELF']) == 'news_details.php') ? 'active' : ''; ?>">
           <a class="nav-link text-dark" href="index.php">Home</a>
         </li>
         <li class="nav-item <?= (basename($_SERVER['PHP_SELF']) == 'about_us.php') ? 'active' : ''; ?>">
@@ -61,15 +62,12 @@
                                 || (basename($_SERVER['PHP_SELF']) == 'retail.php')
                                 || (basename($_SERVER['PHP_SELF']) == 'telecom.php')
         ? 'active' : ''; ?>">
-          <!-- <a class="nav-link text-dark" href="expertise.php">Expertise</a> -->
           <a class="nav-link dropdown-toggle text-dark" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
           Expertise
           </a>
           <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
             <li><a class="dropdown-item" href="expertise.php">Practise Area</a></li>
             <li><a class="dropdown-item" href="sector.php">Sectors involved</a></li>
-            <!-- <li><hr class="dropdown-divider"></li>
-            <li><a class="dropdown-item" href="#">Something else here</a></li> -->
           </ul>
         </li>
         <li class="nav-item dropdown">
@@ -96,8 +94,12 @@
                    || (basename($_SERVER['PHP_SELF']) == 'rehema_details.php')  ? 'active' : ''; ?>">
           <a class="nav-link text-dark" href="team.php">Team</a>
         </li>
+        <li class="nav-item <?= (basename($_SERVER['PHP_SELF']) == 'articles.php')
+                   || (basename($_SERVER['PHP_SELF']) == 'article-details.php') ? 'active' : ''; ?>">
+          <a class="nav-link text-dark" href="articles.php">Articles</a>
+        </li>
         <li class="nav-item <?= (basename($_SERVER['PHP_SELF']) == 'news.php')
-                   || (basename($_SERVER['PHP_SELF']) == 'news_details.php') ? 'active' : ''; ?>">
+                   || (basename($_SERVER['PHP_SELF']) == 'event_news_details.php') ? 'active' : ''; ?>">
           <a class="nav-link text-dark" href="news.php">News & Events</a>
         </li>
         <li class="nav-item <?= (basename($_SERVER['PHP_SELF']) == 'career.php') ? 'active' : ''; ?>">

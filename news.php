@@ -1,35 +1,37 @@
 <?php
-require ("admin_lawhill/include/connection.php");
+require("admin_lawhill/include/connection.php");
 
-// Fetch images from the database
-$query = "SELECT news_title, news_details, news_img_one FROM news_tbl ORDER BY news_date DESC LIMIT 1";
-$result = mysqli_query($connection, $query);
+// Set the number of events per page
+$events_per_page = 9;
 
-$images = [];
-if ($result) {
-    while ($row = mysqli_fetch_assoc($result)) {
-        $images[] = [
-            'news_img_one' => $row['news_img_one'],
-            
-        ];
-        $newsTitle[] = $row['news_title'];
-        $newsDetails[] = $row['news_details'];
-    }
-} else {
-    echo "Error: " . mysqli_error($connection);
-}
+// Determine the current page from the URL, default is 1
+$page = isset($_GET['page']) ? (int)$_GET['page'] : 1;
+$offset = ($page - 1) * $events_per_page;
 
+// Get the total number of events to calculate total pages
+$total_query = "SELECT COUNT(*) as total FROM events_tbl";
+$total_result = mysqli_query($connection, $total_query);
+$total_row = mysqli_fetch_assoc($total_result);
+$total_events = $total_row['total'];
 
-$query = "SELECT event_title, event_img, event_details FROM events_tbl ORDER BY event_date DESC LIMIT 1";
+// Calculate total pages needed
+$total_pages = ceil($total_events / $events_per_page);
+
+// Fetch only the events for the current page
+$query = "SELECT id, event_title, event_img, event_details, category, event_date FROM events_tbl ORDER BY event_date DESC LIMIT $offset, $events_per_page";
 $result = mysqli_query($connection, $query);
 
 $events = [];
 if ($result) {
     while ($row = mysqli_fetch_assoc($result)) {
         $events[] = [
+            'id' => $row['id'],
             'event_title' => $row['event_title'],
             'event_img' => $row['event_img'],
-            'event_details' => $row['event_details']
+            'event_details' => $row['event_details'],
+            'category' => $row['category'],
+            'event_date' => $row['event_date'],
+            
         ];
     }
 } else {
@@ -65,6 +67,32 @@ p {
   font-family: 'Times New Roman', sans-serif;
   font-weight: 400;
 } 
+
+.lifestyle .lifestyle-item {
+    position: relative;
+    overflow: hidden;
+}
+
+.lifestyle .lifestyle-item img {
+    transition: 0.5s;
+}
+
+.lifestyle .lifestyle-item:hover img {
+    transform: scale(1.2);
+}
+
+.lifestyle .lifestyle-item .lifestyle-content {
+    position: absolute;
+    width: 100%; 
+    height: 100%; 
+    top: 0; 
+    left: 0; 
+    padding: 20px; 
+    display: flex; 
+    flex-direction: column; 
+    background: rgba(0, 0, 0, 0.3);
+    border-radius: 10px;
+}
 </style>
 <body>
     <?php include_once 'include/top-social.php'; ?>
@@ -78,109 +106,75 @@ p {
         </div>
     </div>
     <section class="container-fluid team">
-    <div class="container" data-aos="fade-up">
-        <div class="section-header mt-4">
-            <h4 class="text-center fw-bold" style="color: #2e5072">
-                Latest News
-            </h4>
-            <hr class="w-25 m-auto mt-2">
-        </div>
-    </div>
-        <section class="py-3 py-md-5 py-xl-8">
-            <div class="container bg-light mb-5 p-4">
-                <?php if (empty($images)): ?>
-                    <p class="text-center text-secondary lead">No Records Found</p>
-                <?php else: ?>
-                <div class="row justify-content-md-center">
-                    <div class="col-12 col-md-10 col-lg-8 col-xl-7 col-xxl-6" data-aos="fade-up" data-aos-delay="500" data-aos-duration="1000">
-                        <p class="text-secondary text-center lead fs-5">
-                        <?php
-                            echo $newsTitle[0];
-                         ?>
-                        </p>
-                        </p>
-                        <hr class="w-50 mx-auto mb-3 mb-xl-9 border-dark-subtle">
-                    </div>
-                </div>
-                <div class="row">
-                    <div class="col-8 col-md-6 col-lg-7 mb-3" data-aos="fade-right" data-aos-delay="500" data-aos-duration="1000">
-                    <div id="carouselExampleCaptions" class="carousel slide" data-bs-ride="carousel">
-                        <div class="carousel-indicators">
-                            <?php foreach ($images as $index => $imageSet): ?>
-                                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="<?php echo $index; ?>" 
-                                    class="<?php echo $index === 0 ? 'active' : ''; ?>" 
-                                    aria-current="<?php echo $index === 0 ? 'true' : 'false'; ?>" 
-                                    aria-label="Slide <?php echo $index + 1; ?>"></button>
-                            <?php endforeach; ?>
-                        </div>
-                        <div class="carousel-inner">
-                            <?php foreach ($images as $index => $imageSet): ?>
-                                <div class="carousel-item <?php echo $index === 0 ? 'active' : ''; ?>">
-                                    <div id="nestedCarousel<?php echo $index; ?>" class="carousel slide" data-bs-ride="carousel">
-                                        <div class="carousel-inner">
-                                            <div class="carousel-item active">
-                                                <img src="admin_lawhill/<?php echo $imageSet['news_img_one']; ?>" class="d-block w-100" alt="Image 1" style="height: auto;">
-                                            </div>                                            
-                                        </div>
-                                        </button>
-                                    </div>
-                                </div>
-                            <?php endforeach; ?>
-                            </div>
-                    </div>
-                        <br>
-                    </div>
-                    <div class="col-4 col-md-6 col-lg-5 mb-3" data-aos="fade-left" data-aos-delay="500" data-aos-duration="1000">
-                        <p style="text-align: justify;">
-                        <?php 
-                        echo $newsDetails[0]; ?>
-                        </p>
-                    </div>
-                </div>
-                <?php endif; ?>
+        <div class="container" data-aos="fade-up">
+            <div class="section-header mt-4">
+                <h4 class="text-center fw-bold" style="color: #2e5072">
+                    Latest Events & News
+                </h4>
+                <hr class="m-auto" style="width: 180px; position: center; color: #2e5072;">
             </div>
-            <div class="container bg-light p-5">
-                <div class="section-header mb-3">
-                    <h4 class="text-center fw-bold" style="color: #2e5072">Latest Event</h4>
-                    <hr class="w-25 m-auto mt-2">
-                </div>
-                <?php if (empty($events)): ?>
-                    <p class="text-center text-secondary lead">No Records Found</p>
-                <?php else: ?>
-                <?php foreach ($events as $event): ?>
-                    <div class="row justify-content-md-center mb-4">
-                        <div class="col-12 col-md-10 col-lg-8 col-xl-7 col-xxl-6" data-aos="fade-up" data-aos-delay="500" data-aos-duration="1000">
-                            <p class="text-secondary text-center lead fs-5">
-                                <?php echo $event['event_title']; ?>
-                            </p>
-                            <hr class="w-50 mx-auto mb-3 mb-xl-9 border-dark-subtle">
-                        </div>
-                    </div>
-                    <div class="row">
-                        <div class="col-8 col-md-6 col-lg-7 mb-3" data-aos="fade-right" data-aos-delay="500" data-aos-duration="1000">
-                            <div id="carouselExampleCaptions<?php echo $event['event_title']; ?>" class="carousel slide" data-bs-ride="carousel">
-                                <div class="carousel-inner">
-                                    <div class="carousel-item active">
-                                        <img src="admin_lawhill/<?php echo $event['event_img']; ?>" class="d-block w-100" alt="<?php echo $event['event_title']; ?>" style="height: auto;">
+        </div>
+
+        <section class="py-3 py-md-5 py-xl-8">
+            <div class="mt-1 lifestyle">
+                <div class="row g-4">
+                    <?php if(!empty($events)): ?>
+                        <?php foreach($events as $event): ?>
+                            <div class="col-lg-4 col-md-3 col-sm-12">
+                                <div class="lifestyle-item rounded">
+                                    <img src="admin_lawhill/<?php echo $event['event_img']; ?>" class="img-fluid w-100 rounded" alt="<?php echo $event['event_title']; ?>">
+                                    <div class="lifestyle-content">
+                                        <div class="mt-auto">
+                                            <a href="event_news_details.php?id=<?php echo $event['id']; ?>" class="h4 text-white link-hover text-decoration-none"><?php echo $event['event_title']; ?></a>
+                                            <p class="small text-white"><?php echo $event['event_details']; ?></p>
+                                            <div class="d-flex justify-content-between mt-4">
+                                                <span class="small text-white"><?php echo $event['category']; ?></span>
+                                                <small class="text-white d-block"><i class="bi bi-calendar-event"></i> <?php echo date('d/m/Y', strtotime($event['event_date'])); ?></small>
+                                            </div>
+                                        </div>
                                     </div>
                                 </div>
                             </div>
-                        </div>
-                        <div class="col-4 col-md-6 col-lg-5 mb-3" data-aos="fade-left" data-aos-delay="500" data-aos-duration="1000">
-                            <p style="text-align: justify;">
-                                <?php echo $event['event_details']; ?>
-                            </p>
-                        </div>
-                    </div>
-                <?php endforeach; ?>
-                <?php endif; ?>
+                        <?php endforeach; ?>
+                    <?php else: ?>
+                        <p class="text-center p-4 bg-light">No events available at this time.</p>
+                    <?php endif; ?>
+                </div>
             </div>
         </section>
+        <div class="pagination mt-4">
+            <nav aria-label="Page navigation">
+                <ul class="pagination justify-content-center">
+                    <?php if ($page > 1): ?>
+                        <li class="page-item">
+                            <a class="page-link" href="?page=<?php echo $page - 1; ?>" aria-label="Previous">
+                                <span aria-hidden="true">&laquo;</span>
+                            </a>
+                        </li>
+                    <?php endif; ?>
+
+                    <?php for ($i = 1; $i <= $total_pages; $i++): ?>
+                        <li class="page-item mr-1 <?php echo ($i == $page) ? 'active' : ''; ?>">
+                            <a class="page-link" href="?page=<?php echo $i; ?>"><?php echo $i; ?></a>
+                        </li>
+                    <?php endfor; ?>
+
+                    <?php if ($page < $total_pages): ?>
+                        <li class="page-item">
+                            <a class="page-link" href="?page=<?php echo $page + 1; ?>" aria-label="Next">
+                                <span aria-hidden="true">&raquo;</span>
+                            </a>
+                        </li>
+                    <?php endif; ?>
+                </ul>
+            </nav>
+        </div>
         <section class="footer mt-2" style="background-color: #2e5072">
             <div class="row">
                 <?php require("include/footer.php"); ?>
             </div>
         </section>
+    </section>
     <script src="assets/swiper/swiper-bundle.min.js"></script>
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
     <script>AOS.init();</script>
