@@ -94,13 +94,17 @@
                    || (basename($_SERVER['PHP_SELF']) == 'rehema_details.php')  ? 'active' : ''; ?>">
           <a class="nav-link text-dark" href="team.php">Team</a>
         </li>
-        <li class="nav-item <?= (basename($_SERVER['PHP_SELF']) == 'articles.php')
-                   || (basename($_SERVER['PHP_SELF']) == 'article-details.php') ? 'active' : ''; ?>">
-          <a class="nav-link text-dark" href="articles.php">Articles</a>
-        </li>
-        <li class="nav-item <?= (basename($_SERVER['PHP_SELF']) == 'news.php')
-                   || (basename($_SERVER['PHP_SELF']) == 'event_news_details.php') ? 'active' : ''; ?>">
-          <a class="nav-link text-dark" href="news.php">News & Events</a>
+        <li class="nav-item dropdown  <?= (basename($_SERVER['PHP_SELF']) == 'articles.php')
+                  || (basename($_SERVER['PHP_SELF']) == 'news.php')
+                  || (basename($_SERVER['PHP_SELF']) == 'article-details.php')
+                  || (basename($_SERVER['PHP_SELF']) == 'event_news_details.php')  ? 'active' : ''; ?>">
+          <a class="nav-link dropdown-toggle text-dark" href="#" id="insightsDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Insights
+          </a>
+          <ul class="dropdown-menu" aria-labelledby="insightsDropdown">
+            <li><a class="dropdown-item" href="articles.php">Articles</a></li>
+            <li><a class="dropdown-item" href="news.php">News & Events</a></li>
+          </ul>
         </li>
         <li class="nav-item <?= (basename($_SERVER['PHP_SELF']) == 'career.php') ? 'active' : ''; ?>">
           <a class="nav-link text-dark" href="career.php">Careers</a>

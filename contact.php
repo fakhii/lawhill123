@@ -34,7 +34,7 @@ p {
     <?php include_once 'include/top-social.php'; ?>
     <?php include_once 'include/header.php'; ?>
     <div class="container-fluid">
-        <div class="jumbotron jumbotron p-5" id="contact" style="background: linear-gradient(rgba(27, 47, 69, 0.8), rgba(27, 47, 69, 0.8)), url('assets/images/others/11.png') center center; background-size: cover;padding: 100px 0;">
+        <div class="jumbotron jumbotron p-5" id="contact" style="background: linear-gradient(rgba(27, 47, 69, 0.8), rgba(27, 47, 69, 0.8)), url('assets/images/others/contact-header.jpg') center center; background-size: cover;padding: 100px 0;">
             <div class="container">
                 <h1 class="display-4 text-white text-center">Contact us</h1>
                 <p class="lead text-white text-center"><a href="index.php" class="text-decoration-none text-white">Home</a> / <a href="contact.php" class="text-decoration-none">Contact Us</a></p>

@@ -311,7 +311,7 @@ p {
       </div>
 
             <div class="d-flex justify-content-center mt-4" data-aos="fade-down" data-aos-delay="500" data-aos-duration="1000">
-                <a href="about_us.php" class="btn text-decoration-none" style="background-color: #2e5072; color: white;">
+                <a href="articles.php" class="btn text-decoration-none" style="background-color: #2e5072; color: white;">
                     <span>More Articles</span>
                 </a>
                 
@@ -319,7 +319,7 @@ p {
     </div>
 	</section>
 
-                 <!-- New Section with Images -->
+                 <!-- New Section Pacticee area -->
         <section class="container mt-5 mb-5">
           <div class="text-center my-5">
             <h4 data-aos="fade-up" data-aos-delay="500" data-aos-duration="1000"> <span style="color: #2e5072;">Area of Practice</span></h4>

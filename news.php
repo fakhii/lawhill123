@@ -126,7 +126,6 @@ p {
                                     <div class="lifestyle-content">
                                         <div class="mt-auto">
                                             <a href="event_news_details.php?id=<?php echo $event['id']; ?>" class="h4 text-white link-hover text-decoration-none"><?php echo $event['event_title']; ?></a>
-                                            <p class="small text-white"><?php echo $event['event_details']; ?></p>
                                             <div class="d-flex justify-content-between mt-4">
                                                 <span class="small text-white"><?php echo $event['category']; ?></span>
                                                 <small class="text-white d-block"><i class="bi bi-calendar-event"></i> <?php echo date('d/m/Y', strtotime($event['event_date'])); ?></small>

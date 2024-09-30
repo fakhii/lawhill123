@@ -98,6 +98,32 @@ p {
     border-radius: 3px 0 0 3px;
 }
 
+.lifestyle .lifestyle-item {
+    position: relative;
+    overflow: hidden;
+}
+
+.lifestyle .lifestyle-item img {
+    transition: 0.5s;
+}
+
+.lifestyle .lifestyle-item:hover img {
+    transform: scale(1.2);
+}
+
+.lifestyle .lifestyle-item .lifestyle-content {
+    position: absolute;
+    width: 100%; 
+    height: 100%; 
+    top: 0; 
+    left: 0; 
+    padding: 20px; 
+    display: flex; 
+    flex-direction: column; 
+    background: rgba(0, 0, 0, 0.3);
+    border-radius: 10px;
+}
+
 </style>
 <body>
     <?php include_once 'include/top-social.php'; ?>
@@ -273,6 +299,102 @@ p {
         <a class="next" onclick="moveSlide(1)">&#10095;</a>
     </div>
 </section>
+
+
+<section class="container team">
+  <div class="container" data-aos="fade-up">
+    <div class="section-header mt-4">
+      <h4 class="text-center fw-bold" style="color: #2e5072">Latest Events & News</h4>
+      <hr class="m-auto" style="width: 180px; color: #2e5072;">
+    </div>
+  </div>
+
+  <!-- Events & News Section -->
+  <section class="py-3 py-md-5 py-xl-8">
+    <div class="mt-1 lifestyle">
+      <div class="row g-4">
+        <!-- Event Item 1 -->
+        <div class="col-lg-4 col-md-3 col-sm-12">
+          <div class="lifestyle-item rounded">
+            <img src="assets/images/others/1.jpg" class="img-fluid w-100 rounded" alt="Event Title 1">
+            <div class="lifestyle-content">
+              <div class="mt-auto">
+                <a href="taxation.php" class="h4 text-white link-hover text-decoration-none">Event Title 1</a>
+                <p class="small text-white">Brief details of the event will go here. This can be a description of what the event is about.</p>
+                <div class="d-flex justify-content-between mt-4">
+                  <span class="small text-white">Category 1</span>
+                  <small class="text-white d-block">
+                    <i class="bi bi-calendar-event"></i> 23/09/2024
+                  </small>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Event Item 2 -->
+        <div class="col-lg-4 col-md-3 col-sm-12">
+          <div class="lifestyle-item rounded">
+            <img src="assets/images/others/2.jpg" class="img-fluid w-100 rounded" alt="Event Title 2">
+            <div class="lifestyle-content">
+              <div class="mt-auto">
+                <a href="oil.php" class="h4 text-white link-hover text-decoration-none">Event Title 2</a>
+                <p class="small text-white">Details for the second event go here. Summarize the key points or description.</p>
+                <div class="d-flex justify-content-between mt-4">
+                  <span class="small text-white">Category 2</span>
+                  <small class="text-white d-block">
+                    <i class="bi bi-calendar-event"></i> 24/09/2024
+                  </small>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Event Item 3 -->
+        <div class="col-lg-4 col-md-3 col-sm-12">
+          <div class="lifestyle-item rounded">
+            <img src="assets/images/others/3.jpg" class="img-fluid w-100 rounded" alt="Event Title 3">
+            <div class="lifestyle-content">
+              <div class="mt-auto">
+                <a href="corporate.php" class="h4 text-white link-hover text-decoration-none">Event Title 3</a>
+                <p class="small text-white">Details for the third event can be placed here. You can explain the event briefly.</p>
+                <div class="d-flex justify-content-between mt-4">
+                  <span class="small text-white">Category 3</span>
+                  <small class="text-white d-block">
+                    <i class="bi bi-calendar-event"></i> 25/09/2024
+                  </small>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Pagination (Static Example) -->
+  <div class="pagination mt-4">
+    <nav aria-label="Page navigation">
+      <ul class="pagination justify-content-center">
+        <li class="page-item">
+          <a class="page-link" href="?page=1" aria-label="Previous">
+            <span aria-hidden="true">&laquo;</span>
+          </a>
+        </li>
+        <li class="page-item active"><a class="page-link" href="?page=1">1</a></li>
+        <li class="page-item"><a class="page-link" href="?page=2">2</a></li>
+        <li class="page-item">
+          <a class="page-link" href="?page=2" aria-label="Next">
+            <span aria-hidden="true">&raquo;</span>
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </div>
+</section>
+
 
     <section class="footer mt-2" style="background-color: #2e5072">
         <div class="row">

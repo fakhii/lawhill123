@@ -141,8 +141,8 @@ p {
                     </div>
                     <div class="member-info">
                         <h4><a href="thompson_details.php" class="text-decoration-none">Thompson Mathew Luhanga</a></h4>
-                        <span style="color: black; font-weight: bold; font-size: 15px;">Practice Head, Senior Partner</span>
-                        <span style="color: black;">Telecommunication, Investment, Corporate and Commercial</span>
+                            <span style="color: black; font-weight: bold; font-size: 15px;">Practice Head, Senior Partner</span>
+                            <span style="color: black;">Telecommunication, Investment, Corporate and Commercial</span>
                     </div>
                 </div>
             </div><!-- End Team Member -->
