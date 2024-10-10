@@ -391,8 +391,8 @@ p {
                         </div>
                     </div>
                     <div class="member-info">
-                        <h4>Ramadhani Muhidini</h4>
-                        <span>Dispatch Rider</span>
+                        <h4><a href="rama_details.php" class="text-decoration-none">Ramadhani Muhidini</a></h4>
+                        <span style="color: black; font-weight: bold; font-size: 15px;">Dipatch Rider</span>
                     </div>
                 </div>
             </div><!-- End Team Member -->
@@ -414,26 +414,6 @@ p {
                     </div>
                 </div>
             </div><!-- End Team Member -->
-
-            <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="100">
-                <div class="team-member">
-                    <div class="member-img">
-                        <img src="assets/images/members/sabrina.png" class="img-fluid" alt="">
-                        <div class="social">
-                            <a href=""><i class="bi bi-twitter"></i></a>
-                            <a href=""><i class="bi bi-facebook"></i></a>
-                            <a href=""><i class="bi bi-instagram"></i></a>
-                            <a href=""><i class="bi bi-linkedin"></i></a>
-                        </div>
-                    </div>
-                    <div class="member-info">
-                    <h4><a href="#" class="text-decoration-none">Miss. Sabrina Nassoro Kazingo</a></h4>
-                        <h4></h4>
-                        <span style="color: black; font-weight: bold; font-size: 15px;">Accountant-Intern</span>
-                    </div>
-                </div>
-            </div><!-- End Team Member -->
-
         </div>
     </section>
 

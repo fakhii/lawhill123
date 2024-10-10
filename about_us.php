@@ -30,51 +30,6 @@ p {
   font-family: 'Times New Roman', sans-serif;
   font-weight: 400;
 } 
-
-/* Flip Card Container */
-.flip-card {
-  background-color: transparent;
-  width: 100%;
-  height: 300px;
-  perspective: 1000px; /* Remove this if not needed */
-}
-
-.flip-card-inner {
-  position: relative;
-  width: 100%;
-  height: 100%;
-  text-align: center;
-  transition: transform 0.8s;
-  transform-style: preserve-3d;
-}
-
-.flip-card:hover .flip-card-inner {
-  transform: rotateY(180deg);
-}
-
-.flip-card-front, .flip-card-back {
-  position: absolute;
-  width: 100%;
-  height: 100%;
-  backface-visibility: hidden;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  padding: 20px;
-}
-
-.flip-card-front {
-  background-color: #2e5072;
-  color: white;
-}
-
-.flip-card-back {
-  background-color: white;
-  color: black;
-  transform: rotateY(180deg);
-  text-align: justify;
-}
-
 /* Icon Styling */
 .icon {
   font-size: 3rem;
@@ -102,9 +57,187 @@ p {
     background-color: #2e5072;
     border-radius: 50%;
 }
+
+.section-title {
+    text-align: center;
+    margin-bottom: 40px;
+}
+.about-section {
+    padding: 60px 0;
+}
+.about-section:hover {
+    background-color: #f7f7f7;
+    transition: background-color 0.3s ease;
+}
+.about-section h2 {
+    font-size: 36px;
+}
+.about-section .content {
+    margin-top: 20px;
+    font-size: 18px;
+}
+.hover-effect:hover {
+    transform: scale(1.05);
+    transition: all 0.3s ease-in-out;
+}
+.card {
+background-color: #f8f9fa;
+border: none;
+border-radius: 10px;
+transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.hover-card:hover {
+transform: scale(1.05);
+box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.1);
+}
+.icon {
+font-size: 40px;
+margin-bottom: 15px;
+}
+.card-title {
+font-size: 24px;
+font-weight: 600;
+margin-bottom: 15px;
+}
+.card-text {
+font-size: 16px;
+color: #6c757d;
+}
+
+/* General Styling */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* body {
+  font-family: 'Arial', sans-serif;
+} */
+
+/* .container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+} */
+
+/* Flexbox for Layout */
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Image Section (Left Side) */
+.image-column {
+  flex: 1;
+  position: relative;
+}
+
+.philosophy-image {
+  width: 100%;
+  height: auto;
+  border-radius: 5px;
+}
+
+.navigation {
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+}
+
+.previous, .next {
+  color: #000;
+  text-decoration: none;
+  margin-right: 10px;
+}
+
+.previous:hover, .next:hover {
+  text-decoration: underline;
+}
+
+/* Text Section (Right Side) */
+.text-column {
+  flex: 1;
+  padding-left: 50px;
+}
+
+/* Hide and show text content */
+.text-item {
+  display: none;
+  opacity: 0;
+  transition: opacity 1s ease;
+}
+
+.text-item.active {
+  display: block;
+  opacity: 1;
+}
+
+/* Styling for Headers, Paragraphs, and Buttons */
+h3 {
+  font-size: 24px;
+  color: #2e5072;
+  margin-bottom: 10px;
+  position: relative;
+}
+
+h3::after {
+  content: '';
+  width: 50px;
+  height: 3px;
+  /* background-color: #2e5072; */
+  display: block;
+  margin-top: 5px;
+}
+
+h1 {
+  font-size: 36px;
+  font-weight: bold;
+  color: #000;
+  margin-bottom: 20px;
+}
+
+p {
+  font-size: 16px;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.read-more-btn {
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: #2e5072;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+.read-more-btn:hover {
+  background-color: #2e5072;
+}
+
+/* Style for Next Text Button */
+.next-text-btn {
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: #2e5072;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: bold;
+  margin-top: 20px;
+  cursor: pointer;
+  border: none;
+}
+
+.next-text-btn:hover {
+  background-color: #2e5072;
+}
 </style>
 <body>
-    <?php include_once 'include/top-social.php'; ?>
+<?php include_once 'include/top-social.php'; ?>
     <?php include_once 'include/header.php'; ?>
     <div class="container-fluid">
         <div class="jumbotron jumbotron p-5">
@@ -132,232 +265,96 @@ p {
                         Our areas of practice covers all aspects of corporate and commercial matters, including but not limited to Taxation; Corporate and Commercial Transactions; Aviation, Employment, Labour and Immigration; Construction Engineering and Infrastructure; Project Financing and Banking; Private Public Partnerships (P3s); Investment and International Trade; Trademarks, Patents and Copyright; Mining; Emerging areas of Oil and Gas, both Regulatory and Fiscal Regimes; Competition Law; Financial and Securities Regulation, Financial Leasing; Environmental Law and Telecommunications Law.</p>
                     </div>                
             </div>
+    </section>
 
-                <!-- Why Choose Us Flip Cards -->
-    <section class="about my-5" id="why-choose-us">
-        <div class="container">
-            <div class="text-center my-5">
-                <h3 data-aos="fade-up" data-aos-delay="500" data-aos-duration="1000">
-                    <span style="color: #2e5072" class="fw-bold">Why Choose Us</span>
-                </h3>
-                <hr class="m-auto" style="width: 130px; position: center; color: #2e5072;">
-            </div>
-
-            <div class="row">
-                <div class="container my-4">
-                    <div class="row justify-content-center">
-                            <!-- Mission Card -->
-                            <div class="col-md-4">
-                                <div class="flip-card">
-                                    <div class="flip-card-inner">
-                                        <!-- Front Side -->
-                                        <div class="flip-card-front">
-                                            <i class="fas fa-bullseye icon"></i>
-                                            <h3>Our Mission</h3>
-                                        </div>
-                                        <!-- Back Side -->
-                                        <div class="flip-card-back">
-                                            <p>
-                                            We help businesses navigate through the challenging taxation and corporate environment by providing clear and effective legal counsel that aligns with our client's business goals.
-                                            </p>
-                                        </div>
-                                    </div>
-                                </div>
+        <section class="about-section" data-aos="fade-up" data-aos-duration="1000">
+            <div class="container">
+                <div class="section-title">
+                    <h2>Why Choose Us</h2>
+                    <hr class="m-auto" style="width: 400px; position: center; color: #2e5072;">
+                </div>
+                <div class="row text-center">
+                    <div class="col-md-4">
+                        <div class="card hover-card p-4" data-aos="zoom-in" data-aos-duration="800">
+                            <div class="icon mb-3">
+                                <i class="bi bi-bullseye" style="font-size: 40px; color: #007bff;"></i>
                             </div>
-
-                            <!-- Vision Card -->
-                            <div class="col-md-4">
-                                <div class="flip-card">
-                                    <div class="flip-card-inner">
-                                        <!-- Front Side -->
-                                        <div class="flip-card-front">
-                                            <i class="fas fa-eye icon"></i>
-                                            <h3>Our Vision</h3>
-                                        </div>
-                                        <!-- Back Side -->
-                                        <div class="flip-card-back">
-                                            <p>
-                                            To remain the Premier Tax and Corporate Law Firm in Tanzania with a global reach while ensuring our clients receive the highest quality service.
-                                            </p>
-                                        </div>
-                                    </div>
-                                </div>
+                            <h4 class="card-title">Our Mission</h4>
+                            <p class="card-text">We help businesses navigate through the challenging taxation and corporate environment by providing clear and effective legal counsel that aligns with our client's business goals.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card hover-card p-4" data-aos="zoom-in" data-aos-duration="1000">
+                            <div class="icon mb-3">
+                                <i class="bi bi-lightbulb" style="font-size: 40px; color: #28a745;"></i>
                             </div>
-
-                            <!-- Core Values Card -->
-                            <div class="col-md-4">
-                                <div class="flip-card">
-                                    <div class="flip-card-inner">
-                                        <!-- Front Side -->
-                                        <div class="flip-card-front">
-                                            <i class="fas fa-balance-scale icon"></i>
-                                            <h3>Our Core Values</h3>
-                                        </div>
-                                        <!-- Back Side -->
-                                        <div class="flip-card-back">
-                                            <ul style="list-style-type: none;">
-                                            <li>Accountability and Transparency</li>
-                                            <li>Professionalism</li>
-                                            <li>Teamwork and Empowerment</li>
-                                            <li>Responsiveness and Agility</li>
-                                            </ul>
-                                        </div>
-                                    </div>
-                                </div>
+                            <h4 class="card-title">Our Vision</h4>
+                            <p class="card-text">To remain the Premier Tax and Corporate Law Firm in Tanzania with a global reach while ensuring our clients receive the highest quality service.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card hover-card p-4" data-aos="zoom-in" data-aos-duration="1200">
+                            <div class="icon mb-3">
+                                <i class="bi bi-gem" style="font-size: 40px; color: #dc3545;"></i>
                             </div>
+                            <h4 class="card-title">Core Values</h4>
+                            <p class="card-text">
+                            <ul class="description" style="text-align: start;">
+                                <li>Accountability and Transparency</li>
+                                <li>Professionalism</li>
+                                <li>Teamwork and Empowerment</li>
+                                <li>Responsiveness and Agility</li>
+                            </ul>
+                            </p>
+                        </div>
                     </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <div class="row">
-                    <div class="my-5 px-4" data-aos="fade-up" data-aos-delay="500" data-aos-duration="1000">
-                        <h3 class="text-center fw-bold" style="color: #2e5072">Our Intergrity</h3>
-                        <hr class="m-auto" style="width: 100px; position: center; color: #2e5072;">
-                    </div>
+    <section class="philosophy-section">
+        <div class="container" style="max-width: 1200px; margin:0 auto; padding: 20px;">
+            <div class="row">
+                <!-- Image Section -->
+                <div class="image-column">
+                    <img src="assets/images/others/aaa.jpg" alt="Team Image" class="philosophy-image" />
+                </div>
 
-                    <div class="row" data-aos="zoom-in" data-aos-delay="500" data-aos-duration="1000">
-                    <div class="col-sm-12 col-md-8 col-lg-6 col-12">
-                        <div id="imageCarousel" class="carousel slide" data-ride="carousel">
-                            <ol class="carousel-indicators">
-                            <li data-target="#imageCarousel" data-slide-to="0" class="active"></li>
-                            <li data-target="#imageCarousel" data-slide-to="1"></li>
-                            <li data-target="#imageCarousel" data-slide-to="2"></li>
-                            </ol>
-                            <div class="carousel-inner">
-                            <div class="carousel-item active">
-                                <img src="assets/images/others/aaa.jpg" class="d-block w-100" alt="Slide 1" style="height: auto;">
-                            </div>
-                            <div class="carousel-item">
-                                <img src="assets/images/others/aaa.jpg" class="d-block w-100" alt="Slide 2" style="height: auto;">
-                            </div>
-                            <div class="carousel-item">
-                                <img src="assets/images/others/aaa.jpg" class="d-block w-100" alt="Slide 3" style="height: auto;">
-                            </div>
-                            </div>
-                            <a class="carousel-control-prev" href="#imageCarousel" role="button" data-slide="prev">
-                            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-                            <span class="sr-only">Previous</span>
-                            </a>
-                            <a class="carousel-control-next" href="#imageCarousel" role="button" data-slide="next">
-                            <span class="carousel-control-next-icon" aria-hidden="true"></span>
-                            <span class="sr-only">Next</span>
-                            </a>
+                <!-- Text Section -->
+                <div class="text-column">
+                    <div class="text-content" id="textContent">
+                        <!-- Philosophy Content (default) -->
+                        <div class="text-item active">
+                            <h1>Our Philosophy</h1>
+                            <p>Putting ourselves in our clients’ shoes and striving at meeting our clients’ expectation. Our team always strives at exceeding our clients’ expectations by providing accurate, timely and services at international standards.<br>
+                                We take ownership of your legal affairs pertaining to your businesses and in so doing, we indirectly take ownership of your businesses. By putting ourselves in your shoes, we own the process and the output, this gives us a rare opportunity of understanding your needs and strive at ensuring that they are realized in the most cost-effective way.<br>
+                                At LAWHILL, you will be accorded with the best services that drive our team’s vision.</p>
+                            <!-- <a href="#" class="read-more-btn">Read More →</a> -->
+                        </div>
+
+                        <!-- Quality Control Content -->
+                        <div class="text-item">
+                            <h1>Our Quality Control.</h1>
+                            <p>Dr. Erasmo is tasked with the overall overseeing of the quality of outputs generated by the Firm’s professional and non-professional workforce. In practice, all complex and legal assignments, especially those involving contentious matters, the responsible Partner subjects all correspondences with clients and court documents to a process of quality control before being sent out.<br><br>
+                                As a professional rule, LAWHILL acts on actual or potential conflict of interest in servicing clients. If a possible conflict is likely to arise, it will be up to the Firm, taking account of 
+                                legal constraints, applicable professional rules and other clients’ interests and wishes, to decide whether it may properly act for both parties, 
+                                for one only, or for neither of them.</p>
+                            <!-- <a href="#" class="read-more-btn">Read More →</a> -->
+                        </div>
+
+                        <!-- Customer Care Content -->
+                        <div class="text-item">
+                            <h1>Customer Care & Grievances.</h1>
+                            <p>Our Attorneys can be reached at short notices and would effectively and efficiently serve clients as required. The Firm periodically updates clients on laws/regulations and recent court decisions affecting their particular industries as part of value addition.<br><br>
+                                Whenever a client feels aggrieved, the Firm’s policy is to urge the client initially raise the matter with the person(s) concerned, and if the client is unwilling to speak to the person(s) concerned - clients can contact the person with overall responsibility for the matter.</p>
+                            <!-- <a href="#" class="read-more-btn">Read More →</a> -->
                         </div>
                     </div>
-                        
 
-                        <div class="col-sm-12 col-md-8 col-lg-6 col-12">
-
-                            <div class="accordion" id="accordionExample">
-                            <div class="accordion-item">
-                                <h2 class="accordion-header" id="headingOne">
-                                    <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
-                                        <span style="color: #2e5072">Our Intergrity</span>
-                                    </button>
-                                </h2>
-                                <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne" data-bs-parent="#accordionExample">
-                                    <div class="accordion-body" style="text-align: justify;">
-                                        <strong style="color:  #2e5072">Putting Ourselves in Our Client’s Shoes! </strong><br>
-                                        Putting ourselves in our clients’ shoes and striving at meeting our clients’ expectation. Our team always strives at exceeding our clients’ expectations by providing accurate, timely and services at international standards.<br>
-                                        We take ownership of your legal affairs pertaining to your businesses and in so doing, we indirectly take ownership of your businesses. By putting ourselves in your shoes, we own the process and the output, this gives us a rare opportunity of understanding your needs and strive at ensuring that they are realized in the most cost-effective way.<br>
-                                        At LAWHILL, you will be accorded with the best services that drive our team’s vision.
-                                    </div>
-                                </div>
-                            </div>
-
-                            <!-- <div class="accordion-item">
-                                <h2 class="accordion-header" id="headingTwo">
-                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
-                                        Our Vision
-                                    </button>
-                                </h2>
-                                <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#accordionExample">
-                                    <div class="accordion-body" style="text-align: justify;">
-                                        <strong style="color:  #2e5072">LAWHILL </strong><br>
-                                        To remain the Premier Tax and Corporate Law Firm in Tanzania with a global reach that provides professional legal services in a timely, cost effective and efficient manner.
-                                    </div>
-                                </div>
-                            </div> -->
-
-                            <!-- <div class="accordion-item">
-                                <h2 class="accordion-header" id="headingThree">
-                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
-                                    Our Core Value
-                                    </button>
-                                </h2>
-                                <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#accordionExample">
-                                    <div class="accordion-body">
-                                        <strong style="color:  #2e5072">LAWHILL </strong><br>
-                                        <ol>
-                                            <li>Accountability and Transparency</li>
-                                            <li>Professionalism</li>
-                                            <li>Honest and Integrity</li>
-                                            <li>Team work and Empowerment</li>
-                                            <li>Responsiveness and Agility</li>
-                                            <li>Confidentiality</li>
-                                            <li>Innovativeness</li>
-                                        </ol>
-                                    </div>
-                                </div>
-                            </div> -->
-
-                            <!-- <div class="accordion-item">
-                                <h2 class="accordion-header" id="headingOne">
-                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
-                                    Our Philosophy
-                                    </button>
-                                </h2>
-                                <div id="collapseOne" class="accordion-collapse collapse" aria-labelledby="headingOne" data-bs-parent="#accordionExample">
-                                    <div class="accordion-body" style="text-align: justify;">
-                                        <strong style="color:  #2e5072">Putting Ourselves in Our Client’s Shoes! </strong><br>
-                                        Putting ourselves in our clients’ shoes and striving at meeting our clients’ expectation. Our team always strives at exceeding our clients’ expectations by providing accurate, timely and services at international standards.<br>
-                                        We take ownership of your legal affairs pertaining to your businesses and in so doing, we indirectly take ownership of your businesses. By putting ourselves in your shoes, we own the process and the output, this gives us a rare opportunity of understanding your needs and strive at ensuring that they are realized in the most cost-effective way.<br>
-                                        At LAWHILL, you will be accorded with the best services that drive our team’s vision.
-                                    </div>
-                                </div>
-                            </div> -->
-
-                            <div class="accordion-item">
-                                <h2 class="accordion-header" id="headingFive">
-                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFive" aria-expanded="false" aria-controls="collapseFive">
-                                        Our Quality Control
-                                    </button>
-                                </h2>
-                                <div id="collapseFive" class="accordion-collapse collapse" aria-labelledby="headingFive" data-bs-parent="#accordionExample">
-                                    <div class="accordion-body" style="text-align: justify;">
-                                        <strong style="color:  #2e5072">LAWHILL </strong><br> 
-                                        Dr. Erasmo is tasked with the overall overseeing of the quality of outputs generated by the Firm’s professional and non-professional workforce. In practice, all complex and legal assignments, especially those involving contentious matters, the responsible Partner subjects all correspondences with clients and court documents to a process of quality control before being sent out.<br><br>
-                                        As a professional rule, LAWHILL acts on actual or potential conflict of interest in servicing clients. If a possible conflict is likely to arise, it will be up to the Firm, taking account of 
-                                        legal constraints, applicable professional rules and other clients’ interests and wishes, to decide whether it may properly act for both parties, 
-                                        for one only, or for neither of them.
-                                    </div>
-                                </div>
-                            </div>
-
-                            <div class="accordion-item">
-                                <h2 class="accordion-header" id="headingSix">
-                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSix" aria-expanded="false" aria-controls="collapseSix">
-                                        Customer Care & Grievances
-                                    </button>
-                                </h2>
-                                <div id="collapseSix" class="accordion-collapse collapse" aria-labelledby="headingSix" data-bs-parent="#accordionExample">
-                                    <div class="accordion-body" style="text-align: justify;">
-                                        <strong style="color:  #2e5072">LAWHILL </strong><br>
-                                        Our Attorneys can be reached at short notices and would effectively and efficiently serve clients as required. The Firm periodically updates clients on laws/regulations and recent court decisions affecting their particular industries as part of value addition.<br><br>
-                                        Whenever a client feels aggrieved, the Firm’s policy is to urge the client initially raise the matter with the person(s) concerned, and if the client is unwilling to speak to the person(s) concerned - clients can contact the person with overall responsibility for the matter. If the client is still dissatisfied, they can opt to contact the Firm’s Our Client Champion, Dr. Erasmo Nyika. Where the cause of complaint is the Firm’s Our Client Champion, then clients can take up their matter with any of the other partners.<br><br>
-                                        In the event, clients are still not satisfied; they have the right to complain to the Tanganyika Law Society. However, the Tanganyika Law Society generally requires that a client should try to resolve a complaint they have with the firm before contacting the Tanganyika Law Society.
-                                    </div>
-                                </div>
-                            </div>
-
-                        </div>
-                        </div>
-                    </div>
-              </div>
-
-
+                    <!-- Add Next Button for Manual Text Switch -->
+                    <button class="next-text-btn" id="nextTextBtn">Next</button>
+                </div>
+            </div>
         </div>
     </section>
 
@@ -385,160 +382,82 @@ p {
 
         <div class="row gy-4 mt-2">
 
-        <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="100">
-                <div class="team-member">
-                    <div class="member-img">
-                        <img src="assets/images/members/a.png" class="img-fluid" alt="">
-                        <div class="social">
-                            <a href=""><i class="bi bi-twitter"></i></a>
-                            <a href=""><i class="bi bi-facebook"></i></a>
-                            <a href=""><i class="bi bi-instagram"></i></a>
-                            <a href=""><i class="bi bi-linkedin"></i></a>
+            <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="100">
+                    <div class="team-member">
+                        <div class="member-img">
+                            <img src="assets/images/members/a.png" class="img-fluid" alt="">
+                            <div class="social">
+                                <a href=""><i class="bi bi-twitter"></i></a>
+                                <a href=""><i class="bi bi-facebook"></i></a>
+                                <a href=""><i class="bi bi-instagram"></i></a>
+                                <a href=""><i class="bi bi-linkedin"></i></a>
+                            </div>
+                        </div>
+                        <div class="member-info">
+                        <h4><a href="erasmon_details.php" class="text-decoration-none">Dr. Erasmo Nyika</a></h4>
+                            <span style="color: black; font-weight: bold; font-size: 15px;">Practice Head, Principal Partner</span>
+                            <span style="color: black;">Taxation, Energy, Mining & Government Relations</span>
                         </div>
                     </div>
-                    <div class="member-info">
-                    <h4><a href="erasmon_details.php" class="text-decoration-none">Dr. Erasmo Nyika</a></h4>
-                        <span style="color: black; font-weight: bold; font-size: 15px;">Practice Head, Principal Partner</span>
-                        <span style="color: black;">Taxation, Energy, Mining & Government Relations</span>
-                    </div>
-                </div>
-            </div><!-- End Team Member -->
+                </div><!-- End Team Member -->
 
-            <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="200">
-                <div class="team-member">
-                    <div class="member-img">
-                        <img src="assets/images/members/c.png" class="img-fluid" alt="">
-                        <div class="social">
-                            <a href=""><i class="bi bi-twitter"></i></a>
-                            <a href=""><i class="bi bi-facebook"></i></a>
-                            <a href=""><i class="bi bi-instagram"></i></a>
-                            <a href=""><i class="bi bi-linkedin"></i></a>
+                <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="200">
+                    <div class="team-member">
+                        <div class="member-img">
+                            <img src="assets/images/members/c.png" class="img-fluid" alt="">
+                            <div class="social">
+                                <a href=""><i class="bi bi-twitter"></i></a>
+                                <a href=""><i class="bi bi-facebook"></i></a>
+                                <a href=""><i class="bi bi-instagram"></i></a>
+                                <a href=""><i class="bi bi-linkedin"></i></a>
+                            </div>
+                        </div>
+                        <div class="member-info">
+                        <h4><a href="aron_details.php" class="text-decoration-none">Dr. Aron Kinunda</a></h4>
+                            <span style="color: black; font-weight: bold; font-size: 15px;">Practice Head, Senior Partner</span>
+                            <span style="color: black;">Real Estate, EPC, Data Protection and FDI</span>
                         </div>
                     </div>
-                    <div class="member-info">
-                    <h4><a href="aron_details.php" class="text-decoration-none">Dr. Aron Kinunda</a></h4>
-                        <span style="color: black; font-weight: bold; font-size: 15px;">Practice Head, Senior Partner</span>
-                        <span style="color: black;">Real Estate, EPC, Data Protection and FDI</span>
-                    </div>
-                </div>
-            </div><!-- End Team Member -->
+                </div><!-- End Team Member -->
 
-            <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="300">
-                <div class="team-member">
-                    <div class="member-img">
-                        <img src="assets/images/members/d.png" class="img-fluid" alt="">
-                        <div class="social">
-                            <a href=""><i class="bi bi-twitter"></i></a>
-                            <a href=""><i class="bi bi-facebook"></i></a>
-                            <a href=""><i class="bi bi-instagram"></i></a>
-                            <a href=""><i class="bi bi-linkedin"></i></a>
+                <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="300">
+                    <div class="team-member">
+                        <div class="member-img">
+                            <img src="assets/images/members/d.png" class="img-fluid" alt="">
+                            <div class="social">
+                                <a href=""><i class="bi bi-twitter"></i></a>
+                                <a href=""><i class="bi bi-facebook"></i></a>
+                                <a href=""><i class="bi bi-instagram"></i></a>
+                                <a href=""><i class="bi bi-linkedin"></i></a>
+                            </div>
+                        </div>
+                        <div class="member-info">
+                        <h4><a href="yohanes_details.php" class="text-decoration-none">Yohanes Konda</a></h4>
+                            <span style="color: black; font-weight: bold; font-size: 15px;">Practice Head, Senior Partner</span>
+                            <span style="color: black;">Competition and Dispute Resolutions</span>
                         </div>
                     </div>
-                    <div class="member-info">
-                    <h4><a href="yohanes_details.php" class="text-decoration-none">Yohanes Konda</a></h4>
-                        <span style="color: black; font-weight: bold; font-size: 15px;">Practice Head, Senior Partner</span>
-                        <span style="color: black;">Competition and Dispute Resolutions</span>
-                    </div>
-                </div>
-            </div><!-- End Team Member -->
+                </div><!-- End Team Member -->
 
-            <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="400">
-                <div class="team-member">
-                    <div class="member-img">
-                        <img src="assets/images/members/b.png" class="img-fluid" alt="">
-                        <div class="social">
-                            <a href=""><i class="bi bi-twitter"></i></a>
-                            <a href=""><i class="bi bi-facebook"></i></a>
-                            <a href=""><i class="bi bi-instagram"></i></a>
-                            <a href=""><i class="bi bi-linkedin"></i></a>
+                <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="400">
+                    <div class="team-member">
+                        <div class="member-img">
+                            <img src="assets/images/members/b.png" class="img-fluid" alt="">
+                            <div class="social">
+                                <a href=""><i class="bi bi-twitter"></i></a>
+                                <a href=""><i class="bi bi-facebook"></i></a>
+                                <a href=""><i class="bi bi-instagram"></i></a>
+                                <a href=""><i class="bi bi-linkedin"></i></a>
+                            </div>
+                        </div>
+                        <div class="member-info">
+                            <h4><a href="thompson_details.php" class="text-decoration-none">Thompson Mathew Luhanga</a></h4>
+                            <span style="color: black; font-weight: bold; font-size: 15px;">Practice Head, Senior Partner</span>
+                            <span style="color: black;">Telecommunication, Investment, Corporate and Commercial</span>
                         </div>
                     </div>
-                    <div class="member-info">
-                        <h4><a href="thompson_details.php" class="text-decoration-none">Thompson Mathew Luhanga</a></h4>
-                        <span style="color: black; font-weight: bold; font-size: 15px;">Practice Head, Senior Partner</span>
-                        <span style="color: black;">Telecommunication, Investment, Corporate and Commercial</span>
-                    </div>
-                </div>
-            </div><!-- End Team Member -->
-
-            <!-- <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="400">
-                <div class="team-member">
-                    <div class="member-img">
-                        <img src="assets/images/members/f.png" class="img-fluid" alt="">
-                        <div class="social">
-                            <a href=""><i class="bi bi-twitter"></i></a>
-                            <a href=""><i class="bi bi-facebook"></i></a>
-                            <a href=""><i class="bi bi-instagram"></i></a>
-                            <a href=""><i class="bi bi-linkedin"></i></a>
-                        </div>
-                    </div>
-                    <div class="member-info">
-                    <h4><a href="chacha_details.php" class="text-decoration-none">Chacha Mairo</a></h4>
-                    <span style="color: black; font-weight: bold; font-size: 15px;">Practice Head, Partner</span>
-                    <span style="color: black;">Aviation, Capital Markets & Securities and M & As</span>
-                    </div>
-                </div>
-            </div>
-
-            <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="400">
-                <div class="team-member">
-                    <div class="member-img">
-                        <img src="assets/images/members/h1.png" class="img-fluid" alt="">
-                        <div class="social">
-                            <a href=""><i class="bi bi-twitter"></i></a>
-                            <a href=""><i class="bi bi-facebook"></i></a>
-                            <a href=""><i class="bi bi-instagram"></i></a>
-                            <a href=""><i class="bi bi-linkedin"></i></a>
-                        </div>
-                    </div>
-                    <div class="member-info">
-                    <h4><a href="butogwa_details.php" class="text-decoration-none">Butogwa Eliezer Mbuki</a></h4>
-                    <span style="color: black; font-weight: bold; font-size: 15px;">Practice Head, Partner</span>
-                    <span style="color: black;">Banking and Financial Institutions & Corporate Financing</span>
-                    </div>
-                </div>
-            </div>
-
-            <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="400">
-                <div class="team-member">
-                    <div class="member-img">
-                        <img src="assets/images/members/g.png" class="img-fluid" alt="" >
-                        <div class="social">
-                            <a href=""><i class="bi bi-twitter"></i></a>
-                            <a href=""><i class="bi bi-facebook"></i></a>
-                            <a href="https://www.instagram.com/benepristine_/"><i class="bi bi-instagram"></i></a>
-                            <a href=""><i class="bi bi-linkedin"></i></a>
-                        </div>
-                    </div>
-                    <div class="member-info">
-                    <h4><a href="bedda_details.php" class="text-decoration-none">Bedda Kapinga</a></h4>
-                    <span style="color: black; font-weight: bold; font-size: 15px;">Associate</span>
-                    <span style="color: black;">Dispute Resolution, Corporate & Commercial Law</span>
-                    </div>
-                </div>
-            </div>
-
-            <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="400">
-                <div class="team-member">
-                    <div class="member-img">
-                        <img src="assets/images/members/j.png" class="img-fluid" alt="">
-                        <div class="social">
-                            <a href=""><i class="bi bi-twitter"></i></a>
-                            <a href=""><i class="bi bi-facebook"></i></a>
-                            <a href=""><i class="bi bi-instagram"></i></a>
-                            <a href=""><i class="bi bi-linkedin"></i></a>
-                        </div>
-                    </div>
-                    <div class="member-info">
-                    <h4><a href="mariam_details.php" class="text-decoration-none">Mariam Selemi</a></h4>
-                    <span style="color: black; font-weight: bold; font-size: 15px;">Legal Counsel</span>
-                    <span style="color: black;">Corporate & Commercial Law and Intellectual Property</span>
-                    </div>
-                </div>
-            </div> -->
-
+                </div><!-- End Team Member -->
         </div>
-
       </div>
     </section><!-- End Team Section -->
 
@@ -610,6 +529,29 @@ p {
             <?php require("include/footer.php"); ?>
         </div>
     </section>
+    <script>
+            const textItems = document.querySelectorAll('.text-item');
+            let currentIndex = 0;
+
+            // Function to rotate the text items automatically every 30 seconds
+            function rotateText() {
+                textItems[currentIndex].classList.remove('active');
+                currentIndex = (currentIndex + 1) % textItems.length;
+                textItems[currentIndex].classList.add('active');
+            }
+
+            // Rotate text every 30 seconds automatically
+            const autoRotate = setInterval(rotateText, 15000);
+
+            // Function to manually rotate text when "Next" button is clicked
+            document.getElementById('nextTextBtn').addEventListener('click', function() {
+                // Clear the auto-rotation interval when the button is clicked
+                clearInterval(autoRotate);
+
+                // Call the rotateText function to manually switch to the next item
+                rotateText();
+            });
+        </script>
     <script src="assets/swiper/swiper-bundle.min.js"></script>
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
 	<script> AOS.init(); </script>

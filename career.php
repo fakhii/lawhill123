@@ -320,13 +320,6 @@ p {
             <div class="lifestyle-content">
               <div class="mt-auto">
                 <a href="taxation.php" class="h4 text-white link-hover text-decoration-none">Event Title 1</a>
-                <p class="small text-white">Brief details of the event will go here. This can be a description of what the event is about.</p>
-                <div class="d-flex justify-content-between mt-4">
-                  <span class="small text-white">Category 1</span>
-                  <small class="text-white d-block">
-                    <i class="bi bi-calendar-event"></i> 23/09/2024
-                  </small>
-                </div>
               </div>
             </div>
           </div>
@@ -339,13 +332,6 @@ p {
             <div class="lifestyle-content">
               <div class="mt-auto">
                 <a href="oil.php" class="h4 text-white link-hover text-decoration-none">Event Title 2</a>
-                <p class="small text-white">Details for the second event go here. Summarize the key points or description.</p>
-                <div class="d-flex justify-content-between mt-4">
-                  <span class="small text-white">Category 2</span>
-                  <small class="text-white d-block">
-                    <i class="bi bi-calendar-event"></i> 24/09/2024
-                  </small>
-                </div>
               </div>
             </div>
           </div>
@@ -358,13 +344,6 @@ p {
             <div class="lifestyle-content">
               <div class="mt-auto">
                 <a href="corporate.php" class="h4 text-white link-hover text-decoration-none">Event Title 3</a>
-                <p class="small text-white">Details for the third event can be placed here. You can explain the event briefly.</p>
-                <div class="d-flex justify-content-between mt-4">
-                  <span class="small text-white">Category 3</span>
-                  <small class="text-white d-block">
-                    <i class="bi bi-calendar-event"></i> 25/09/2024
-                  </small>
-                </div>
               </div>
             </div>
           </div>
@@ -427,28 +406,28 @@ p {
     </script>
     <script>
         let slideIndex = 0;
-const slides = document.querySelectorAll('.slideshow-item');
-const totalSlides = slides.length;
+        const slides = document.querySelectorAll('.slideshow-item');
+        const totalSlides = slides.length;
 
-function showSlides() {
-    for (let i = 0; i < totalSlides; i++) {
-        slides[i].style.display = 'none';
-    }
-    slideIndex++;
-    if (slideIndex > totalSlides) { slideIndex = 1; }
-    slides[slideIndex - 1].style.display = 'block';
-}
+        function showSlides() {
+            for (let i = 0; i < totalSlides; i++) {
+                slides[i].style.display = 'none';
+            }
+            slideIndex++;
+            if (slideIndex > totalSlides) { slideIndex = 1; }
+            slides[slideIndex - 1].style.display = 'block';
+        }
 
-function moveSlide(n) {
-    slideIndex += n;
-    if (slideIndex > totalSlides) { slideIndex = 1; }
-    if (slideIndex < 1) { slideIndex = totalSlides; }
-    showSlides();
-}
+        function moveSlide(n) {
+            slideIndex += n;
+            if (slideIndex > totalSlides) { slideIndex = 1; }
+            if (slideIndex < 1) { slideIndex = totalSlides; }
+            showSlides();
+        }
 
-// Initialize the slideshow
-showSlides();
-setInterval(() => moveSlide(1), 3000); // Change slide every 3 seconds
+        // Initialize the slideshow
+        showSlides();
+        setInterval(() => moveSlide(1), 3000); // Change slide every 3 seconds
     </script>
 </body>
 </html>

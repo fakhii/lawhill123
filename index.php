@@ -48,11 +48,19 @@ $result = mysqli_query($connection, $query);
   <link rel="stylesheet" type="text/css" href="others.css">
   <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
 	<link rel="icon" type="image/x-icon" href="assets/images/lawhill_icon.ico">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
   <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
 
 </head>
 <style type="text/css">
 /* Apply Times New Roman font to the entire body */
+/* body {
+  font-family: 'Montserrat', sans-serif;
+}
+h1, h2, h3 {
+  font-weight: 700;
+} */
+
 body {
   font-family: 'Times New Roman', sans-serif;
 }
@@ -164,29 +172,30 @@ p {
         .gallery-item:hover .title {
             opacity: 1;
         }
+        
 
 </style>
 <body>
 	<?php include_once 'include/top-social.php'; ?>
 	<?php include_once 'include/header.php'; ?>
 	<div class="container-fluid">
-  <section id="hero" class="hero d-flex align-items-center" style="background-image: url('assets/images/others/ab.jpeg');">
-    <div class="container">
-      <div class="row justify-content-center">
-        <div class="col-xl-4 text-center">
-          <h3 id="typing" class="text-white"></h3>
-          <hr class="w-25 m-auto text-bold" style="color: #FFFFFF;">
-          <h2 id="hero-title" data-aos="fade-up">Premier Tax & Corporate Attorneys</h2>
-          <blockquote data-aos="fade-up" data-aos-delay="100">
-            <p id="hero-description">LAWHILL is a fully fledged Tax and Corporate Law Firm based in Dar es Salaam, the Tanzania’s business city.</p>
-          </blockquote>
-          <div class="d-flex justify-content-center" data-aos="fade-up" data-aos-delay="200">
-            <a id="hero-button" href="" class="btn text-decoration-none" style="background-color: #2e5072; color: white;">Home</a>
+    <section id="hero" class="hero d-flex align-items-center" style="background-image: url('assets/images/members/lit.png');">
+      <div class="container">
+        <div class="row justify-content-start">
+          <div class="col-xl-4 text-left">
+            <h3 id="typing" class="text-white"></h3>
+            <hr class="w-25 m-auto text-bold" style="color: #FFFFFF;">
+            <h2 id="hero-title" data-aos="fade-up">Premier Tax & Corporate Attorneys</h2>
+            <blockquote data-aos="fade-up" data-aos-delay="100">
+              <p id="hero-description">LAWHILL is a fully fledged Tax and Corporate Law Firm based in Dar es Salaam, the Tanzania’s business city.</p>
+            </blockquote>
+            <div class="d-flex justify-content-start" data-aos="fade-up" data-aos-delay="200">
+              <a id="hero-button" href="" class="btn text-decoration-none" style="background-color: #2e5072; color: white;">Home</a>
+            </div>
           </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 	</div>
 	
 
@@ -270,52 +279,51 @@ p {
     </div>
     </div>
     <div class="container">
-    <div class="container mt-4 mb-3">
-			<div class="text-center my-5">
-				<h4 data-aos="fade-up" data-aos-delay="500" data-aos-duration="1000"> <span style="color: #2e5072">Recent Article</span></h4>
-				<hr class="m-auto" style="width: 100px; position: center; color: #2e5072;">
-			</div>
-		</div>
-      <div class="row gy-5">
-          <?php
-          if (mysqli_num_rows($result) > 0) {
-              while ($row = mysqli_fetch_assoc($result)) {
-                  $article_name = htmlspecialchars($row['article_name']);
-                  $article_desc = htmlspecialchars($row['article_desc']);
-                  $article_img = htmlspecialchars($row['article_img']);
-                  $article_date = htmlspecialchars(date("jS F Y", strtotime($row['article_date'])));
-                  $article_id = $row['id'];
-                  ?>
-                  <div class="col-xl-3 col-md-6" data-aos="fade-up" data-aos-delay="100" style="text-align: justify;">
-                      <div class="post-box shadow p-3">
-                          <div class="post-img">
-                            <?php echo '<img src="admin_lawhill/' . htmlspecialchars($row['article_img']) . '" class="img-fluid" alt="Article Image">';?>
-                          </div>
-                          <div class="meta">
-                              <span class="post-date"><?php echo $article_date; ?></span>
-                              <span class="post-author"> / Issued on this</span>
-                          </div>
-                          <h6 class="post-title"><?php echo $article_name; ?></h6>
-                          <p class="text-sm-start fs-6"><?php echo substr($article_desc, 0, 100); ?>...</p>
-                          <a href="article-details.php?id=<?php echo $article_id; ?>" class="btn text-decoration-none" style="background-color: #2e5072; color: white;">
-                              <span>Read More</span>
-                          </a>
-                      </div>
-                  </div>
-                  <?php
-              }
-          } else {
-              echo '<p class="text-center bg-light p-4">No articles found.</p>';
-          }
-          ?>
-      </div>
-
-            <div class="d-flex justify-content-center mt-4" data-aos="fade-down" data-aos-delay="500" data-aos-duration="1000">
-                <a href="articles.php" class="btn text-decoration-none" style="background-color: #2e5072; color: white;">
-                    <span>More Articles</span>
-                </a>
-                
+          <div class="container mt-4 mb-3">
+            <div class="text-center my-5">
+              <h4 data-aos="fade-up" data-aos-delay="500" data-aos-duration="1000"> <span style="color: #2e5072">Recent Article</span></h4>
+              <hr class="m-auto" style="width: 100px; position: center; color: #2e5072;">
             </div>
+          </div>
+            <div class="row gy-5">
+                <?php
+                if (mysqli_num_rows($result) > 0) {
+                    while ($row = mysqli_fetch_assoc($result)) {
+                        $article_name = htmlspecialchars($row['article_name']);
+                        $article_desc = htmlspecialchars($row['article_desc']);
+                        $article_img = htmlspecialchars($row['article_img']);
+                        $article_date = htmlspecialchars(date("jS F Y", strtotime($row['article_date'])));
+                        $article_id = $row['id'];
+                        ?>
+                        <div class="col-xl-3 col-md-6" data-aos="fade-up" data-aos-delay="100" style="text-align: justify;">
+                            <div class="post-box shadow p-3">
+                                <div class="post-img">
+                                  <?php echo '<img src="admin_lawhill/' . htmlspecialchars($row['article_img']) . '" class="img-fluid" alt="Article Image">';?>
+                                </div>
+                                <div class="meta">
+                                    <span class="post-date"><?php echo $article_date; ?></span>
+                                    <span class="post-author"> / Issued on this</span>
+                                </div>
+                                <h6 class="post-title"><?php echo $article_name; ?></h6>
+                                <p class="text-sm-start fs-6"><?php echo substr($article_desc, 0, 100); ?>...</p>
+                                <a href="article-details.php?id=<?php echo $article_id; ?>" class="btn text-decoration-none" style="background-color: #2e5072; color: white;">
+                                    <span>Read More</span>
+                                </a>
+                            </div>
+                        </div>
+                        <?php
+                    }
+                } else {
+                    echo '<p class="text-center bg-light p-4">No articles found.</p>';
+                }
+                ?>
+            </div>
+
+                  <div class="d-flex justify-content-center mt-4" data-aos="fade-down" data-aos-delay="500" data-aos-duration="1000">
+                      <a href="articles.php" class="btn text-decoration-none" style="background-color: #2e5072; color: white;">
+                          <span>More Articles</span>
+                      </a>
+                  </div>
     </div>
 	</section>
 
@@ -352,9 +360,9 @@ p {
   <script>
     document.addEventListener("DOMContentLoaded", function() {
       const images = [
-        "assets/images/members/editable2.jpg",
-        "assets/images/members/25.jpg",
-        "assets/images/members/editable1.jpg"
+        "assets/images/members/lit.png",
+        "assets/images/members/19.jpg",
+        "assets/images/members/about-image.jpg"
       ];
 
       const contents = [
@@ -370,14 +378,14 @@ p {
           title: 'Expert Legal Advisors',
           description: 'We provide expert legal advice to help you navigate complex legal matters.',
           buttonText: 'Expert',
-          buttonLink: 'http://localhost/lawhill/expertise.php'
+          buttonLink: 'practise.php'
         },
         {
           typingText: 'Your Trusted Partners',
           title: 'Your Trusted Partners',
           description: 'Trust us to be your reliable partners in all your legal needs.',
           buttonText: 'Contact Us',
-          buttonLink: 'http://localhost/lawhill/contact.php'
+          buttonLink: 'contact.php'
         }
       ];
 

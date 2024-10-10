@@ -35,6 +35,12 @@ p {
     border-bottom: 2px solid #2e5072;
     padding-bottom: 5px;
 }
+/* Style for the active class */
+.list-group-item.active-item {
+        background-color: #2e5072; /* Change color to highlight */
+        color: white;
+        font-weight: bold;
+}
 </style>
 <body>
 
@@ -43,8 +49,8 @@ p {
     <div class="container-fluid">
         <div class="jumbotron jumbotron p-5">
             <div class="container">
-                <h3 class="display-4 text-white text-center p-2">Our Expertise - <span class="text-primary">Data Protection and data Justice</span></h3>
-                <p class="lead text-white text-center"><a href="index.php" class="text-decoration-none text-white">Home</a> / <a href="expertise.php" class="text-decoration-none text-white">Our Expertise</a> / <a href="data.php" class="text-decoration-none">Data Protection and data Justice</a></p>
+                <h3 class="display-4 text-white text-center p-2">Data Protection and data Justice</h3>
+                <p class="lead text-white text-center"><a href="index.php" class="text-decoration-none text-white">Home</a> / <a href="practise.php" class="text-decoration-none text-white">Our Expertise</a> / <a href="data.php" class="text-decoration-none">Data Protection and data Justice</a></p>
             </div>
         </div>
     </div>
@@ -57,11 +63,8 @@ p {
                     </div>
 
                     <div class="row" data-aos="zoom-in" data-aos-delay="500" data-aos-duration="1000">
-                        <div class="col-sm-12 col-md-8 col-lg-5 col-12">
-                            <img src="assets/images/others/data.jpg" class="img-fluid card-img-top" width="90">
-                        </div>
-
-                        <div class="col-sm-12 col-md-8 col-lg-7 col-12">
+                    <div class="col-sm-12 col-md-4 col-lg-8 col-12 mb-2">
+                        <img src="assets/images/others/data.jpg" class="img-fluid card-img-top" width="90">
                             <div class="card">
                                 <div class="card-body">
                                     <p style="text-align: justify;">
@@ -71,6 +74,11 @@ p {
                                 </div>
                             </div>
                         </div>
+
+                        <?php
+                            $currentPage = 'data.php'; // Set the current page
+                            include 'area_list.php'; // Include the area list
+                        ?>
                     </div>
         </div>
     </section>
@@ -84,5 +92,19 @@ p {
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
 	<script> AOS.init(); </script>
     <?php include_once 'include/scripts.php'; ?>
+    <script>
+        const sectorItems = document.querySelectorAll('.list-group-item');
+
+            // Add click event to each item
+            sectorItems.forEach(item => {
+                item.addEventListener('click', function() {
+                    // Remove active class from all items
+                    sectorItems.forEach(i => i.classList.remove('active-item'));
+
+                    // Add active class to the clicked item
+                    this.classList.add('active-item');
+                });
+            });
+    </script>
 </body>
 </html>

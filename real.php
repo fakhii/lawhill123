@@ -35,6 +35,13 @@ p {
   -webkit-filter: grayscale(100%); Safari 6.0 - 9.0
   filter: grayscale(100%);
 } */
+
+  /* Style for the active class */
+  .list-group-item.active-item {
+        background-color: #2e5072; /* Change color to highlight */
+        color: white;
+        font-weight: bold;
+    }
 </style>
 <body>
 	<?php include_once 'include/top-social.php'; ?>
@@ -42,7 +49,7 @@ p {
     <div class="container-fluid">
         <div class="jumbotron jumbotron p-5" id="expertise">
             <div class="container">
-            <h3 class="display-4 text-white text-center p-2">Sectors - <span class="text-primary">Real Estate</span></h3>
+            <h3 class="display-4 text-white text-center p-2">Real Estate</h3>
             <p class="lead text-white text-center"><a href="index.php" class="text-decoration-none text-white">Home</a> / <a href="sector.php" class="text-decoration-none text-white">Sectors</a> / <a href="real.php" class="text-decoration-none">Real Estate</a></p>
             </div>
         </div>
@@ -65,24 +72,10 @@ p {
                 </p>
             </div>
 
-            <div class="col-sm-12 col-md-4 col-lg-4 col-12 mb-2">
-                <div class="card">
-                    <div class="card-body">
-                        <div class="list-group">
-                            <a href="energy.php" class="list-group-item list-group-item-action" aria-current="false">Energy Sector</a><br>
-                            <a href="infrastructure.php" class="list-group-item list-group-item-action">Infrastructure and Transport</a><br>
-                            <a href="financial.php" class="list-group-item list-group-item-action">Financial Service</a><br>
-                            <a href="hotel.php" class="list-group-item list-group-item-action">Hotels and Leasure</a><br>
-                            <a href="industrial.php" class="list-group-item list-group-item-action">Industrial and Manufacturing</a><br>
-                            <a href="telecom.php" class="list-group-item list-group-item-action">Telecommunications, Media and Technology</a><br>
-                            <a href="private_equity.php" class="list-group-item list-group-item-action">Private Equity</a><br>
-                            <a href="real.php" class="list-group-item list-group-item-action">Real Estate</a><br>
-                            <a href="retail.php" class="list-group-item list-group-item-action">Retail and Consumer Goods</a><br>
-                            <a href="aviation.php" class="list-group-item list-group-item-action">Aviation Industry</a><br>
-                        </div>
-                    </div>
-                </div>
-            </div>
+            <?php
+                $currentPage = 'real.php'; // Set the current page
+                include 'sector_list.php'; // Include the sector list
+            ?>
 
         </div>
       </div>
@@ -98,5 +91,19 @@ p {
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
 	<script> AOS.init(); </script>
     <?php include_once 'include/scripts.php'; ?>
+    <script>
+        const sectorItems = document.querySelectorAll('.list-group-item');
+
+            // Add click event to each item
+            sectorItems.forEach(item => {
+                item.addEventListener('click', function() {
+                    // Remove active class from all items
+                    sectorItems.forEach(i => i.classList.remove('active-item'));
+
+                    // Add active class to the clicked item
+                    this.classList.add('active-item');
+                });
+            });
+    </script>
 </body>
 </html>
