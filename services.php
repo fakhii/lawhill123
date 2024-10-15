@@ -15,13 +15,11 @@
 body {
   font-family: 'Times New Roman', sans-serif;
 }
-
 /* Specific styling for titles */
 h2, h3, h4, h5, h6 {
   font-family: 'Times New Roman', sans-serif;
   font-weight: 700;
 }
-
 /* Paragraphs and general text */
 p {
   font-family: 'Times New Roman', sans-serif;
@@ -35,7 +33,6 @@ p {
     border-bottom: 2px solid #2e5072;
     padding-bottom: 5px;
 }
-
 </style>
 <body>
     <?php include_once 'include/top-social.php'; ?>
@@ -48,7 +45,6 @@ p {
             </div>
         </div>
     </div>
-
     <div class="container">
 			<div class="text-center my-5">
 				<h4 data-aos="fade-up" data-aos-delay="500" data-aos-duration="1000"> <span style="color: #2e5072">Recent Posts</span></h4>
@@ -68,9 +64,7 @@ p {
               <p class="text-sm-start fs-6">Relocation To New Office Premises LLAWHILL House...</p>
               <a href="blog-details.html" class="btn text-decoration-none" style="background-color: #2e5072; color: white;">
                   <span>Read More</span>
-                  <!-- <i class="bi bi-arrow-right"></i> -->
               </a>
-
             </div>
           </div>
           <div class="col-xl-3 col-md-6" data-aos="fade-up" data-aos-delay="200" style="text-align: justify;">
@@ -84,9 +78,7 @@ p {
               <p class="text-sm-start fs-6">Chambers and Partners is an independent research company operating across 200 jurisdictions delivering detailed rankings and insight into the world's leading lawyers...</p>
               <a href="blog-details.html" class="btn text-decoration-none" style="background-color: #2e5072; color: white;">
                   <span>Read More</span>
-                  <!-- <i class="bi bi-arrow-right"></i> -->
               </a>
-
             </div>
           </div>
           <div class="col-xl-3 col-md-6" data-aos="fade-up" data-aos-delay="300" style="text-align: justify;">
@@ -100,9 +92,7 @@ p {
               <p class="text-sm-start fs-6">The Court of Appeal nullifies the Board’s and Tribunal’s decisions on grounds that the same had no jurisdiction to entertain an appeal against the Commissioner’s General’s Notice of existence of a tax liability...</p>
               <a href="blog-details.html" class="btn text-decoration-none" style="background-color: #2e5072; color: white;">
                   <span>Read More</span>
-                  <!-- <i class="bi bi-arrow-right"></i> -->
               </a>
-
             </div>
           </div>
           <div class="col-xl-3 col-md-6" data-aos="fade-up" data-aos-delay="400" style="text-align: justify;">
@@ -116,13 +106,10 @@ p {
               <p class="text-sm-start fs-6">The Court of Appeal of Tanzania (the Court) has on 7th October 2022 decided against the Taxman in a tax dispute worth TZS 2.2 billion. This was in Civil Appeal No. 370 of 2021 between Commissioner General, Tanzania Revenue Authority and CRJE Estates Limited where the Court: ...</p>
               <a href="blog-details.html" class="btn text-decoration-none" style="background-color: #2e5072; color: white;">
                   <span>Read More</span>
-                  <!-- <i class="bi bi-arrow-right"></i> -->
               </a>
-
             </div>
           </div>
         </div>
-
     <section class="footer mt-2" style="background-color: #2e5072">
         <div class="row">
             <?php require("include/footer.php"); ?>
@@ -137,20 +124,16 @@ p {
     event.preventDefault();
     document.getElementById('our_lawyers').style.display = 'flex';
     document.getElementById('our_supporting_staffs').style.display = 'none';
-
     document.getElementById('show-lawyers').classList.add('active');
     document.getElementById('show-supporting-staff').classList.remove('active');
     });
-
     document.getElementById('show-supporting-staff').addEventListener('click', function(event) {
         event.preventDefault();
         document.getElementById('our_supporting_staffs').style.display = 'flex';
         document.getElementById('our_lawyers').style.display = 'none';
-
         document.getElementById('show-supporting-staff').classList.add('active');
         document.getElementById('show-lawyers').classList.remove('active');
     });
-
     </script>
 </body>
 </html>

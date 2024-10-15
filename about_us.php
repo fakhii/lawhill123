@@ -11,53 +11,26 @@
     <link href="assets/swiper/swiper-bundle.min.css" rel="stylesheet">
 	<link rel="icon" type="image/x-icon" href="assets/images/lawhill_icon.ico">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
-
 </head>
 <style type="text/css"> 
-
 body {
   font-family: 'Times New Roman', sans-serif;
 }
-
 /* Specific styling for titles */
 h2, h3, h4, h5, h6 {
   font-family: 'Times New Roman', sans-serif;
   font-weight: 700;
 }
-
 /* Paragraphs and general text */
 p {
   font-family: 'Times New Roman', sans-serif;
   font-weight: 400;
-} 
-/* Icon Styling */
-.icon {
-  font-size: 3rem;
-  margin-bottom: 10px;
-  color: white;
 }
-
-.affiliations img {
-    max-width: 60px;
-    max-height: 60px;
-    transition: transform 0.3s ease;
-}
-
-.affiliations img:hover {
-    transform: scale(1.1);
-}
-
-.affiliations p {
-    font-family: 'Times New Roman', sans-serif;
-    color: #2e5072;
-}
-
 .carousel-control-prev-icon,
 .carousel-control-next-icon {
     background-color: #2e5072;
     border-radius: 50%;
 }
-
 .section-title {
     text-align: center;
     margin-bottom: 40px;
@@ -66,7 +39,7 @@ p {
     padding: 60px 0;
 }
 .about-section:hover {
-    background-color: #f7f7f7;
+    background-color: #2e5072;
     transition: background-color 0.3s ease;
 }
 .about-section h2 {
@@ -103,77 +76,56 @@ margin-bottom: 15px;
 font-size: 16px;
 color: #6c757d;
 }
-
 /* General Styling */
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
 }
-
-/* body {
-  font-family: 'Arial', sans-serif;
-} */
-
-/* .container {
-  max-width: 1200px;
-  margin: 0 auto;
-  padding: 20px;
-} */
-
 /* Flexbox for Layout */
 .row {
   display: flex;
   align-items: center;
   justify-content: space-between;
 }
-
 /* Image Section (Left Side) */
 .image-column {
   flex: 1;
   position: relative;
 }
-
 .philosophy-image {
   width: 100%;
   height: auto;
   border-radius: 5px;
 }
-
 .navigation {
   position: absolute;
   bottom: 10px;
   left: 10px;
 }
-
 .previous, .next {
   color: #000;
   text-decoration: none;
   margin-right: 10px;
 }
-
 .previous:hover, .next:hover {
   text-decoration: underline;
 }
-
 /* Text Section (Right Side) */
 .text-column {
   flex: 1;
   padding-left: 50px;
 }
-
 /* Hide and show text content */
 .text-item {
   display: none;
   opacity: 0;
   transition: opacity 1s ease;
 }
-
 .text-item.active {
   display: block;
   opacity: 1;
 }
-
 /* Styling for Headers, Paragraphs, and Buttons */
 h3 {
   font-size: 24px;
@@ -181,7 +133,6 @@ h3 {
   margin-bottom: 10px;
   position: relative;
 }
-
 h3::after {
   content: '';
   width: 50px;
@@ -190,20 +141,17 @@ h3::after {
   display: block;
   margin-top: 5px;
 }
-
 h1 {
   font-size: 36px;
   font-weight: bold;
   color: #000;
   margin-bottom: 20px;
 }
-
 p {
   font-size: 16px;
   line-height: 1.6;
   margin-bottom: 20px;
 }
-
 .read-more-btn {
   display: inline-block;
   padding: 10px 20px;
@@ -213,11 +161,9 @@ p {
   border-radius: 5px;
   font-weight: bold;
 }
-
 .read-more-btn:hover {
   background-color: #2e5072;
 }
-
 /* Style for Next Text Button */
 .next-text-btn {
   display: inline-block;
@@ -231,7 +177,6 @@ p {
   cursor: pointer;
   border: none;
 }
-
 .next-text-btn:hover {
   background-color: #2e5072;
 }
@@ -247,14 +192,12 @@ p {
             </div>
         </div>
     </div>
-
     <section class="about my-5" id="about">
         <div class="container">
             <div class="text-center my-5">
                 <h3 data-aos="fade-up" data-aos-delay="500" data-aos-duration="1000"><span style="color: #2e5072" class="fw-bold">Get to Know Us More</span></h3>
                 <hr class="m-auto" style="width: 150px; position: center; color: #2e5072;">
             </div>
-
             <div class="row mt-4 justify-content-center bg-light shadow-none p-4" data-aos="fade-right" data-aos-delay="500" data-aos-duration="1000">
                     <div class="col-sm-12 col-md-4 col-lg-4 col-12 mb-2"  data-aos="zoom-in" data-aos-delay="500" data-aos-duration="1000">
                         <img src="assets/images/newlawhill.png" class="img-fluid card-img-top" width="90">
@@ -266,7 +209,6 @@ p {
                     </div>                
             </div>
     </section>
-
         <section class="about-section" data-aos="fade-up" data-aos-duration="1000">
             <div class="container">
                 <div class="section-title">
@@ -311,7 +253,6 @@ p {
                 </div>
             </div>
         </section>
-
     <section class="philosophy-section">
         <div class="container" style="max-width: 1200px; margin:0 auto; padding: 20px;">
             <div class="row">
@@ -319,7 +260,6 @@ p {
                 <div class="image-column">
                     <img src="assets/images/others/aaa.jpg" alt="Team Image" class="philosophy-image" />
                 </div>
-
                 <!-- Text Section -->
                 <div class="text-column">
                     <div class="text-content" id="textContent">
@@ -329,9 +269,7 @@ p {
                             <p>Putting ourselves in our clients’ shoes and striving at meeting our clients’ expectation. Our team always strives at exceeding our clients’ expectations by providing accurate, timely and services at international standards.<br>
                                 We take ownership of your legal affairs pertaining to your businesses and in so doing, we indirectly take ownership of your businesses. By putting ourselves in your shoes, we own the process and the output, this gives us a rare opportunity of understanding your needs and strive at ensuring that they are realized in the most cost-effective way.<br>
                                 At LAWHILL, you will be accorded with the best services that drive our team’s vision.</p>
-                            <!-- <a href="#" class="read-more-btn">Read More →</a> -->
                         </div>
-
                         <!-- Quality Control Content -->
                         <div class="text-item">
                             <h1>Our Quality Control.</h1>
@@ -339,25 +277,20 @@ p {
                                 As a professional rule, LAWHILL acts on actual or potential conflict of interest in servicing clients. If a possible conflict is likely to arise, it will be up to the Firm, taking account of 
                                 legal constraints, applicable professional rules and other clients’ interests and wishes, to decide whether it may properly act for both parties, 
                                 for one only, or for neither of them.</p>
-                            <!-- <a href="#" class="read-more-btn">Read More →</a> -->
                         </div>
-
                         <!-- Customer Care Content -->
                         <div class="text-item">
                             <h1>Customer Care & Grievances.</h1>
                             <p>Our Attorneys can be reached at short notices and would effectively and efficiently serve clients as required. The Firm periodically updates clients on laws/regulations and recent court decisions affecting their particular industries as part of value addition.<br><br>
                                 Whenever a client feels aggrieved, the Firm’s policy is to urge the client initially raise the matter with the person(s) concerned, and if the client is unwilling to speak to the person(s) concerned - clients can contact the person with overall responsibility for the matter.</p>
-                            <!-- <a href="#" class="read-more-btn">Read More →</a> -->
                         </div>
                     </div>
-
                     <!-- Add Next Button for Manual Text Switch -->
                     <button class="next-text-btn" id="nextTextBtn">Next</button>
                 </div>
             </div>
         </div>
     </section>
-
     <section id="call-to-action" class="call-to-action">
       <div class="container" data-aos="fade-up">
         <div class="row justify-content-center">
@@ -367,21 +300,15 @@ p {
             <a class="cta-btn text-decoration-none" href="team.php">View Full Team</a>
           </div>
         </div>
-
       </div>
     </section>
-
     <section id="" class="team">
       <div class="container mt-5" data-aos="fade-up">
-
         <div class="section-header mt-4">
           <h3 class="text-center fw-bold" style="color: #2e5072">The Partners</h3>
           <hr class="m-auto" style="width: 100px; position: center; color: #2e5072;">
-
         </div>
-
         <div class="row gy-4 mt-2">
-
             <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="100">
                     <div class="team-member">
                         <div class="member-img">
@@ -400,7 +327,6 @@ p {
                         </div>
                     </div>
                 </div><!-- End Team Member -->
-
                 <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="200">
                     <div class="team-member">
                         <div class="member-img">
@@ -419,7 +345,6 @@ p {
                         </div>
                     </div>
                 </div><!-- End Team Member -->
-
                 <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="300">
                     <div class="team-member">
                         <div class="member-img">
@@ -438,7 +363,6 @@ p {
                         </div>
                     </div>
                 </div><!-- End Team Member -->
-
                 <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="400">
                     <div class="team-member">
                         <div class="member-img">
@@ -460,70 +384,6 @@ p {
         </div>
       </div>
     </section><!-- End Team Section -->
-
-            <!-- Affiliations Section -->
-        <section class="affiliations mt-5">
-            <div class="container mt-5">
-                <h4 class="text-center mb-2" style="color: #2e5072;">Our Affiliations</h4>
-                <hr class="m-auto" style="width: 100px; position: center; color: #2e5072;">
-                <!-- Carousel for Affiliates -->
-                <div id="affiliationCarousel" class="carousel slide mt-5 mb-5" data-ride="carousel">
-                    <div class="carousel-inner">
-                        <div class="carousel-item active">
-                            <div class="row justify-content-center">
-                                <!-- Affiliate 1 -->
-                                <div class="col-lg-4 col-md-6 col-sm-12 text-center">
-                                    <img src="assets/images/others/partner.png" class="img-fluid mb-3" alt="Affiliate 1 Logo" style="width: auto;">
-                                    <p><strong>Andersen Global.</strong></p>
-                                </div>
-                                <!-- Affiliate 2 -->
-                                <div class="col-lg-4 col-md-6 col-sm-12 text-center">
-                                    <img src="assets/images/others/partner1.png" class="img-fluid mb-3" alt="Affiliate 2 Logo" style="width: auto;">
-                                    <p><strong>One Pacific Hotel.</strong></p>
-                                </div>
-                                <!-- Affiliate 3 -->
-                                <div class="col-lg-4 col-md-6 col-sm-12 text-center">
-                                    <img src="assets/images/others/partner2.png" class="img-fluid mb-3" alt="Affiliate 3 Logo" style="width: auto;">
-                                    <p><strong>NMB</strong></p>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="carousel-item">
-                            <div class="row justify-content-center">
-                                <!-- Affiliate 4 -->
-                                <div class="col-lg-4 col-md-6 col-sm-12 text-center">
-                                    <img src="assets/images/others/partner3.png" class="img-fluid mb-3" alt="Affiliate 4 Logo" style="width: auto;">
-                                    <p><strong>CRDB</strong></p>
-                                </div>
-                                <!-- Affiliate 5 -->
-                                <div class="col-lg-4 col-md-6 col-sm-12 text-center">
-                                    <img src="assets/images/others/partner4.png" class="img-fluid mb-3" alt="Affiliate 5 Logo" style="width: auto;">
-                                    <p><strong>Tigo.</strong></p>
-                                </div>
-                                <!-- Affiliate 6 -->
-                                <div class="col-lg-4 col-md-6 col-sm-12 text-center">
-                                    <img src="assets/images/others/partner5.png" class="img-fluid mb-3" alt="Affiliate 6 Logo" style="width: auto;">
-                                    <p><strong>NHC.</strong></p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <!-- Controls for the carousel -->
-                    <a class="carousel-control-prev" href="#affiliationCarousel" role="button" data-slide="prev">
-                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-                        <span class="sr-only">Previous</span>
-                    </a>
-                    <a class="carousel-control-next" href="#affiliationCarousel" role="button" data-slide="next">
-                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
-                        <span class="sr-only">Next</span>
-                    </a>
-                </div>
-            </div>
-        </section>
-
-    
-
     <section class="footer mt-2" style="background-color: #2e5072">
         <div class="row">
             <?php require("include/footer.php"); ?>
@@ -532,22 +392,18 @@ p {
     <script>
             const textItems = document.querySelectorAll('.text-item');
             let currentIndex = 0;
-
             // Function to rotate the text items automatically every 30 seconds
             function rotateText() {
                 textItems[currentIndex].classList.remove('active');
                 currentIndex = (currentIndex + 1) % textItems.length;
                 textItems[currentIndex].classList.add('active');
             }
-
             // Rotate text every 30 seconds automatically
             const autoRotate = setInterval(rotateText, 15000);
-
             // Function to manually rotate text when "Next" button is clicked
             document.getElementById('nextTextBtn').addEventListener('click', function() {
                 // Clear the auto-rotation interval when the button is clicked
                 clearInterval(autoRotate);
-
                 // Call the rotateText function to manually switch to the next item
                 rotateText();
             });

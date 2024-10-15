@@ -15,13 +15,11 @@
 body {
   font-family: 'Times New Roman', sans-serif;
 }
-
 /* Specific styling for titles */
 h2, h3, h4, h5, h6 {
   font-family: 'Times New Roman', sans-serif;
   font-weight: 700;
 }
-
 /* Paragraphs and general text */
 p {
   font-family: 'Times New Roman', sans-serif;
@@ -43,7 +41,6 @@ p {
 }
 </style>
 <body>
-
 <?php include_once 'include/top-social.php'; ?>
     <?php include_once 'include/header.php'; ?>
     <div class="container-fluid">
@@ -54,14 +51,12 @@ p {
             </div>
         </div>
     </div>
-
     <section class="container">
         <div class="row">
                     <div class="my-5 px-4" data-aos="fade-up" data-aos-delay="500" data-aos-duration="1000">
                         <h5 class="text-center fw-bold" style="color: #2e5072">More about <span class="text-dark">Competition</span></h5>
                         <hr class="w-25 m-auto mt-2">
                     </div>
-
                     <div class="row" data-aos="zoom-in" data-aos-delay="500" data-aos-duration="1000">
                     <div class="col-sm-12 col-md-4 col-lg-8 col-12 mb-2">
                         <img src="assets/images/others/comp.jpg" class="img-fluid card-img-top" width="90">
@@ -75,7 +70,6 @@ p {
                                 </div>
                             </div>
                         </div>
-
                         <?php
                             $currentPage = 'competition.php'; // Set the current page
                             include 'area_list.php'; // Include the area list
@@ -83,7 +77,6 @@ p {
                     </div>
         </div>
     </section>
-
     <section class="footer mt-2" style="background-color: #2e5072">
         <div class="row">
             <?php require("include/footer.php"); ?>
@@ -95,7 +88,6 @@ p {
     <?php include_once 'include/scripts.php'; ?>
     <script>
         const sectorItems = document.querySelectorAll('.list-group-item');
-
             // Add click event to each item
             sectorItems.forEach(item => {
                 item.addEventListener('click', function() {

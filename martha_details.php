@@ -15,13 +15,11 @@
 body {
   font-family: 'Times New Roman', sans-serif;
 }
-
 /* Specific styling for titles */
 h2, h3, h4, h5, h6 {
   font-family: 'Times New Roman', sans-serif;
   font-weight: 700;
 }
-
 /* Paragraphs and general text */
 p {
   font-family: 'Times New Roman', sans-serif;
@@ -37,67 +35,22 @@ p {
 }
 </style>
 <body>
-<!-- <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
-  <div class="modal-dialog modal-xl">
-    <div class="modal-content">
-      <div class="modal-header">
-        <h5 class="modal-title" id="exampleModalLabel" style="color: #2e5072;">Rose Milimo's Experience</h5>
-        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-      </div>
-      <div class="modal-body">
-        <div class="container">
-            <ul type="square" style="color: #2e5072;">
-                <li>A. Banking and Financing Arrangements<br>
-                    <span class="text-dark">Assisted Commercial Banks in preparing several crucial Mortgage documents for
-                        securing loan facilitation to corporate clients, national and international companies.
-                    </span><br><br>
-                </li>
-                <li>B. Corporate Standing, Transactional Assignments<br>
-                    <span class="text-dark">1. Assisted in conducting due diligence for Azania Bank Limited Medium Term Notes
-                        Program for issuance of TZS Corporate bond of TZS 100 billion in Multiple tranches.
-                    </span><br><br>
-                    <span class="text-dark">2. Assisted in conducting due diligence report for Longping Agriscience Limited for
-                        Corporate & Commercial matters regarding structuring the Company’s Business.
-                    </span><br><br>
-                    <span class="text-dark">3. Involved in conducting project starling red flag legal due diligence for Vodacom Group
-                        Limited in acquisition of smile Communications Tanzania Limited.
-                    </span><br><br>
-                    <span class="text-dark">4. Involved in accomplishing medium material Litigation due diligence for National Bank of
-                        Commerce medium Term Notes program corporate bond worth TZS 300 billion.
-                    </span><br><br>
-                    <span class="text-dark">5. Assisted in facilitating Transaction of importation, Registration and financing of Textron
-                        Aviation Inc. Module 208B Grand Caravan Ex Aircraft involving Apple bank for Savings (Bank, situated at state of Utah ,USA)
-                        and TVPX Aircraft Solutions Inc (Company situated at state of Utah,USA).
-                    </span><br><br>
-                </li>
-            </ul>
-        </div>
-      </div>
-      <div class="modal-footer">
-        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
-      </div>
-    </div>
-  </div>
-</div> -->
-
 <?php include_once 'include/top-social.php'; ?>
     <?php include_once 'include/header.php'; ?>
     <div class="container-fluid">
         <div class="jumbotron jumbotron p-5">
             <div class="container">
-                <h3 class="display-4 text-white text-center p-2">Team member - <span class="text-primary">Martha Emilian Komba</span></h3>
+                <h3 class="display-4 text-white text-center p-2">Team Member</h3>
                 <p class="lead text-white text-center"><a href="index.php" class="text-decoration-none text-white">Home</a> / <a href="team.php" class="text-decoration-none text-white">Team</a> / <a href="martha_details.php" class="text-decoration-none">Martha Emilian Komba</a></p>
             </div>
         </div>
     </div>
-
     <section class="container">
     <div class="row">
                     <div class="my-5 px-4" data-aos="fade-up" data-aos-delay="500" data-aos-duration="1000">
                         <h5 class="text-center fw-bold" style="color: #2e5072">More about <span class="text-dark">Martha Emilian Komba</span></h5>
                         <hr class="w-25 m-auto mt-2">
                     </div>
-
                     <div class="row" data-aos="zoom-in" data-aos-delay="500" data-aos-duration="1000">
                         <div class="col-sm-12 col-md-8 col-lg-5 col-12">
                             <img src="assets/images/members/11.png" class="img-fluid card-img-top" width="90">
@@ -123,11 +76,8 @@ p {
                                     <span><i class="bi bi-geo-alt" style="font-size: 15px; color: #2e5072;"></i> Location: Dar es Salaam, Tanzania</span><br>
                                     </div>
                                 </div>
-
-                                
                             </div>
                         </div>
-
                         <div class="col-sm-12 col-md-8 col-lg-7 col-12">
                             <div class="card">
                                 <div class="card-body">
@@ -146,16 +96,12 @@ p {
                                                 <li>Basic Technician Certificate in Records Management, Tanzania Public Service College, Tabora.</li>                                                
                                             </ul>
                                         </p>
-                                        <!-- <button type="button" class="btn btn-dark shadow-none" data-bs-toggle="modal" data-bs-target="#exampleModal" style="background-color: #2e5072;">
-                                            Read More Experience
-                                        </button> -->
                                 </div>
                             </div>
                         </div>
                     </div>
             </div>
     </section>
-
     <section class="footer mt-2" style="background-color: #2e5072">
         <div class="row">
             <?php require("include/footer.php"); ?>

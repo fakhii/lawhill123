@@ -12,17 +12,14 @@
     <link rel="icon" type="image/x-icon" href="assets/images/lawhill_icon.ico">
 </head>
 <style type="text/css"> 
-
 body {
   font-family: 'Times New Roman', sans-serif;
 }
-
 /* Specific styling for titles */
 h2, h3, h4, h5, h6 {
   font-family: 'Times New Roman', sans-serif;
   font-weight: 700;
 }
-
 /* Paragraphs and general text */
 p {
   font-family: 'Times New Roman', sans-serif;
@@ -187,25 +184,22 @@ p {
     </div>
   </div>
 </div>
-
 <?php include_once 'include/top-social.php'; ?>
     <?php include_once 'include/header.php'; ?>
     <div class="container-fluid">
         <div class="jumbotron jumbotron p-5">
             <div class="container">
-                <h3 class="display-4 text-white text-center p-2">Team member - <span class="text-primary">Dr. Aron Kinunda</span></h3>
+                <h3 class="display-4 text-white text-center p-2">Team Member</h3>
                 <p class="lead text-white text-center"><a href="index.php" class="text-decoration-none text-white">Home</a> / <a href="team.php" class="text-decoration-none text-white">Team</a> / <a href="aron_details.php" class="text-decoration-none">Dr. Aron Kinunda</a></p>
             </div>
         </div>
     </div>
-
     <section class="container">
     <div class="row">
                     <div class="my-5 px-4" data-aos="fade-up" data-aos-delay="500" data-aos-duration="1000">
                         <h5 class="text-center fw-bold" style="color: #2e5072">More about <span class="text-dark">Dr. Aron Kinunda</span></h5>
                         <hr class="w-25 m-auto mt-2">
                     </div>
-
                     <div class="row" data-aos="zoom-in" data-aos-delay="500" data-aos-duration="1000">
                         <div class="col-sm-12 col-md-8 col-lg-5 col-12">
                             <img src="assets/images/members/c.png" class="img-fluid card-img-top" width="90">
@@ -232,11 +226,8 @@ p {
                                     <span><i class="bi bi-geo-alt" style="font-size: 15px; color: #2e5072;"></i> Location: Dar es Salaam, Tanzania</span><br>
                                     </div>
                                 </div>
-
-                                
                             </div>
                         </div>
-
                         <div class="col-sm-12 col-md-8 col-lg-7 col-12">
                             <div class="card">
                                 <div class="card-body">
@@ -255,14 +246,12 @@ p {
                                                 <li>Admitted as an Advocate in Tanzania Mainland.</li>                                                
                                             </ul>
                                         </p>
-                                        
                                 </div>
                             </div>
                         </div>
                     </div>
             </div>
     </section>
-
     <section class="footer mt-2" style="background-color: #2e5072">
         <div class="row">
             <?php require("include/footer.php"); ?>

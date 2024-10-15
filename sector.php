@@ -15,13 +15,11 @@
 body {
   font-family: 'Times New Roman', sans-serif;
 }
-
 /* Specific styling for titles */
 h2, h3, h4, h5, h6 {
   font-family: 'Times New Roman', sans-serif;
   font-weight: 700;
 }
-
 /* Paragraphs and general text */
 p {
   font-family: 'Times New Roman', sans-serif;
@@ -44,39 +42,33 @@ p {
   box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
   transition: transform 0.3s ease;
 }
-
 .sector-card:hover {
   transform: scale(1.05); /* Zoom effect on hover */
 }
-
 .sector-card img {
   width: 100%;
   height: 200px;
   object-fit: cover;
   border-bottom: 2px solid #2e5072;
 }
-
 .sector-card h3 {
   text-align: center;
   margin-top: 10px;
   font-size: 18px;
   color: #2e5072;
 }
-
 /* Adding link styles */
 .sector-card a {
   text-decoration: none;
   color: inherit;
   display: block;
 }
-
 /* Responsive styling */
 @media (max-width: 768px) {
   .sector-card img {
     height: 150px;
   }
 }
-
 </style>
 <body>
 	<?php include_once 'include/top-social.php'; ?>
@@ -89,7 +81,6 @@ p {
             </div>
         </div>
     </div>
-
     <section id="services-cards" class="services-cards p-2 mb-3">
         <div class="container" data-aos="fade-up" style="text-align: justify;">
                 <div class="row justify-content-center">
@@ -99,7 +90,6 @@ p {
                         LAWHILL professional legal services transcend various key sectors of the economy. Our capabilities are in the following areas of law:
                     </p>
                 </div>
-            
                 <!-- Cards Grid -->
                 <div class="row mt-4">
                     <div class="col-lg-4 col-md-6 col-sm-12 mb-4">
@@ -110,7 +100,6 @@ p {
                         </a>
                         </div>
                     </div>
-
                     <div class="col-lg-4 col-md-6 col-sm-12 mb-4">
                         <div class="sector-card">
                         <a href="infrastructure.php">
@@ -119,7 +108,6 @@ p {
                         </a>
                         </div>
                     </div>
-
                     <div class="col-lg-4 col-md-6 col-sm-12 mb-4">
                         <div class="sector-card">
                         <a href="financial.php">
@@ -128,7 +116,6 @@ p {
                         </a>
                         </div>
                     </div>
-
                     <div class="col-lg-4 col-md-6 col-sm-12 mb-4">
                         <div class="sector-card">
                         <a href="hotel.php">
@@ -137,7 +124,6 @@ p {
                         </a>
                         </div>
                     </div>
-
                     <div class="col-lg-4 col-md-6 col-sm-12 mb-4">
                         <div class="sector-card">
                         <a href="industrial.php">
@@ -146,7 +132,6 @@ p {
                         </a>
                         </div>
                     </div>
-
                     <div class="col-lg-4 col-md-6 col-sm-12 mb-4">
                         <div class="sector-card">
                         <a href="telecom.php">
@@ -155,7 +140,6 @@ p {
                         </a>
                         </div>
                     </div>
-
                     <div class="col-lg-4 col-md-6 col-sm-12 mb-4">
                         <div class="sector-card">
                         <a href="private_equity.php">
@@ -164,7 +148,6 @@ p {
                         </a>
                         </div>
                     </div>
-
                     <div class="col-lg-4 col-md-6 col-sm-12 mb-4">
                         <div class="sector-card">
                         <a href="real.php">
@@ -173,7 +156,6 @@ p {
                         </a>
                         </div>
                     </div>
-
                     <div class="col-lg-4 col-md-6 col-sm-12 mb-4">
                         <div class="sector-card">
                         <a href="retail.php">
@@ -182,7 +164,6 @@ p {
                         </a>
                         </div>
                     </div>
-
                     <div class="col-lg-4 col-md-6 col-sm-12 mb-4">
                         <div class="sector-card">
                         <a href="aviation.php">
@@ -191,14 +172,10 @@ p {
                         </a>
                         </div>
                     </div>
-
                 <!-- Add other sector cards here similarly -->
                 </div>
         </div>
     </section>
-
-
-
     <section class="footer mt-2" style="background-color: #2e5072">
         <div class="row">
             <?php require("include/footer.php"); ?>

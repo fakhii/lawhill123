@@ -15,13 +15,11 @@
 body {
   font-family: 'Times New Roman', sans-serif;
 }
-
 /* Specific styling for titles */
 h2, h3, h4, h5, h6 {
   font-family: 'Times New Roman', sans-serif;
   font-weight: 700;
 }
-
 /* Paragraphs and general text */
 p {
   font-family: 'Times New Roman', sans-serif;
@@ -31,11 +29,6 @@ p {
   border: 2px solid #2e5072;
   border-radius: 5px;
 }
-/* img {
-  -webkit-filter: grayscale(100%); Safari 6.0 - 9.0
-  filter: grayscale(100%);
-} */
-
 .list-group-item.active-item {
         background-color: #2e5072; /* Change color to highlight */
         color: white;
@@ -53,7 +46,6 @@ p {
             </div>
         </div>
     </div>
-
     <section id="services-cards" class="services-cards p-2">
       <div class="container" data-aos="fade-up" style="text-align: justify;">
             <h2 class="text-center mt-5" style="color: #2e5072;">Infrastructure and Transport</h2>
@@ -73,17 +65,13 @@ p {
                     consortia, special projects vehicles and funders to construction and operation subcontractors.
                 </p>
             </div>
-
             <?php
                 $currentPage = 'infrastructure.php'; // Set the current page
                 include 'sector_list.php'; // Include the sector list
             ?>
-
         </div>
       </div>
     </section><!-- End Services Cards Section -->
-
-
     <section class="footer mt-2" style="background-color: #2e5072">
         <div class="row">
             <?php require("include/footer.php"); ?>
@@ -95,13 +83,11 @@ p {
     <?php include_once 'include/scripts.php'; ?>
     <script>
         const sectorItems = document.querySelectorAll('.list-group-item');
-
             // Add click event to each item
             sectorItems.forEach(item => {
                 item.addEventListener('click', function() {
                     // Remove active class from all items
                     sectorItems.forEach(i => i.classList.remove('active-item'));
-
                     // Add active class to the clicked item
                     this.classList.add('active-item');
                 });

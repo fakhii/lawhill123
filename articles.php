@@ -1,26 +1,20 @@
 <?php
 require("admin_lawhill/include/connection.php");
-
 // Set the number of articles per page
 $articles_per_page = 9;
-
 // Determine the current page from the URL, default is 1
 $page = isset($_GET['page']) ? (int)$_GET['page'] : 1;
 $offset = ($page - 1) * $articles_per_page;
-
 // Get the total number of articles to calculate total pages
 $total_query = "SELECT COUNT(*) as total FROM article_tbl";
 $total_result = mysqli_query($connection, $total_query);
 $total_row = mysqli_fetch_assoc($total_result);
 $total_articles = $total_row['total'];
-
 // Calculate total pages needed
 $total_pages = ceil($total_articles / $articles_per_page);
-
 // Fetch only the articles for the current page
 $query = "SELECT id, article_name, article_img, article_publisher, article_date FROM article_tbl ORDER BY article_date DESC LIMIT $offset, $articles_per_page";
 $result = mysqli_query($connection, $query);
-
 $articles = [];
 if ($result) {
     while ($row = mysqli_fetch_assoc($result)) {
@@ -53,32 +47,26 @@ if ($result) {
 body {
   font-family: 'Times New Roman', sans-serif;
 }
-
 /* Specific styling for titles */
 h2, h3, h4, h5, h6 {
   font-family: 'Times New Roman', sans-serif;
   font-weight: 700;
 }
-
 /* Paragraphs and general text */
 p {
   font-family: 'Times New Roman', sans-serif;
   font-weight: 400;
 } 
-
 .lifestyle .lifestyle-item {
     position: relative;
     overflow: hidden;
 }
-
 .lifestyle .lifestyle-item img {
     transition: 0.5s;
 }
-
 .lifestyle .lifestyle-item:hover img {
     transform: scale(1.2);
 }
-
 .lifestyle .lifestyle-item .lifestyle-content {
     position: absolute;
     width: 100%; 
@@ -112,7 +100,6 @@ p {
                 <hr class="m-auto" style="width: 180px; position: center; color: #2e5072;">
             </div>
         </div>
-
         <section class="py-3 py-md-5 py-xl-8">
             <div class="mt-1 lifestyle">
                 <div class="row g-4">
@@ -149,13 +136,11 @@ p {
                             </a>
                         </li>
                     <?php endif; ?>
-
                     <?php for ($i = 1; $i <= $total_pages; $i++): ?>
                         <li class="page-item mr-1 <?php echo ($i == $page) ? 'active' : ''; ?>">
                             <a class="page-link" href="?page=<?php echo $i; ?>"><?php echo $i; ?></a>
                         </li>
                     <?php endfor; ?>
-
                     <?php if ($page < $total_pages): ?>
                         <li class="page-item">
                             <a class="page-link" href="?page=<?php echo $page + 1; ?>" aria-label="Next">

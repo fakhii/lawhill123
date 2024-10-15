@@ -15,13 +15,11 @@
 body {
   font-family: 'Times New Roman', sans-serif;
 }
-
 /* Specific styling for titles */
 h2, h3, h4, h5, h6 {
   font-family: 'Times New Roman', sans-serif;
   font-weight: 700;
 }
-
 /* Paragraphs and general text */
 p {
   font-family: 'Times New Roman', sans-serif;
@@ -31,10 +29,6 @@ p {
   border: 2px solid #2e5072;
   border-radius: 5px;
 }
-/* img {
-  -webkit-filter: grayscale(100%); Safari 6.0 - 9.0
-  filter: grayscale(100%);
-} */
 </style>
 <body>
 	<?php include_once 'include/top-social.php'; ?>
@@ -47,7 +41,6 @@ p {
             </div>
         </div>
     </div>
-    
     <section id="services-cards" class="services-cards p-2">
       <div class="container" data-aos="fade-up" style="text-align: justify;">
         <h3 class="text-center mt-5" style="color: #2e5072;">Our Practise Areas</h3>
@@ -55,7 +48,6 @@ p {
         <p class="text-justify fs-6 mt-3" >LAWHILL key practice areas and wealth of experiences is on a broad spectrum of innovative
               taxation, energy law, oil and gas law, mining law and general commercial law. Additionally, in keeping with the dictates of the market – our team’s agility and business dynamism has
               enabled the firm provide services in emerging areas and in record time.</p>
-
         <div class="row bg-light p-4">
             <div class="col-sm-12 col-md-4 col-12 mb-2" data-aos="fade-right" data-aos-delay="500" data-aos-duration="1000">
                 <div class="card" style="width: 22rem;">
@@ -67,7 +59,6 @@ p {
                   </div>
                 </div>
             </div>
-
             <div class="col-sm-12 col-md-4 col-12 mb-2" data-aos="zoom-in" data-aos-delay="500" data-aos-duration="1000">
                 <div class="card" style="width: 22rem;">
                   <img src="assets/images/members/oil2.jpg" class="card-img-top" alt="...">
@@ -80,7 +71,6 @@ p {
                   </div>
                 </div>
             </div>
-
             <div class="col-sm-12 col-md-4 col-12 mb-2" data-aos="fade-left" data-aos-delay="500" data-aos-duration="1000">
                 <div class="card" style="width: 22rem;">
                   <img src="assets/images/members/cor.jpg" class="card-img-top" alt="...">
@@ -92,7 +82,6 @@ p {
                   </div>
                 </div>
             </div>
-
             <div class="col-sm-12 col-md-4 col-12 mb-2" data-aos="fade-right" data-aos-delay="500" data-aos-duration="1000">
                 <div class="card" style="width: 22rem;">
                   <img src="assets/images/members/emp.jpg" class="card-img-top" alt="...">
@@ -104,7 +93,6 @@ p {
                   </div>
                 </div>
             </div>
-
             <div class="col-sm-12 col-md-4 col-12 mb-2" data-aos="zoom-in" data-aos-delay="500" data-aos-duration="1000">
                 <div class="card" style="width: 22rem;">
                   <img src="assets/images/members/cons.jpeg" class="card-img-top" alt="...">
@@ -115,7 +103,6 @@ p {
                   </div>
                 </div>
             </div>
-
             <div class="col-sm-12 col-md-4 col-12 mb-2" data-aos="fade-left" data-aos-delay="500" data-aos-duration="1000">
                 <div class="card" style="width: 22rem;">
                   <img src="assets/images/members/inv2.jpg" class="card-img-top" alt="...">
@@ -128,7 +115,6 @@ p {
                   </div>
                 </div>
             </div>
-
             <div class="col-sm-12 col-md-4 col-12 mb-2" data-aos="fade-right" data-aos-delay="500" data-aos-duration="1000">
                 <div class="card" style="width: 22rem;">
                   <img src="assets/images/members/proj.png" class="card-img-top" alt="...">
@@ -141,7 +127,6 @@ p {
                   </div>
                 </div>
             </div>
-
             <div class="col-sm-12 col-md-4 col-12 mb-2" data-aos="zoom-in" data-aos-delay="500" data-aos-duration="1000">
                 <div class="card" style="width: 22rem;">
                   <img src="assets/images/members/ppp.jpg" class="card-img-top" alt="...">
@@ -153,7 +138,6 @@ p {
                   </div>
                 </div>
             </div>
-
             <div class="col-sm-12 col-md-4 col-12 mb-2" data-aos="fade-left" data-aos-delay="500" data-aos-duration="1000">
                 <div class="card" style="width: 22rem;">
                   <img src="assets/images/others/int1.jpg" class="card-img-top" alt="...">
@@ -166,7 +150,6 @@ p {
                   </div>
                 </div>
             </div>
-
             <div class="col-sm-12 col-md-4 col-12 mb-2" data-aos="fade-right" data-aos-delay="500" data-aos-duration="1000">
                 <div class="card" style="width: 22rem;">
                   <img src="assets/images/members/min1.jpg" class="card-img-top" alt="...">
@@ -178,7 +161,6 @@ p {
                   </div>
                 </div>
             </div>
-
             <div class="col-sm-12 col-md-4 col-12 mb-2" data-aos="zoom-in" data-aos-delay="500" data-aos-duration="1000">
                 <div class="card" style="width: 22rem;">
                   <img src="assets/images/others/lig.jpg" class="card-img-top" alt="...">
@@ -191,7 +173,6 @@ p {
                   </div>
                 </div>
             </div>
-
             <div class="col-sm-12 col-md-4 col-12 mb-2" data-aos="fade-left" data-aos-delay="500" data-aos-duration="1000">
                 <div class="card" style="width: 22rem;">
                   <img src="assets/images/others/comp.jpg" class="card-img-top" alt="...">
@@ -203,7 +184,6 @@ p {
                   </div>
                 </div>
             </div>
-
             <div class="col-sm-12 col-md-4 col-12 mb-2" data-aos="fade-right" data-aos-delay="500" data-aos-duration="1000">
                 <div class="card" style="width: 22rem;">
                   <img src="assets/images/others/ins.jpg" class="card-img-top" alt="...">
@@ -217,7 +197,6 @@ p {
                   </div>
                 </div>
             </div>
-
             <div class="col-sm-12 col-md-4 col-12 mb-2" data-aos="fade-in" data-aos-delay="500" data-aos-duration="1000">
                 <div class="card" style="width: 22rem;">
                   <img src="assets/images/others/cap.jpg" class="card-img-top" alt="...">
@@ -230,7 +209,6 @@ p {
                   </div>
                 </div>
             </div>
-
             <div class="col-sm-12 col-md-4 col-12 mb-2" data-aos="fade-left" data-aos-delay="500" data-aos-duration="1000">
                 <div class="card" style="width: 22rem;">
                   <img src="assets/images/members/tax1.jpg" class="card-img-top" alt="...">
@@ -243,7 +221,6 @@ p {
                   </div>
                 </div>
             </div>
-
             <div class="col-sm-12 col-md-4 col-12 mb-2" data-aos="fade-right" data-aos-delay="500" data-aos-duration="1000">
                 <div class="card" style="width: 22rem;">
                   <img src="assets/images/others/env1.jpeg" class="card-img-top" alt="...">
@@ -256,7 +233,6 @@ p {
                   </div>
                 </div>
             </div>
-
             <div class="col-sm-12 col-md-4 col-12 mb-2" data-aos="fade-in" data-aos-delay="500" data-aos-duration="1000">
                 <div class="card" style="width: 22rem;">
                   <img src="assets/images/others/tel1.jpg" class="card-img-top" alt="...">
@@ -269,7 +245,6 @@ p {
                   </div>
                 </div>
             </div>
-
             <div class="col-sm-12 col-md-4 col-12 mb-2" data-aos="fade-left" data-aos-delay="500" data-aos-duration="1000">
                 <div class="card" style="width: 22rem;">
                   <img src="assets/images/others/data.jpg" class="card-img-top" alt="...">
@@ -283,14 +258,9 @@ p {
                   </div>
                 </div>
             </div>
-
-
         </div>
-
       </div>
     </section><!-- End Services Cards Section -->
-
-
     <section class="footer mt-2" style="background-color: #2e5072">
         <div class="row">
             <?php require("include/footer.php"); ?>

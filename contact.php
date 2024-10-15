@@ -13,13 +13,11 @@
 body {
   font-family: 'Times New Roman', sans-serif;
 }
-
 /* Specific styling for titles */
 h2, h3, h4, h5, h6 {
   font-family: 'Times New Roman', sans-serif;
   font-weight: 700;
 }
-
 /* Paragraphs and general text */
 p {
   font-family: 'Times New Roman', sans-serif;
@@ -41,27 +39,23 @@ p {
             </div>
         </div>
     </div>
-
     <section class="about my-5" id="about">
         <div class="container">
             <div class="text-center my-5">
                 <h3 data-aos="fade-up" data-aos-delay="500" data-aos-duration="1000"><span style="color: #2e5072" class="">Get in Touch with us</span></h3>
                 <hr class="m-auto" style="width: 150px; position: center; color: #2e5072;">
             </div>
-
             <div class="row mt-4 justify-content-center bg-light shadow-none p-4" data-aos="fade-right" data-aos-delay="500" data-aos-duration="1000">
                 <div class="col-md-3 text-center p-3">
                     <i class="bi bi-phone fw-bold" style="color: #2e5072"></i>
                     <h6>Phone Number</h6>
                     <a href="tel:+255759247118" class="text-decoration-none" style="color: #2e5072">+255 (0) 222 700 594</a>
                 </div>
-
                 <div class="col-md-3 text-center p-3">
                     <i class="bi bi-envelope fw-bold" style="color: #2e5072"></i>
                     <h6>Email</h6>
                     <a href="mailto:info@lawhill.co.tz" class="text-decoration-none" style="color: #2e5072">info@lawhill.co.tz</a>
                 </div>
-
                 <div class="col-md-3 text-justify p-3">
                     <i class="bi bi-geo-alt fw-bold" style="color: #2e5072"></i>
                     <h6>Address</h6>
@@ -69,7 +63,6 @@ p {
                          Plot No. 198 | House No. 12.<br>
                          P.O.Box 105646, Dar es Salaam.</p>
                 </div>
-
                 <div class="col-md-3 text-center p-3">
                     <i class="bi bi-clock fw-bold" style="color: #2e5072"></i>
                     <h6>Working Hours</h6>
@@ -78,7 +71,6 @@ p {
             </div>
         </div>
     </section>
-
     <div class="section container mt-3" id="contact">
         <div class="row">
             <div class="mt-5 text-center" data-aos="fade-up" data-aos-delay="500" data-aos-duration="1000">
@@ -104,7 +96,6 @@ p {
                     <button type="submit" class="btn btn-success" style="background-color: #2e5072; border: none;">Send</button>
                 </form>
             </div>
-
             <div class="col-lg-6 col-md-5 mb-5" data-aos="zoom-in" data-aos-delay="500" data-aos-duration="1000">
                 <div class="shadow p-2" style="border-top: 3px solid #2e5072;">
                     <div class="info">
@@ -142,7 +133,6 @@ p {
             </div>
         </div>
     </div>
-
     <section class="footer mt-2" style="background-color: #2e5072">
         <div class="row">
             <?php require("include/footer.php"); ?>

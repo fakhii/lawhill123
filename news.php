@@ -1,26 +1,20 @@
 <?php
 require("admin_lawhill/include/connection.php");
-
 // Set the number of events per page
 $events_per_page = 9;
-
 // Determine the current page from the URL, default is 1
 $page = isset($_GET['page']) ? (int)$_GET['page'] : 1;
 $offset = ($page - 1) * $events_per_page;
-
 // Get the total number of events to calculate total pages
 $total_query = "SELECT COUNT(*) as total FROM events_tbl";
 $total_result = mysqli_query($connection, $total_query);
 $total_row = mysqli_fetch_assoc($total_result);
 $total_events = $total_row['total'];
-
 // Calculate total pages needed
 $total_pages = ceil($total_events / $events_per_page);
-
 // Fetch only the events for the current page
 $query = "SELECT id, event_title, event_img, event_details, category, event_date FROM events_tbl ORDER BY event_date DESC LIMIT $offset, $events_per_page";
 $result = mysqli_query($connection, $query);
-
 $events = [];
 if ($result) {
     while ($row = mysqli_fetch_assoc($result)) {
@@ -31,7 +25,6 @@ if ($result) {
             'event_details' => $row['event_details'],
             'category' => $row['category'],
             'event_date' => $row['event_date'],
-            
         ];
     }
 } else {
@@ -55,32 +48,26 @@ if ($result) {
 body {
   font-family: 'Times New Roman', sans-serif;
 }
-
 /* Specific styling for titles */
 h2, h3, h4, h5, h6 {
   font-family: 'Times New Roman', sans-serif;
   font-weight: 700;
 }
-
 /* Paragraphs and general text */
 p {
   font-family: 'Times New Roman', sans-serif;
   font-weight: 400;
 } 
-
 .lifestyle .lifestyle-item {
     position: relative;
     overflow: hidden;
 }
-
 .lifestyle .lifestyle-item img {
     transition: 0.5s;
 }
-
 .lifestyle .lifestyle-item:hover img {
     transform: scale(1.2);
 }
-
 .lifestyle .lifestyle-item .lifestyle-content {
     position: absolute;
     width: 100%; 
@@ -114,7 +101,6 @@ p {
                 <hr class="m-auto" style="width: 180px; position: center; color: #2e5072;">
             </div>
         </div>
-
         <section class="py-3 py-md-5 py-xl-8">
             <div class="mt-1 lifestyle">
                 <div class="row g-4">
@@ -151,13 +137,11 @@ p {
                             </a>
                         </li>
                     <?php endif; ?>
-
                     <?php for ($i = 1; $i <= $total_pages; $i++): ?>
                         <li class="page-item mr-1 <?php echo ($i == $page) ? 'active' : ''; ?>">
                             <a class="page-link" href="?page=<?php echo $i; ?>"><?php echo $i; ?></a>
                         </li>
                     <?php endfor; ?>
-
                     <?php if ($page < $total_pages): ?>
                         <li class="page-item">
                             <a class="page-link" href="?page=<?php echo $page + 1; ?>" aria-label="Next">

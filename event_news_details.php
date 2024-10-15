@@ -1,9 +1,7 @@
 <?php
 require_once "admin_lawhill/include/connection.php";
-
 // Get news ID from URL
 $news_id = isset($_GET['id']) ? intval($_GET['id']) : 0;
-
 if ($news_id > 0) {
     // Fetch news details from the database
     $sql = "SELECT * FROM events_tbl WHERE id = ?";
@@ -11,7 +9,6 @@ if ($news_id > 0) {
     $stmt->bind_param("i", $news_id);
     $stmt->execute();
     $result = $stmt->get_result();
-
     if ($result->num_rows > 0) {
         $news = $result->fetch_assoc();
     } else {
@@ -22,22 +19,16 @@ if ($news_id > 0) {
     echo "Invalid news ID.";
     exit();
 }
-
 $timestamp = strtotime($news['event_date']);
-
 // Format the date to display the month in words
 $formatted_date = date("jS F Y", $timestamp);
-
-
 // Assuming you have a database connection already established
 $query = "SELECT event_title, event_details, category, event_img, event_date FROM events_tbl ORDER BY event_date DESC LIMIT 3";
 $result = mysqli_query($connection, $query);
-
 if (!$result) {
     // If the query failed, output the error and exit
     die("Query failed: " . mysqli_error($connection));
 }
-
 ?>
 <!DOCTYPE html>
 <html>
@@ -56,13 +47,11 @@ if (!$result) {
 body {
   font-family: 'Times New Roman', sans-serif;
 }
-
 /* Specific styling for titles */
 h2, h3, h4, h5, h6 {
   font-family: 'Times New Roman', sans-serif;
   font-weight: 700;
 }
-
 /* Paragraphs and general text */
 p {
   font-family: 'Times New Roman', sans-serif;
@@ -113,11 +102,8 @@ p {
                     ?>
                 </div>
             </div>
-
-
         </div>
     </div>
-
     <section class="footer mt-2" style="background-color: #2e5072">
         <div class="row">
             <?php require("include/footer.php"); ?>

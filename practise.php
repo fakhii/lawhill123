@@ -15,13 +15,11 @@
 body {
   font-family: 'Times New Roman', sans-serif;
 }
-
 /* Specific styling for titles */
 h2, h3, h4, h5, h6 {
   font-family: 'Times New Roman', sans-serif;
   font-weight: 700;
 }
-
 /* Paragraphs and general text */
 p {
   font-family: 'Times New Roman', sans-serif;
@@ -35,15 +33,12 @@ p {
     position: relative;
     overflow: hidden;
 }
-
 .lifestyle .lifestyle-item img {
     transition: 0.5s;
 }
-
 .lifestyle .lifestyle-item:hover img {
     transform: scale(1.2);
 }
-
 .lifestyle .lifestyle-item .lifestyle-content {
     position: absolute;
     width: 100%; 
@@ -68,7 +63,6 @@ p {
             </div>
         </div>
     </div>
-    
     <section id="services-cards" class="services-cards p-2">
         <div class="container" data-aos="fade-up" style="text-align: justify;">
             <h3 class="text-center mt-5" style="color: #2e5072;">Our Practise Areas</h3>
@@ -93,7 +87,6 @@ p {
                                     </div>
                                 </div>
                             </div>
-
                             <!-- Event Item 2 -->
                             <div class="col-lg-4 col-md-3 col-sm-12">
                                 <div class="lifestyle-item rounded">
@@ -105,7 +98,6 @@ p {
                                     </div>
                                 </div>
                             </div>
-
                             <!-- Event Item 3 -->
                             <div class="col-lg-4 col-md-3 col-sm-12">
                                 <div class="lifestyle-item rounded">
@@ -117,7 +109,6 @@ p {
                                     </div>
                                 </div>
                             </div>
-
                             <!-- Event Item 4 -->
                             <div class="col-lg-4 col-md-3 col-sm-12">
                                 <div class="lifestyle-item rounded">
@@ -129,7 +120,6 @@ p {
                                     </div>
                                 </div>
                             </div>
-
                             <!-- Event Item 5 -->
                             <div class="col-lg-4 col-md-3 col-sm-12">
                                 <div class="lifestyle-item rounded">
@@ -141,7 +131,6 @@ p {
                                     </div>
                                 </div>
                             </div>
-
                             <!-- Event Item 5 -->
                             <div class="col-lg-4 col-md-3 col-sm-12">
                                 <div class="lifestyle-item rounded">
@@ -153,7 +142,6 @@ p {
                                     </div>
                                 </div>
                             </div>
-
                             <!-- Event Item 6 -->
                             <div class="col-lg-4 col-md-3 col-sm-12">
                                 <div class="lifestyle-item rounded">
@@ -165,7 +153,6 @@ p {
                                     </div>
                                 </div>
                             </div>
-
                             <!-- Event Item 7 -->
                             <div class="col-lg-4 col-md-3 col-sm-12">
                                 <div class="lifestyle-item rounded">
@@ -177,7 +164,6 @@ p {
                                     </div>
                                 </div>
                             </div>
-
                             <!-- Event Item 8 -->
                             <div class="col-lg-4 col-md-3 col-sm-12">
                                 <div class="lifestyle-item rounded">
@@ -189,7 +175,6 @@ p {
                                     </div>
                                 </div>
                             </div>
-
                             <!-- Event Item 9 -->
                             <div class="col-lg-4 col-md-3 col-sm-12">
                                 <div class="lifestyle-item rounded">
@@ -201,7 +186,6 @@ p {
                                     </div>
                                 </div>
                             </div>
-
                             <!-- Event Item 10 -->
                             <div class="col-lg-4 col-md-3 col-sm-12">
                                 <div class="lifestyle-item rounded">
@@ -213,7 +197,6 @@ p {
                                     </div>
                                 </div>
                             </div>
-
                             <!-- Event Item 11 -->
                             <div class="col-lg-4 col-md-3 col-sm-12">
                                 <div class="lifestyle-item rounded">
@@ -225,7 +208,6 @@ p {
                                     </div>
                                 </div>
                             </div>
-
                             <!-- Event Item 12 -->
                             <div class="col-lg-4 col-md-3 col-sm-12">
                                 <div class="lifestyle-item rounded">
@@ -237,7 +219,6 @@ p {
                                     </div>
                                 </div>
                             </div>
-
                             <!-- Event Item 13 -->
                             <div class="col-lg-4 col-md-3 col-sm-12">
                                 <div class="lifestyle-item rounded">
@@ -249,7 +230,6 @@ p {
                                     </div>
                                 </div>
                             </div>
-
                             <!-- Event Item 14 -->
                             <div class="col-lg-4 col-md-3 col-sm-12">
                                 <div class="lifestyle-item rounded">
@@ -261,7 +241,6 @@ p {
                                     </div>
                                 </div>
                             </div>
-
                             <!-- Event Item 15 -->
                             <div class="col-lg-4 col-md-3 col-sm-12">
                                 <div class="lifestyle-item rounded">
@@ -273,7 +252,6 @@ p {
                                     </div>
                                 </div>
                             </div>
-
                             <!-- Event Item 16 -->
                             <div class="col-lg-4 col-md-3 col-sm-12">
                                 <div class="lifestyle-item rounded">
@@ -285,7 +263,6 @@ p {
                                     </div>
                                 </div>
                             </div>
-
                             <!-- Event Item 17 -->
                             <div class="col-lg-4 col-md-3 col-sm-12">
                                 <div class="lifestyle-item rounded">
@@ -303,8 +280,6 @@ p {
             </div>
         </div>
     </section><!-- End Services Cards Section -->
-
-
     <section class="footer mt-2" style="background-color: #2e5072">
         <div class="row">
             <?php require("include/footer.php"); ?>

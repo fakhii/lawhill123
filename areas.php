@@ -15,13 +15,11 @@
 body {
   font-family: 'Times New Roman', sans-serif;
 }
-
 /* Specific styling for titles */
 h2, h3, h4, h5, h6 {
   font-family: 'Times New Roman', sans-serif;
   font-weight: 700;
 }
-
 /* Paragraphs and general text */
 p {
   font-family: 'Times New Roman', sans-serif;
@@ -39,7 +37,6 @@ p {
             </div>
         </div>
     </div>
-
     <section class="about my-5" id="about">
         <div class="container">
             <div class="text-center my-5">
@@ -51,18 +48,13 @@ p {
                         </p>
             </div>
     </section>
-
     <section id="" class="team">
       <div class="container" data-aos="fade-up">
-
         <div class="section-header mt-4">
           <h4 class="text-center fw-bold" style="color: #2e5072">Explore more</h4>
             <hr class="w-25 m-auto mt-2">
-
         </div>
-
         <div class="row gy-4 mt-2">
-
         <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="100">
                 <div class="team-member">
                     <div class="member-img">
@@ -73,7 +65,6 @@ p {
                     </div>
                 </div>
             </div><!-- End Team Member -->
-
             <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="200">
                 <div class="team-member">
                     <div class="member-img">
@@ -84,7 +75,6 @@ p {
                     </div>
                 </div>
             </div><!-- End Team Member -->
-
             <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="300">
                 <div class="team-member">
                     <div class="member-img">
@@ -95,7 +85,6 @@ p {
                     </div>
                 </div>
             </div><!-- End Team Member -->
-
             <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="400">
                 <div class="team-member">
                     <div class="member-img">
@@ -106,7 +95,6 @@ p {
                     </div>
                 </div>
             </div><!-- End Team Member -->
-
             <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="400">
                 <div class="team-member">
                     <div class="member-img">
@@ -117,7 +105,6 @@ p {
                     </div>
                 </div>
             </div><!-- End Team Member -->
-
             <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="400">
                 <div class="team-member">
                     <div class="member-img">
@@ -128,7 +115,6 @@ p {
                     </div>
                 </div>
             </div><!-- End Team Member -->
-
             <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="400">
                 <div class="team-member">
                     <div class="member-img">
@@ -139,7 +125,6 @@ p {
                     </div>
                 </div>
             </div><!-- End Team Member -->
-
             <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="400">
                 <div class="team-member">
                     <div class="member-img">
@@ -150,14 +135,9 @@ p {
                     </div>
                 </div>
             </div><!-- End Team Member -->
-
         </div>
-
       </div>
     </section><!-- End Team Section -->
-
-    
-
     <section class="footer mt-2" style="background-color: #2e5072">
         <div class="row">
             <?php require("include/footer.php"); ?>

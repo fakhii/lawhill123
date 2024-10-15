@@ -15,13 +15,11 @@
 body {
   font-family: 'Times New Roman', sans-serif;
 }
-
 /* Specific styling for titles */
 h2, h3, h4, h5, h6 {
   font-family: 'Times New Roman', sans-serif;
   font-weight: 700;
 }
-
 /* Paragraphs and general text */
 p {
   font-family: 'Times New Roman', sans-serif;
@@ -35,8 +33,6 @@ p {
     border-bottom: 2px solid #2e5072;
     padding-bottom: 5px;
 }
-
-
 </style>
 <body>
     <?php include_once 'include/top-social.php'; ?>
@@ -49,7 +45,6 @@ p {
             </div>
         </div>
     </div>
-
     <section class="container team">
         <div class="container" data-aos="fade-up">
             <div class="section-header mt-4">
@@ -67,9 +62,7 @@ p {
                     <a href="" id="show-supporting-staff" class="d-inline-block text-decoration-none" style="color: #2e5072">Supporting Staff</a>
                 </h6>
             </span>
-
         </div>
-
         <div class="row gy-4 mt-2 mb-5" id="our_lawyers">
             <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="100">
                 <div class="team-member">
@@ -89,7 +82,6 @@ p {
                     </div>
                 </div>
             </div><!-- End Team Member -->
-
             <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="200">
                 <div class="team-member">
                     <div class="member-img">
@@ -108,7 +100,6 @@ p {
                     </div>
                 </div>
             </div><!-- End Team Member -->
-
             <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="300">
                 <div class="team-member">
                     <div class="member-img">
@@ -127,7 +118,6 @@ p {
                     </div>
                 </div>
             </div><!-- End Team Member -->
-
             <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="400">
                 <div class="team-member">
                     <div class="member-img">
@@ -146,7 +136,6 @@ p {
                     </div>
                 </div>
             </div><!-- End Team Member -->
-
             <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="400">
                 <div class="team-member">
                     <div class="member-img">
@@ -165,7 +154,6 @@ p {
                     </div>
                 </div>
             </div><!-- End Team Member -->
-
             <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="400">
                 <div class="team-member">
                     <div class="member-img">
@@ -184,7 +172,6 @@ p {
                     </div>
                 </div>
             </div><!-- End Team Member -->
-
             <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="400">
                 <div class="team-member">
                     <div class="member-img">
@@ -203,7 +190,6 @@ p {
                     </div>
                 </div>
             </div><!-- End Team Member -->
-
             <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="400">
                 <div class="team-member">
                     <div class="member-img">
@@ -222,7 +208,6 @@ p {
                     </div>
                 </div>
                 </div><!-- End Team Member -->
-
                     <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="400">
                         <div class="team-member">
                             <div class="member-img">
@@ -238,12 +223,10 @@ p {
                             <h4><a href="carine_details.php" class="text-decoration-none">Carine Bukene</a></h4>
                             <span style="color: black; font-weight: bold; font-size: 15px;">Legal Counsel.</span>
                             <span style="color: black;">Tax Law and Contracts.
-                                <!-- <p>International Law, Commercial and Corporate Law, Fiscal laws, Property Law, Procedural Law</p> -->
                             </span>
                             </div>
                         </div>
                     </div><!-- End Team Member -->
-
             <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="400">
                 <div class="team-member">
                     <div class="member-img">
@@ -262,7 +245,6 @@ p {
                     </div>
                 </div>
             </div><!-- End Team Member -->
-
             <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="400">
                 <div class="team-member">
                     <div class="member-img">
@@ -281,7 +263,6 @@ p {
                     </div>
                 </div>
             </div><!-- End Team Member -->
-
             <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="400">
                 <div class="team-member">
                     <div class="member-img">
@@ -300,7 +281,6 @@ p {
                     </div>
                 </div>
             </div><!-- End Team Member -->
-
             <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="400">
                 <div class="team-member">
                     <div class="member-img">
@@ -320,11 +300,8 @@ p {
                     </div>
                 </div>
             </div><!-- End Team Member -->
-
         </div>
-
         <div class="row gy-4 mt-2 mb-5" id="our_supporting_staffs" style="display: none;">
-
             <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="100">
                 <div class="team-member">
                     <div class="member-img">
@@ -342,7 +319,6 @@ p {
                     </div>
                 </div>
             </div><!-- End Team Member -->
-
             <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="100">
                 <div class="team-member">
                     <div class="member-img">
@@ -360,7 +336,6 @@ p {
                     </div>
                 </div>
             </div><!-- End Team Member -->
-
             <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="100">
                 <div class="team-member">
                     <div class="member-img">
@@ -378,7 +353,6 @@ p {
                     </div>
                 </div>
             </div><!-- End Team Member -->
-
             <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="100">
                 <div class="team-member">
                     <div class="member-img">
@@ -396,7 +370,6 @@ p {
                     </div>
                 </div>
             </div><!-- End Team Member -->
-
             <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="100">
                 <div class="team-member">
                     <div class="member-img">
@@ -416,7 +389,6 @@ p {
             </div><!-- End Team Member -->
         </div>
     </section>
-
     <section class="footer mt-2" style="background-color: #2e5072">
         <div class="row">
             <?php require("include/footer.php"); ?>
@@ -431,20 +403,16 @@ p {
     event.preventDefault();
     document.getElementById('our_lawyers').style.display = 'flex';
     document.getElementById('our_supporting_staffs').style.display = 'none';
-
     document.getElementById('show-lawyers').classList.add('active');
     document.getElementById('show-supporting-staff').classList.remove('active');
     });
-
     document.getElementById('show-supporting-staff').addEventListener('click', function(event) {
         event.preventDefault();
         document.getElementById('our_supporting_staffs').style.display = 'flex';
         document.getElementById('our_lawyers').style.display = 'none';
-
         document.getElementById('show-supporting-staff').classList.add('active');
         document.getElementById('show-lawyers').classList.remove('active');
     });
-
     </script>
 </body>
 </html>

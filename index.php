@@ -5,36 +5,25 @@ $totalNewsQuery = "SELECT COUNT(*) AS total FROM news_tbl";
 $totalNewsResult = mysqli_query($connection, $totalNewsQuery);
 $totalNewsRow = mysqli_fetch_assoc($totalNewsResult);
 $totalNews = $totalNewsRow['total'];
-
 $totalPages = ceil($totalNews / $newsPerPage);
-
 $currentPage = isset($_GET['page']) ? (int)$_GET['page'] : 1;
 $currentPage = max(1, min($totalPages, $currentPage));
-
 $offset = ($currentPage - 1) * $newsPerPage;
-
 $query = "SELECT * FROM events_tbl ORDER BY event_date DESC LIMIT $newsPerPage OFFSET $offset";
 $newsResult = mysqli_query($connection, $query);
-
-
 // Pagination variables
 $articlesPerPage = 4;
 $totalArticlesQuery = "SELECT COUNT(*) AS total FROM article_tbl";
 $totalArticlesResult = mysqli_query($connection, $totalArticlesQuery);
 $totalArticlesRow = mysqli_fetch_assoc($totalArticlesResult);
 $totalArticles = $totalArticlesRow['total'];
-
 $totalPages = ceil($totalArticles / $articlesPerPage);
-
 $currentPage = isset($_GET['page']) ? (int)$_GET['page'] : 1;
 $currentPage = max(1, min($totalPages, $currentPage)); // Ensure current page is within valid range
-
 $offset = ($currentPage - 1) * $articlesPerPage;
-
 // Fetch articles for the current page
 $query = "SELECT * FROM article_tbl ORDER BY article_date DESC LIMIT $articlesPerPage OFFSET $offset";
 $result = mysqli_query($connection, $query);
-
 ?>
 <!DOCTYPE html>
 <html>
@@ -50,41 +39,27 @@ $result = mysqli_query($connection, $query);
 	<link rel="icon" type="image/x-icon" href="assets/images/lawhill_icon.ico">
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
   <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
-
 </head>
 <style type="text/css">
-/* Apply Times New Roman font to the entire body */
-/* body {
-  font-family: 'Montserrat', sans-serif;
-}
-h1, h2, h3 {
-  font-weight: 700;
-} */
-
 body {
   font-family: 'Times New Roman', sans-serif;
 }
-
 /* Specific styling for titles */
 h2, h3, h4, h5, h6 {
   font-family: 'Times New Roman', sans-serif;
   font-weight: 700;
 }
-
 /* Paragraphs and general text */
 p {
   font-family: 'Times New Roman', sans-serif;
   font-weight: 400;
 }
-
-
 /* Default border style for active nav items */
 .nav-item.active > .nav-link, 
 .nav-item.dropdown.active > .nav-link {
   border: 2px solid #2e5072;
   border-radius: 5px;
 }
-
 /* Adjust border style for smaller devices */
 @media (max-width: 767.98px) {
   .nav-item.active > .nav-link, 
@@ -102,78 +77,24 @@ p {
     width: 100px; /* Adjust width for extra small devices */
   }
 }
-
-.post-box {
-    position: relative;
-    overflow: hidden;
+/* Icon Styling */
+.icon {
+  font-size: 3rem;
+  margin-bottom: 10px;
+  color: white;
 }
-
-.text-overlay {
-    position: absolute;
-    bottom: 0;
-    left: 0;
-    right: 0;
-    background: rgba(0, 0, 0, 0.6); /* Dark background with transparency */
-    color: white;
-    padding: 10px;
-    text-align: center;
-    text-decoration: none;
+.affiliations img {
+    max-width: 60px;
+    max-height: 60px;
+    transition: transform 0.3s ease;
 }
-
-.text-overlay p {
-    margin: 0;
-    font-size: 16px;
+.affiliations img:hover {
+    transform: scale(1.1);
 }
-    .zoomable-image {
-        transition: transform 0.5s ease; /* Smooth transition for zoom effect */
-    }
-
-    .post-box:hover .zoomable-image {
-        transform: scale(1.1); /* Zoom in the image on hover */
-    }
-
-    .gallery-container {
-            display: flex;
-            justify-content: space-between;
-            gap: 10px;
-        }
-        .gallery-item {
-            position: relative;
-            overflow: hidden;
-            flex: 1;
-            max-width: 30%;
-            transition: transform 0.3s ease;
-        }
-        .gallery-item:hover {
-            transform: scale(1.05);
-        }
-        .gallery-item img {
-            width: 100%;
-            height: auto;
-            display: block;
-        }
-        .gallery-item .title {
-            position: absolute;
-            top: 0;
-            left: 0;
-            right: 0;
-            bottom: 0;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            background: rgba(0, 0, 0, 0.5);
-            color: #fff;
-            opacity: 0;
-            transition: opacity 0.3s ease;
-            text-align: center;
-            padding: 10px;
-            font-size: 1.5rem;
-        }
-        .gallery-item:hover .title {
-            opacity: 1;
-        }
-        
-
+.affiliations p {
+    font-family: 'Times New Roman', sans-serif;
+    color: #2e5072;
+}
 </style>
 <body>
 	<?php include_once 'include/top-social.php'; ?>
@@ -197,8 +118,6 @@ p {
       </div>
     </section>
 	</div>
-	
-
 	<section class="about my-5" id="about">
     <div class="container">
       <div class="row bg-light p-3">
@@ -230,9 +149,6 @@ p {
         </div>
       </div>
     </div>
-
-    
-
     <div class="container-fluid mt-5" style="background-color: #2e5072;"><br>
     <div class="container">
       <div class="text-center my-5">
@@ -274,7 +190,6 @@ p {
             <div class="d-flex justify-content-center" data-aos="fade-down" data-aos-delay="500" data-aos-duration="1000">
                 <a href="news.php" class="btn text-decoration-none" style="background-color: #FFFFFF; color:#2e5072">More Posts</a>
             </div>
-
         </div>
     </div>
     </div>
@@ -318,7 +233,6 @@ p {
                 }
                 ?>
             </div>
-
                   <div class="d-flex justify-content-center mt-4" data-aos="fade-down" data-aos-delay="500" data-aos-duration="1000">
                       <a href="articles.php" class="btn text-decoration-none" style="background-color: #2e5072; color: white;">
                           <span>More Articles</span>
@@ -326,35 +240,83 @@ p {
                   </div>
     </div>
 	</section>
-
-                 <!-- New Section Pacticee area -->
-        <section class="container mt-5 mb-5">
-          <div class="text-center my-5">
-            <h4 data-aos="fade-up" data-aos-delay="500" data-aos-duration="1000"> <span style="color: #2e5072;">Area of Practice</span></h4>
-            <hr class="m-auto" style="width: 100px; position: center; color: #2e5072;">
-          </div>
-            <div class="gallery-container bg-light p-4">
-                <div class="gallery-item">
-                    <img src="assets/images/others/1.jpg" alt="Image 1">
-                    <a class="cta-btn text-decoration-none" href="taxation.php"><div class="title">Taxation</div></a>
-                </div>
-                <div class="gallery-item">
-                    <img src="assets/images/others/2.jpg" alt="Image 2">
-                    <a class="cta-btn text-decoration-none" href="oil.php"><div class="title">Oil & Gas Law</div></a>
-                </div>
-                <div class="gallery-item">
-                    <img src="assets/images/others/3.jpg" alt="Image 3">
-                    <a class="cta-btn text-decoration-none" href="corporate.php"><div class="title">Corporate & Commercial Transactions</div></a>
+              <!-- Affiliations Section -->
+          <section class="affiliations mt-5">
+            <div class="container mt-5">
+                <h4 class="text-center mb-2" style="color: #2e5072;">Our Affiliations</h4>
+                <hr class="m-auto" style="width: 100px; position: center; color: #2e5072;">
+                <!-- Carousel for Affiliates -->
+                <div id="affiliationCarousel" class="carousel slide mt-5 mb-5" data-ride="carousel">
+                    <div class="carousel-inner">
+                        <div class="carousel-item active">
+                            <div class="row justify-content-center">
+                                <!-- Affiliate 1 -->
+                                <div class="col-lg-4 col-md-6 col-sm-12 text-center">
+                                    <img src="assets/images/others/partner.png" class="img-fluid mb-3" alt="Affiliate 1 Logo" style="width: auto;">
+                                    <p><strong>Andersen Global.</strong></p>
+                                </div>
+                                <!-- Affiliate 2 -->
+                                <div class="col-lg-4 col-md-6 col-sm-12 text-center">
+                                    <img src="assets/images/others/partner1.png" class="img-fluid mb-3" alt="Affiliate 2 Logo" style="width: auto;">
+                                    <p><strong>One Pacific Hotel.</strong></p>
+                                </div>
+                                <!-- Affiliate 3 -->
+                                <div class="col-lg-4 col-md-6 col-sm-12 text-center">
+                                    <img src="assets/images/others/partner2.png" class="img-fluid mb-3" alt="Affiliate 3 Logo" style="width: auto;">
+                                    <p><strong>NMB</strong></p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="carousel-item">
+                            <div class="row justify-content-center">
+                                <!-- Affiliate 4 -->
+                                <div class="col-lg-4 col-md-6 col-sm-12 text-center">
+                                    <img src="assets/images/others/partner3.png" class="img-fluid mb-3" alt="Affiliate 4 Logo" style="width: auto;">
+                                    <p><strong>CRDB</strong></p>
+                                </div>
+                                <!-- Affiliate 5 -->
+                                <div class="col-lg-4 col-md-6 col-sm-12 text-center">
+                                    <img src="assets/images/others/partner4.png" class="img-fluid mb-3" alt="Affiliate 5 Logo" style="width: auto;">
+                                    <p><strong>Tigo.</strong></p>
+                                </div>
+                                <!-- Affiliate 6 -->
+                                <div class="col-lg-4 col-md-6 col-sm-12 text-center">
+                                    <img src="assets/images/others/partner5.png" class="img-fluid mb-3" alt="Affiliate 6 Logo" style="width: auto;">
+                                    <p><strong>NHC.</strong></p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Controls for the carousel -->
+                    <a class="carousel-control-prev" href="#affiliationCarousel" role="button" data-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <span class="sr-only">Previous</span>
+                    </a>
+                    <a class="carousel-control-next" href="#affiliationCarousel" role="button" data-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <span class="sr-only">Next</span>
+                    </a>
                 </div>
             </div>
         </section>
-    
 	<section class="footer mt-2" style="background-color: #2e5072">
 		<div class="row">
 			<?php require("include/footer.php"); ?>
 		</div>
-		
 	</section>
+  <!--Start of Tawk.to Script-->
+    <script type="text/javascript">
+      var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
+      (function(){
+      var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
+      s1.async=true;
+      s1.src='https://embed.tawk.to/670dfbd94304e3196ad1a776/1ia79vjga';
+      s1.charset='UTF-8';
+      s1.setAttribute('crossorigin','*');
+      s0.parentNode.insertBefore(s1,s0);
+      })();
+    </script>
+  <!--End of Tawk.to Script-->
 	<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
 	<script> AOS.init(); </script>
   <script>
@@ -364,7 +326,6 @@ p {
         "assets/images/members/19.jpg",
         "assets/images/members/about-image.jpg"
       ];
-
       const contents = [
         {
           typingText: 'Welcome to LAWHILL',
@@ -388,30 +349,25 @@ p {
           buttonLink: 'contact.php'
         }
       ];
-
       let currentIndex = 0;
       const heroElement = document.getElementById('hero');
       const heroTitle = document.getElementById('hero-title');
       const heroDescription = document.getElementById('hero-description');
       const heroButton = document.getElementById('hero-button');
-
       // Initialize Typed.js
       var typed = new Typed("#typing", {
         strings: [contents[0].typingText],
         typeSpeed: 50,
         showCursor: false
       });
-
       function changeBackgroundAndContent() {
         currentIndex = (currentIndex + 1) % images.length;
         heroElement.style.backgroundImage = `url(${images[currentIndex]})`;
-
         const content = contents[currentIndex];
         heroTitle.innerText = content.title;
         heroDescription.innerText = content.description;
         heroButton.innerText = content.buttonText;
         heroButton.href = content.buttonLink;
-
         // Re-initialize Typed.js for new content
         typed.destroy();
         typed = new Typed("#typing", {
@@ -420,11 +376,9 @@ p {
           showCursor: false
         });
       }
-
       setInterval(changeBackgroundAndContent, 5000); // Change image and content every 2 seconds
     });
   </script>
 	<?php include_once 'include/scripts.php'; ?>
-
 </body>
 </html>
