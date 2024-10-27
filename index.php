@@ -37,23 +37,23 @@ $result = mysqli_query($connection, $query);
   <link rel="stylesheet" type="text/css" href="others.css">
   <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
 	<link rel="icon" type="image/x-icon" href="assets/images/lawhill_icon.ico">
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;700&display=swap" rel="stylesheet">
   <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
 </head>
 <style type="text/css">
-body {
-  font-family: 'Times New Roman', sans-serif;
+       body {
+  font-family: 'Lora', serif;
 }
 /* Specific styling for titles */
-h2, h3, h4, h5, h6 {
-  font-family: 'Times New Roman', sans-serif;
-  font-weight: 700;
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Lora', serif;
+  font-weight: 700; /* Use bold for headings */
 }
 /* Paragraphs and general text */
 p {
   font-family: 'Times New Roman', sans-serif;
   font-weight: 400;
-}
+} 
 /* Default border style for active nav items */
 .nav-item.active > .nav-link, 
 .nav-item.dropdown.active > .nav-link {

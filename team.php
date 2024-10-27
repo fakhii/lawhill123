@@ -10,15 +10,16 @@
     <?php include_once 'include/links.php'; ?>
     <link href="assets/swiper/swiper-bundle.min.css" rel="stylesheet">
     <link rel="icon" type="image/x-icon" href="assets/images/lawhill_icon.ico">
+    <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;700&display=swap" rel="stylesheet">
 </head>
 <style type="text/css">  
-body {
-  font-family: 'Times New Roman', sans-serif;
+       body {
+  font-family: 'Lora', serif;
 }
 /* Specific styling for titles */
-h2, h3, h4, h5, h6 {
-  font-family: 'Times New Roman', sans-serif;
-  font-weight: 700;
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Lora', serif;
+  font-weight: 700; /* Use bold for headings */
 }
 /* Paragraphs and general text */
 p {
