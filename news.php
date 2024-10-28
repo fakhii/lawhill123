@@ -43,6 +43,7 @@ if ($result) {
     <?php include_once 'include/links.php'; ?>
     <link href="assets/swiper/swiper-bundle.min.css" rel="stylesheet">
     <link rel="icon" type="image/x-icon" href="assets/images/lawhill_icon.ico">
+    <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;700&display=swap" rel="stylesheet">
 </head>
 <style type="text/css">  
        body {

@@ -34,6 +34,71 @@ p {
     border-bottom: 2px solid #2e5072;
     padding-bottom: 5px;
 }
+
+    /* Style for the View Profile button */
+    .view-profile-button {
+    position: relative;
+    background-color: #2e5072;
+    color: white;
+    padding: 10px 20px;
+    font-size: 10px;
+    font-weight: bold;
+    border: none;
+    border-radius: 5px;
+    text-transform: uppercase;
+    cursor: pointer;
+    overflow: hidden;
+    display: inline-block;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.view-profile-button:hover {
+    background-color: #333;
+    transform: translateY(-3px);
+}
+
+/* Icon style within the button */
+.view-profile-button .icon {
+    margin-right: 8px;
+}
+
+/* Top-left line */
+.view-profile-button::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 30px;
+    height: 3px;
+    background-color: #00d4d4;
+}
+
+.view-profile-button::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    width: 30px;
+    height: 3px;
+    background-color: #00d4d4;
+}
+
+/* Bottom-right line */
+.view-profile-button::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    width: 30px;
+    height: 3px;
+    background-color: #00d4d4;
+    transition: width 0.3s ease;
+}
+
+.view-profile-button:hover::before,
+.view-profile-button:hover::after {
+    width: 80%;
+}
 </style>
 <body>
     <?php include_once 'include/top-social.php'; ?>
@@ -79,7 +144,11 @@ p {
                     <div class="member-info">
                     <h4><a href="erasmon_details.php" class="text-decoration-none">Dr. Erasmo Nyika</a></h4>
                         <span style="color: black; font-weight: bold; font-size: 15px;">Practice Head, Principal Partner</span>
-                        <span style="color: black;">Taxation, Energy, Mining & Government Relations</span>
+                        <a href="erasmon_details.php">
+                            <button class="view-profile-button">
+                                <span class="icon" style="color: white; font-weight: bold; font-size: 10px;">&#128218; VIEW PROFILE</span> 
+                            </button>
+                        </a>
                     </div>
                 </div>
             </div><!-- End Team Member -->
@@ -97,7 +166,11 @@ p {
                     <div class="member-info">
                     <h4><a href="aron_details.php" class="text-decoration-none">Dr. Aron Kinunda</a></h4>
                         <span style="color: black; font-weight: bold; font-size: 15px;">Practice Head, Senior Partner</span>
-                        <span style="color: black;">Real Estate, EPC, Data Protection and FDI</span>
+                        <a href="aron_details.php">
+                            <button class="view-profile-button">
+                                <span class="icon" style="color: white; font-weight: bold; font-size: 10px;">&#128218; VIEW PROFILE</span> 
+                            </button>
+                        </a>
                     </div>
                 </div>
             </div><!-- End Team Member -->
@@ -115,7 +188,11 @@ p {
                     <div class="member-info">
                     <h4><a href="yohanes_details.php" class="text-decoration-none">Yohanes Konda</a></h4>
                         <span style="color: black; font-weight: bold; font-size: 15px;">Practice Head, Senior Partner</span>
-                        <span style="color: black;">Competition and Dispute Resolutions</span>
+                        <a href="yohanes_details.php">
+                            <button class="view-profile-button">
+                                <span class="icon" style="color: white; font-weight: bold; font-size: 10px;">&#128218; VIEW PROFILE</span> 
+                            </button>
+                        </a>
                     </div>
                 </div>
             </div><!-- End Team Member -->
@@ -133,7 +210,11 @@ p {
                     <div class="member-info">
                         <h4><a href="thompson_details.php" class="text-decoration-none">Thompson Mathew Luhanga</a></h4>
                             <span style="color: black; font-weight: bold; font-size: 15px;">Practice Head, Senior Partner</span>
-                            <span style="color: black;">Telecommunication, Investment, Corporate and Commercial</span>
+                            <a href="thompson_details.php">
+                            <button class="view-profile-button">
+                                <span class="icon" style="color: white; font-weight: bold; font-size: 10px;">&#128218; VIEW PROFILE</span> 
+                            </button>
+                        </a>
                     </div>
                 </div>
             </div><!-- End Team Member -->
@@ -151,7 +232,11 @@ p {
                     <div class="member-info">
                     <h4><a href="chacha_details.php" class="text-decoration-none">Chacha Mairo</a></h4>
                     <span style="color: black; font-weight: bold; font-size: 15px;">Practice Head, Partner</span>
-                    <span style="color: black;">Aviation, Capital Markets & Securities and M & As</span>
+                    <a href="chacha_details.php">
+                            <button class="view-profile-button">
+                                <span class="icon" style="color: white; font-weight: bold; font-size: 10px;">&#128218; VIEW PROFILE</span> 
+                            </button>
+                        </a>
                     </div>
                 </div>
             </div><!-- End Team Member -->
@@ -169,7 +254,11 @@ p {
                     <div class="member-info">
                     <h4><a href="butogwa_details.php" class="text-decoration-none">Butogwa Eliezer Mbuki</a></h4>
                     <span style="color: black; font-weight: bold; font-size: 15px;">Practice Head, Partner</span>
-                    <span style="color: black;">Banking and Financial Institutions & Corporate Financing</span>
+                    <a href="butogwa_details.php">
+                            <button class="view-profile-button">
+                                <span class="icon" style="color: white; font-weight: bold; font-size: 10px;">&#128218; VIEW PROFILE</span> 
+                            </button>
+                        </a>
                     </div>
                 </div>
             </div><!-- End Team Member -->
@@ -187,7 +276,11 @@ p {
                     <div class="member-info">
                     <h4><a href="bedda_details.php" class="text-decoration-none">Bedda Kapinga</a></h4>
                     <span style="color: black; font-weight: bold; font-size: 15px;">Associate</span>
-                    <span style="color: black;">Dispute Resolution, Corporate & Commercial Law</span>
+                    <a href="bedda_details.php">
+                            <button class="view-profile-button">
+                                <span class="icon" style="color: white; font-weight: bold; font-size: 10px;">&#128218; VIEW PROFILE</span> 
+                            </button>
+                        </a>
                     </div>
                 </div>
             </div><!-- End Team Member -->
@@ -205,7 +298,11 @@ p {
                     <div class="member-info">
                     <h4><a href="mariam_details.php" class="text-decoration-none">Mariam Selemi</a></h4>
                     <span style="color: black; font-weight: bold; font-size: 15px;">Legal Counsel</span>
-                    <span style="color: black;">Corporate & Commercial Law and Intellectual Property</span>
+                    <a href="mariam_details.php">
+                            <button class="view-profile-button">
+                                <span class="icon" style="color: white; font-weight: bold; font-size: 10px;">&#128218; VIEW PROFILE</span> 
+                            </button>
+                        </a>
                     </div>
                 </div>
                 </div><!-- End Team Member -->
@@ -223,8 +320,11 @@ p {
                             <div class="member-info">
                             <h4><a href="carine_details.php" class="text-decoration-none">Carine Bukene</a></h4>
                             <span style="color: black; font-weight: bold; font-size: 15px;">Legal Counsel.</span>
-                            <span style="color: black;">Tax Law and Contracts.
-                            </span>
+                            <a href="carine_details.php">
+                                <button class="view-profile-button">
+                                    <span class="icon" style="color: white; font-weight: bold; font-size: 10px;">&#128218; VIEW PROFILE</span> 
+                                </button>
+                            </a>
                             </div>
                         </div>
                     </div><!-- End Team Member -->
@@ -242,7 +342,11 @@ p {
                     <div class="member-info">
                     <h4><a href="catherine_details.php" class="text-decoration-none">Catherine Vincent Mhina</a></h4>
                     <span style="color: black; font-weight: bold; font-size: 15px;">Legal Counsel</span>
-                    <span style="color: black;">Banking, Corporate & Commercial</span>
+                    <a href="catherine_details.php">
+                            <button class="view-profile-button">
+                                <span class="icon" style="color: white; font-weight: bold; font-size: 10px;">&#128218; VIEW PROFILE</span> 
+                            </button>
+                        </a>
                     </div>
                 </div>
             </div><!-- End Team Member -->
@@ -260,7 +364,11 @@ p {
                     <div class="member-info">
                     <h4><a href="rose_details.php" class="text-decoration-none">Rose Joshua Milimo</a></h4>
                     <span style="color: black; font-weight: bold; font-size: 15px;">Legal Counsel Trainee</span>
-                    <span style="color: black;">Tax Law, Data Protection and Dispute Resolution</span>
+                    <a href="rose_details.php">
+                            <button class="view-profile-button">
+                                <span class="icon" style="color: white; font-weight: bold; font-size: 10px;">&#128218; VIEW PROFILE</span> 
+                            </button>
+                        </a>
                     </div>
                 </div>
             </div><!-- End Team Member -->
@@ -278,7 +386,11 @@ p {
                     <div class="member-info">
                     <h4><a href="faustine_details.php" class="text-decoration-none">Faustine Q. Mbunda</a></h4>
                     <span style="color: black; font-weight: bold; font-size: 15px;">Legal Counsel Trainee</span>
-                    <span style="color: black;">Dispute Resolution and Tax Law.</span>
+                    <a href="faustine_details.php">
+                            <button class="view-profile-button">
+                                <span class="icon" style="color: white; font-weight: bold; font-size: 10px;">&#128218; VIEW PROFILE</span> 
+                            </button>
+                        </a>
                     </div>
                 </div>
             </div><!-- End Team Member -->
@@ -296,8 +408,11 @@ p {
                     <div class="member-info">
                     <h4><a href="godfrey_details.php" class="text-decoration-none">Godfrey Silvester</a></h4>
                     <span style="color: black; font-weight: bold; font-size: 15px;">Legal Officer</span>
-                    <span style="color: black;">Telecommunication law, Conveyancing, Employment law, Media law, and Investment law
-                    and Procedures.</span>
+                    <a href="godfrey_details.php">
+                            <button class="view-profile-button">
+                                <span class="icon" style="color: white; font-weight: bold; font-size: 10px;">&#128218; VIEW PROFILE</span> 
+                            </button>
+                        </a>
                     </div>
                 </div>
             </div><!-- End Team Member -->
@@ -317,6 +432,11 @@ p {
                     <div class="member-info">
                     <h4><a href="michelle_details.php" class="text-decoration-none">Michelle Boikhutswane</a></h4>
                     <span style="color: black; font-weight: bold; font-size: 15px;">Corporate Affairs Manager</span>
+                    <a href="michelle_details.php">
+                            <button class="view-profile-button">
+                                <span class="icon" style="color: white; font-weight: bold; font-size: 10px;">&#128218; VIEW PROFILE</span> 
+                            </button>
+                        </a>
                     </div>
                 </div>
             </div><!-- End Team Member -->
@@ -334,6 +454,11 @@ p {
                     <div class="member-info">
                     <h4><a href="rahma_details.php" class="text-decoration-none">Rahma Semkiwa</a></h4>
                     <span style="color: black; font-weight: bold; font-size: 15px;">Finance Manager</span>
+                    <a href="rahma_details.php">
+                            <button class="view-profile-button">
+                                <span class="icon" style="color: white; font-weight: bold; font-size: 10px;">&#128218; VIEW PROFILE</span> 
+                            </button>
+                        </a>
                     </div>
                 </div>
             </div><!-- End Team Member -->
@@ -351,6 +476,11 @@ p {
                     <div class="member-info">
                     <h4><a href="martha_details.php" class="text-decoration-none">Martha Emilian Komba</a></h4>
                     <span style="color: black; font-weight: bold; font-size: 15px;">Registry officer</span>
+                    <a href="martha_details.php">
+                            <button class="view-profile-button">
+                                <span class="icon" style="color: white; font-weight: bold; font-size: 10px;">&#128218; VIEW PROFILE</span> 
+                            </button>
+                        </a>
                     </div>
                 </div>
             </div><!-- End Team Member -->
@@ -368,6 +498,11 @@ p {
                     <div class="member-info">
                         <h4><a href="rama_details.php" class="text-decoration-none">Ramadhani Muhidini</a></h4>
                         <span style="color: black; font-weight: bold; font-size: 15px;">Dipatch Rider</span>
+                        <a href="rama_details.php">
+                            <button class="view-profile-button">
+                                <span class="icon" style="color: white; font-weight: bold; font-size: 10px;">&#128218; VIEW PROFILE</span> 
+                            </button>
+                        </a>
                     </div>
                 </div>
             </div><!-- End Team Member -->
@@ -385,6 +520,11 @@ p {
                     <div class="member-info">
                     <h4><a href="rehema_details.php" class="text-decoration-none">Rehema Ally</a></h4>
                     <span style="color: black; font-weight: bold; font-size: 15px;">Procurement, transport and logistics, Office and Hospitality</span>
+                    <a href="rehema_details.php">
+                            <button class="view-profile-button">
+                                <span class="icon" style="color: white; font-weight: bold; font-size: 10px;">&#128218; VIEW PROFILE</span> 
+                            </button>
+                        </a>
                     </div>
                 </div>
             </div><!-- End Team Member -->
