@@ -60,7 +60,7 @@ p {
                     </div>
                     <div class="row" data-aos="zoom-in" data-aos-delay="500" data-aos-duration="1000">
                     <div class="col-sm-12 col-md-4 col-lg-8 col-12 mb-2">
-                        <img src="assets/images/members/tax1.jpg" class="img-fluid card-img-top" width="90">
+                        <img src="assets/images/members/leas.jpg" class="img-fluid card-img-top" width="90">
                             <div class="card">
                                 <div class="card-body">
                                     <p style="text-align: justify;">

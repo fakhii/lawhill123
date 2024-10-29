@@ -68,7 +68,7 @@
           Expertise
           </a>
           <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
-            <li><a class="dropdown-item" href="practise.php">Practise Area</a></li>
+            <li><a class="dropdown-item" href="practise1.php">Practise Area</a></li>
             <li><a class="dropdown-item" href="sector.php">Sectors involved</a></li>
           </ul>
         </li>

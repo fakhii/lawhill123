@@ -32,7 +32,7 @@
             <a href="about_us.php" class="text-white text-decoration-none">About us</a>
           </li>
           <li>
-            <a href="practise.php" class="text-white text-decoration-none">Expertise</a>
+            <a href="practise1.php" class="text-white text-decoration-none">Expertise</a>
           </li>
           <li>
             <a href="team.php" class="text-white text-decoration-none">Our People</a>

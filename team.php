@@ -498,7 +498,7 @@ p {
                     <div class="member-info">
                         <h4><a href="rama_details.php" class="text-decoration-none">Ramadhani Muhidini</a></h4>
                         <span style="color: black; font-weight: bold; font-size: 15px;">Dipatch Rider</span>
-                        <a href="rama_details.php">
+                        <a href="ramadhani_details.php">
                             <button class="view-profile-button">
                                 <span class="icon" style="color: white; font-weight: bold; font-size: 10px;">&#128218; VIEW PROFILE</span> 
                             </button>

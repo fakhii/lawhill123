@@ -95,6 +95,50 @@ p {
     font-family: 'Times New Roman', sans-serif;
     color: #2e5072;
 }
+#hero #hero-button {
+    display: inline-block;
+    padding: 10px 20px;
+    font-size: 16px;
+    font-weight: bold;
+    text-transform: uppercase;
+    color: #FFFFFF;
+    background-color: #000000;
+    position: relative;
+    text-decoration: none;
+    overflow: hidden;
+}
+
+#hero #hero-button::before,
+#hero #hero-button::after {
+    content: '';
+    position: absolute;
+    width: 20%;
+    height: 2px;
+    background-color: #FFFFFF;
+    transition: width 0.4s ease;
+}
+
+#hero #hero-button::before {
+    top: 0;
+    left: 0;
+}
+
+#hero #hero-button::after {
+    bottom: 0;
+    right: 0;
+}
+
+#hero #hero-button:hover::before,
+#hero #hero-button:hover::after {
+    width: 100%;
+}
+
+#hero #hero-button:hover {
+    background-color: #2e5072; /* Matches your primary color */
+    transition: background-color 0.4s ease;
+}
+
+
 </style>
 <body>
 	<?php include_once 'include/top-social.php'; ?>
@@ -339,7 +383,7 @@ p {
           title: 'Expert Legal Advisors',
           description: 'We provide expert legal advice to help you navigate complex legal matters.',
           buttonText: 'Expert',
-          buttonLink: 'practise.php'
+          buttonLink: 'practise1.php'
         },
         {
           typingText: 'Your Trusted Partners',
