@@ -77,27 +77,9 @@ p {
     transform: scale(1.1);
 }
 
-.icon {
-    position: absolute;
-    bottom: 10px;
-    right: 10px;
-    background-color: #00AAA0;
-    padding: 10px;
-    border-radius: 50%;
-    transition: transform 0.3s ease;
-}
-
-.icon i {
-    font-size: 1.5em;
-    color: #fff;
-}
-
-.card:hover .icon {
-    transform: scale(1.1);
-}
 
 .card h3 {
-    color: #00AAA0;
+    color: #2e5072;
     font-size: 1.2em;
     margin: 15px 0 10px;
 }

@@ -48,7 +48,7 @@ p {
         <div class="jumbotron jumbotron p-5">
             <div class="container">
                 <h3 class="display-4 text-white text-center p-2">Project Finance and Banking</h3>
-                <p class="lead text-white text-center"><a href="index.php" class="text-decoration-none text-white">Home</a> / <a href="practise.php" class="text-decoration-none text-white">Our Expertise</a> / <a href="project.php" class="text-decoration-none">Project Finance and Banking</a></p>
+                <p class="lead text-white text-center"><a href="index.php" class="text-decoration-none text-white">Home</a> / <a href="practise1.php" class="text-decoration-none text-white">Our Expertise</a> / <a href="project.php" class="text-decoration-none">Project Finance and Banking</a></p>
             </div>
         </div>
     </div>
