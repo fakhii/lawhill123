@@ -88,6 +88,7 @@ color: #6c757d;
   align-items: center;
   justify-content: space-between;
 }
+
 /* Image Section (Left Side) */
 .image-column {
   flex: 1;
@@ -111,11 +112,13 @@ color: #6c757d;
 .previous:hover, .next:hover {
   text-decoration: underline;
 }
+
 /* Text Section (Right Side) */
 .text-column {
   flex: 1;
   padding-left: 50px;
 }
+
 /* Hide and show text content */
 .text-item {
   display: none;
@@ -125,6 +128,38 @@ color: #6c757d;
 .text-item.active {
   display: block;
   opacity: 1;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  /* Stack columns vertically */
+  .row {
+    flex-direction: column;
+  }
+
+  /* Set full width for both columns */
+  .image-column,
+  .text-column {
+    width: 100%;
+    padding: 0;
+  }
+
+  /* Adjust padding on text section */
+  .text-column {
+    padding-left: 0;
+    margin-top: 20px;
+  }
+
+  /* Center navigation and text */
+  .navigation {
+    position: static;
+    text-align: center;
+  }
+
+  /* Adjust font and padding for better mobile fit */
+  .previous, .next {
+    font-size: 1em;
+  }
 }
 /* Styling for Headers, Paragraphs, and Buttons */
 h3 {

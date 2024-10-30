@@ -36,6 +36,7 @@ p {
     margin-bottom: 1em;
 }
 
+/* Grid Layout for Practice Area Cards */
 .practice-area-cards {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -44,6 +45,7 @@ p {
     max-width: 1200px; /* Keeps the layout centered */
 }
 
+/* Card Styles */
 .card {
     background-color: #fff;
     border: 1px solid #ddd;
@@ -60,6 +62,7 @@ p {
     box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
 }
 
+/* Image Container Styles */
 .image-container {
     position: relative;
     overflow: hidden;
@@ -77,7 +80,7 @@ p {
     transform: scale(1.1);
 }
 
-
+/* Card Heading and Paragraph Styles */
 .card h3 {
     color: #2e5072;
     font-size: 1.2em;
@@ -88,6 +91,22 @@ p {
     color: #333;
     font-size: 0.95em;
 }
+
+/* Responsive Adjustments */
+@media (max-width: 1024px) {
+    /* Two columns on tablets */
+    .practice-area-cards {
+        grid-template-columns: repeat(2, 1fr); /* 2 columns */
+    }
+}
+
+@media (max-width: 768px) {
+    /* Single column on mobile */
+    .practice-area-cards {
+        grid-template-columns: 1fr; /* 1 column */
+    }
+}
+
 
 
 </style>
@@ -310,7 +329,7 @@ p {
                         </a>
                     </div>
                 </div>
-            </div>
+        </div>
     </section><!-- End Services Cards Section -->
     <section class="footer mt-2" style="background-color: #2e5072">
         <div class="row">
