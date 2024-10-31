@@ -16,12 +16,10 @@
        body {
   font-family: 'Lora', serif;
 }
-/* Specific styling for titles */
 h1, h2, h3, h4, h5, h6 {
   font-family: 'Lora', serif;
-  font-weight: 700; /* Use bold for headings */
+  font-weight: 700;
 }
-/* Paragraphs and general text */
 p {
   font-family: 'Times New Roman', sans-serif;
   font-weight: 400;
@@ -30,12 +28,6 @@ p {
   border: 2px solid #2e5072;
   border-radius: 5px;
 }
-/* img {
-  -webkit-filter: grayscale(100%); Safari 6.0 - 9.0
-  filter: grayscale(100%);
-} */
-
- /* Container and grid styling */
 .sector-card {
   position: relative;
   overflow: hidden;
@@ -44,7 +36,7 @@ p {
   transition: transform 0.3s ease;
 }
 .sector-card:hover {
-  transform: scale(1.05); /* Zoom effect on hover */
+  transform: scale(1.05);
 }
 .sector-card img {
   width: 100%;
@@ -58,13 +50,11 @@ p {
   font-size: 18px;
   color: #2e5072;
 }
-/* Adding link styles */
 .sector-card a {
   text-decoration: none;
   color: inherit;
   display: block;
 }
-/* Responsive styling */
 @media (max-width: 768px) {
   .sector-card img {
     height: 150px;
@@ -91,7 +81,6 @@ p {
                         LAWHILL professional legal services transcend various key sectors of the economy. Our capabilities are in the following areas of law:
                     </p>
                 </div>
-                <!-- Cards Grid -->
                 <div class="row mt-4">
                     <div class="col-lg-4 col-md-6 col-sm-12 mb-4">
                         <div class="sector-card">
@@ -173,7 +162,6 @@ p {
                         </a>
                         </div>
                     </div>
-                <!-- Add other sector cards here similarly -->
                 </div>
         </div>
     </section>

@@ -1,17 +1,12 @@
 <style>
-  /* Change background color and text color on hover for the dropdown */
 .navbar-nav .dropdown:hover .dropdown-toggle {
-  background-color: #f8f9fa; /* Light background on hover */
-  color: #007bff; /* Change text color */
+  background-color: #f8f9fa;
+  color: #007bff;
 }
-
-/* Display dropdown on hover */
 .navbar-nav .dropdown:hover .dropdown-menu {
   display: block;
-  margin-top: 0; /* Remove margin for smooth dropdown */
+  margin-top: 0;
 }
-
-/* Optional: Add transition for smooth hover effect */
 .navbar-nav .dropdown .dropdown-toggle {
   transition: background-color 0.3s ease, color 0.3s ease;
 }
@@ -73,7 +68,6 @@
           </ul>
         </li>
         <li class="nav-item dropdown">
-          
         </li>
         <li class="nav-item <?= (basename($_SERVER['PHP_SELF']) == 'team.php')
                    || (basename($_SERVER['PHP_SELF']) == 'erasmon_details.php')

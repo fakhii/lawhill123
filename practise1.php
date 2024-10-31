@@ -16,12 +16,10 @@
        body {
   font-family: 'Lora', serif;
 }
-/* Specific styling for titles */
 h1, h2, h3, h4, h5, h6 {
   font-family: 'Lora', serif;
-  font-weight: 700; /* Use bold for headings */
+  font-weight: 700;
 }
-/* Paragraphs and general text */
 p {
   font-family: 'Times New Roman', sans-serif;
   font-weight: 400;
@@ -30,22 +28,17 @@ p {
     text-align: center;
     font-family: 'Lora', serif;
 }
-
 .practice-areas h2 {
     font-size: 2em;
     margin-bottom: 1em;
 }
-
-/* Grid Layout for Practice Area Cards */
 .practice-area-cards {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 20px;
     margin: 0 auto;
-    max-width: 1200px; /* Keeps the layout centered */
+    max-width: 1200px;
 }
-
-/* Card Styles */
 .card {
     background-color: #fff;
     border: 1px solid #ddd;
@@ -56,59 +49,44 @@ p {
     position: relative;
     transition: transform 0.3s, box-shadow 0.3s;
 }
-
 .card:hover {
     transform: translateY(-10px);
     box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
 }
-
-/* Image Container Styles */
 .image-container {
     position: relative;
     overflow: hidden;
     border-radius: 8px;
 }
-
 .image-container img {
     width: 100%;
-    height: 200px; /* Fixed height for uniformity */
+    height: 200px;
     object-fit: cover;
     transition: transform 0.3s ease;
 }
-
 .image-container:hover img {
     transform: scale(1.1);
 }
-
-/* Card Heading and Paragraph Styles */
 .card h3 {
     color: #2e5072;
     font-size: 1.2em;
     margin: 15px 0 10px;
 }
-
 .card p {
     color: #333;
     font-size: 0.95em;
+    text-align: justify;
 }
-
-/* Responsive Adjustments */
 @media (max-width: 1024px) {
-    /* Two columns on tablets */
     .practice-area-cards {
-        grid-template-columns: repeat(2, 1fr); /* 2 columns */
+        grid-template-columns: repeat(2, 1fr);
     }
 }
-
 @media (max-width: 768px) {
-    /* Single column on mobile */
     .practice-area-cards {
-        grid-template-columns: 1fr; /* 1 column */
+        grid-template-columns: 1fr;
     }
 }
-
-
-
 </style>
 <body>
 	<?php include_once 'include/top-social.php'; ?>
@@ -330,7 +308,7 @@ p {
                     </div>
                 </div>
         </div>
-    </section><!-- End Services Cards Section -->
+    </section>
     <section class="footer mt-2" style="background-color: #2e5072">
         <div class="row">
             <?php require("include/footer.php"); ?>

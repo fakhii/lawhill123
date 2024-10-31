@@ -11,7 +11,6 @@ $currentPage = max(1, min($totalPages, $currentPage));
 $offset = ($currentPage - 1) * $newsPerPage;
 $query = "SELECT * FROM events_tbl ORDER BY event_date DESC LIMIT $newsPerPage OFFSET $offset";
 $newsResult = mysqli_query($connection, $query);
-// Pagination variables
 $articlesPerPage = 4;
 $totalArticlesQuery = "SELECT COUNT(*) AS total FROM article_tbl";
 $totalArticlesResult = mysqli_query($connection, $totalArticlesQuery);
@@ -19,9 +18,8 @@ $totalArticlesRow = mysqli_fetch_assoc($totalArticlesResult);
 $totalArticles = $totalArticlesRow['total'];
 $totalPages = ceil($totalArticles / $articlesPerPage);
 $currentPage = isset($_GET['page']) ? (int)$_GET['page'] : 1;
-$currentPage = max(1, min($totalPages, $currentPage)); // Ensure current page is within valid range
+$currentPage = max(1, min($totalPages, $currentPage));
 $offset = ($currentPage - 1) * $articlesPerPage;
-// Fetch articles for the current page
 $query = "SELECT * FROM article_tbl ORDER BY article_date DESC LIMIT $articlesPerPage OFFSET $offset";
 $result = mysqli_query($connection, $query);
 ?>
@@ -44,40 +42,35 @@ $result = mysqli_query($connection, $query);
        body {
   font-family: 'Lora', serif;
 }
-/* Specific styling for titles */
 h1, h2, h3, h4, h5, h6 {
   font-family: 'Lora', serif;
-  font-weight: 700; /* Use bold for headings */
+  font-weight: 700;
 }
-/* Paragraphs and general text */
 p {
   font-family: 'Times New Roman', sans-serif;
   font-weight: 400;
-} 
-/* Default border style for active nav items */
+}
 .nav-item.active > .nav-link, 
 .nav-item.dropdown.active > .nav-link {
   border: 2px solid #2e5072;
   border-radius: 5px;
 }
-/* Adjust border style for smaller devices */
 @media (max-width: 767.98px) {
   .nav-item.active > .nav-link, 
   .nav-item.dropdown.active > .nav-link {
-    border: 1px solid #2e5072; /* Smaller border */
-    border-radius: 3px; /* Smaller border-radius */
+    border: 1px solid #2e5072;
+    border-radius: 3px;
   }
 }
 .custom-image {
-  width: 100%; /* Fixed width for the image */
-  height: auto; /* Maintain aspect ratio */
+  width: 100%;
+  height: auto;
 }
 @media (max-width: 576px) {
   .custom-image {
-    width: 100px; /* Adjust width for extra small devices */
+    width: 100px;
   }
 }
-/* Icon Styling */
 .icon {
   font-size: 3rem;
   margin-bottom: 10px;
@@ -107,7 +100,6 @@ p {
     text-decoration: none;
     overflow: hidden;
 }
-
 #hero #hero-button::before,
 #hero #hero-button::after {
     content: '';
@@ -117,28 +109,22 @@ p {
     background-color: #FFFFFF;
     transition: width 0.4s ease;
 }
-
 #hero #hero-button::before {
     top: 0;
     left: 0;
 }
-
 #hero #hero-button::after {
     bottom: 0;
     right: 0;
 }
-
 #hero #hero-button:hover::before,
 #hero #hero-button:hover::after {
     width: 100%;
 }
-
 #hero #hero-button:hover {
-    background-color: #2e5072; /* Matches your primary color */
+    background-color: #2e5072;
     transition: background-color 0.4s ease;
 }
-
-
 </style>
 <body>
 	<?php include_once 'include/top-social.php'; ?>
@@ -167,7 +153,6 @@ p {
       <div class="row bg-light p-3">
             <div class="text-start my-5">
                 <h2 data-aos="fade-up" data-aos-delay="500" data-aos-duration="1000"><span style="color: #2e5072" class="fw-bold">Get to Know Us More</span></h2>
-                <!-- <hr class="w-25"> -->
             </div>
         <div class="col-sm-12 col-md-4 col-lg-7 col-12 mb-2">
         <p style="text-align: justify;"><span style="color: #2e5072">LAWHILL</span> is a fully fledged Tax and Corporate Law Firm based in Dar es Salaam, the Tanzania’s business city. 
@@ -284,27 +269,22 @@ p {
                   </div>
     </div>
 	</section>
-              <!-- Affiliations Section -->
           <section class="affiliations mt-5">
             <div class="container mt-5">
                 <h4 class="text-center mb-2" style="color: #2e5072;">Our Affiliations</h4>
                 <hr class="m-auto" style="width: 100px; position: center; color: #2e5072;">
-                <!-- Carousel for Affiliates -->
                 <div id="affiliationCarousel" class="carousel slide mt-5 mb-5" data-ride="carousel">
                     <div class="carousel-inner">
                         <div class="carousel-item active">
                             <div class="row justify-content-center">
-                                <!-- Affiliate 1 -->
                                 <div class="col-lg-4 col-md-6 col-sm-12 text-center">
                                     <img src="assets/images/others/partner.png" class="img-fluid mb-3" alt="Affiliate 1 Logo" style="width: auto;">
                                     <p><strong>Andersen Global.</strong></p>
                                 </div>
-                                <!-- Affiliate 2 -->
                                 <div class="col-lg-4 col-md-6 col-sm-12 text-center">
                                     <img src="assets/images/others/partner1.png" class="img-fluid mb-3" alt="Affiliate 2 Logo" style="width: auto;">
                                     <p><strong>One Pacific Hotel.</strong></p>
                                 </div>
-                                <!-- Affiliate 3 -->
                                 <div class="col-lg-4 col-md-6 col-sm-12 text-center">
                                     <img src="assets/images/others/partner2.png" class="img-fluid mb-3" alt="Affiliate 3 Logo" style="width: auto;">
                                     <p><strong>NMB</strong></p>
@@ -313,17 +293,14 @@ p {
                         </div>
                         <div class="carousel-item">
                             <div class="row justify-content-center">
-                                <!-- Affiliate 4 -->
                                 <div class="col-lg-4 col-md-6 col-sm-12 text-center">
                                     <img src="assets/images/others/partner3.png" class="img-fluid mb-3" alt="Affiliate 4 Logo" style="width: auto;">
                                     <p><strong>CRDB</strong></p>
                                 </div>
-                                <!-- Affiliate 5 -->
                                 <div class="col-lg-4 col-md-6 col-sm-12 text-center">
                                     <img src="assets/images/others/partner4.png" class="img-fluid mb-3" alt="Affiliate 5 Logo" style="width: auto;">
                                     <p><strong>Tigo.</strong></p>
                                 </div>
-                                <!-- Affiliate 6 -->
                                 <div class="col-lg-4 col-md-6 col-sm-12 text-center">
                                     <img src="assets/images/others/partner5.png" class="img-fluid mb-3" alt="Affiliate 6 Logo" style="width: auto;">
                                     <p><strong>NHC.</strong></p>
@@ -331,7 +308,6 @@ p {
                             </div>
                         </div>
                     </div>
-                    <!-- Controls for the carousel -->
                     <a class="carousel-control-prev" href="#affiliationCarousel" role="button" data-slide="prev">
                         <span class="carousel-control-prev-icon" aria-hidden="true"></span>
                         <span class="sr-only">Previous</span>
@@ -348,7 +324,6 @@ p {
 			<?php require("include/footer.php"); ?>
 		</div>
 	</section>
-  <!--Start of Tawk.to Script-->
     <script type="text/javascript">
       var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
       (function(){
@@ -360,7 +335,6 @@ p {
       s0.parentNode.insertBefore(s1,s0);
       })();
     </script>
-  <!--End of Tawk.to Script-->
 	<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
 	<script> AOS.init(); </script>
   <script>
@@ -398,7 +372,6 @@ p {
       const heroTitle = document.getElementById('hero-title');
       const heroDescription = document.getElementById('hero-description');
       const heroButton = document.getElementById('hero-button');
-      // Initialize Typed.js
       var typed = new Typed("#typing", {
         strings: [contents[0].typingText],
         typeSpeed: 50,
@@ -412,7 +385,6 @@ p {
         heroDescription.innerText = content.description;
         heroButton.innerText = content.buttonText;
         heroButton.href = content.buttonLink;
-        // Re-initialize Typed.js for new content
         typed.destroy();
         typed = new Typed("#typing", {
           strings: [content.typingText],
@@ -420,7 +392,7 @@ p {
           showCursor: false
         });
       }
-      setInterval(changeBackgroundAndContent, 5000); // Change image and content every 2 seconds
+      setInterval(changeBackgroundAndContent, 5000);
     });
   </script>
 	<?php include_once 'include/scripts.php'; ?>

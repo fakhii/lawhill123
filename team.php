@@ -16,12 +16,10 @@
        body {
   font-family: 'Lora', serif;
 }
-/* Specific styling for titles */
 h1, h2, h3, h4, h5, h6 {
   font-family: 'Lora', serif;
-  font-weight: 700; /* Use bold for headings */
+  font-weight: 700;
 }
-/* Paragraphs and general text */
 p {
   font-family: 'Times New Roman', sans-serif;
   font-weight: 400;
@@ -34,8 +32,6 @@ p {
     border-bottom: 2px solid #2e5072;
     padding-bottom: 5px;
 }
-
-    /* Style for the View Profile button */
     .view-profile-button {
     position: relative;
     background-color: #2e5072;
@@ -51,18 +47,13 @@ p {
     display: inline-block;
     transition: background-color 0.3s ease, transform 0.3s ease;
 }
-
 .view-profile-button:hover {
     background-color: #333;
     transform: translateY(-3px);
 }
-
-/* Icon style within the button */
 .view-profile-button .icon {
     margin-right: 8px;
 }
-
-/* Top-left line */
 .view-profile-button::before {
     content: '';
     position: absolute;
@@ -72,7 +63,6 @@ p {
     height: 3px;
     background-color: #00d4d4;
 }
-
 .view-profile-button::after {
     content: '';
     position: absolute;
@@ -82,8 +72,6 @@ p {
     height: 3px;
     background-color: #00d4d4;
 }
-
-/* Bottom-right line */
 .view-profile-button::after {
     content: '';
     position: absolute;
@@ -94,7 +82,6 @@ p {
     background-color: #00d4d4;
     transition: width 0.3s ease;
 }
-
 .view-profile-button:hover::before,
 .view-profile-button:hover::after {
     width: 80%;
@@ -151,7 +138,7 @@ p {
                         </a>
                     </div>
                 </div>
-            </div><!-- End Team Member -->
+            </div>
             <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="200">
                 <div class="team-member">
                     <div class="member-img">
@@ -173,7 +160,7 @@ p {
                         </a>
                     </div>
                 </div>
-            </div><!-- End Team Member -->
+            </div>
             <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="300">
                 <div class="team-member">
                     <div class="member-img">
@@ -195,7 +182,7 @@ p {
                         </a>
                     </div>
                 </div>
-            </div><!-- End Team Member -->
+            </div>
             <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="400">
                 <div class="team-member">
                     <div class="member-img">
@@ -217,7 +204,7 @@ p {
                         </a>
                     </div>
                 </div>
-            </div><!-- End Team Member -->
+            </div>
             <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="400">
                 <div class="team-member">
                     <div class="member-img">
@@ -239,7 +226,7 @@ p {
                         </a>
                     </div>
                 </div>
-            </div><!-- End Team Member -->
+            </div>
             <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="400">
                 <div class="team-member">
                     <div class="member-img">
@@ -261,7 +248,7 @@ p {
                         </a>
                     </div>
                 </div>
-            </div><!-- End Team Member -->
+            </div>
             <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="400">
                 <div class="team-member">
                     <div class="member-img">
@@ -283,7 +270,7 @@ p {
                         </a>
                     </div>
                 </div>
-            </div><!-- End Team Member -->
+            </div>
             <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="400">
                 <div class="team-member">
                     <div class="member-img">
@@ -305,7 +292,7 @@ p {
                         </a>
                     </div>
                 </div>
-                </div><!-- End Team Member -->
+                </div>
                     <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="400">
                         <div class="team-member">
                             <div class="member-img">
@@ -327,7 +314,7 @@ p {
                             </a>
                             </div>
                         </div>
-                    </div><!-- End Team Member -->
+                    </div>
             <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="400">
                 <div class="team-member">
                     <div class="member-img">
@@ -349,7 +336,7 @@ p {
                         </a>
                     </div>
                 </div>
-            </div><!-- End Team Member -->
+            </div>
             <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="400">
                 <div class="team-member">
                     <div class="member-img">
@@ -371,7 +358,7 @@ p {
                         </a>
                     </div>
                 </div>
-            </div><!-- End Team Member -->
+            </div>
             <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="400">
                 <div class="team-member">
                     <div class="member-img">
@@ -393,7 +380,7 @@ p {
                         </a>
                     </div>
                 </div>
-            </div><!-- End Team Member -->
+            </div>
             <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="400">
                 <div class="team-member">
                     <div class="member-img">
@@ -415,7 +402,7 @@ p {
                         </a>
                     </div>
                 </div>
-            </div><!-- End Team Member -->
+            </div>
         </div>
         <div class="row gy-4 mt-2 mb-5" id="our_supporting_staffs" style="display: none;">
             <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="100">
@@ -439,7 +426,7 @@ p {
                         </a>
                     </div>
                 </div>
-            </div><!-- End Team Member -->
+            </div>
             <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="100">
                 <div class="team-member">
                     <div class="member-img">
@@ -461,7 +448,7 @@ p {
                         </a>
                     </div>
                 </div>
-            </div><!-- End Team Member -->
+            </div>
             <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="100">
                 <div class="team-member">
                     <div class="member-img">
@@ -483,7 +470,7 @@ p {
                         </a>
                     </div>
                 </div>
-            </div><!-- End Team Member -->
+            </div>
             <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="100">
                 <div class="team-member">
                     <div class="member-img">
@@ -505,7 +492,7 @@ p {
                         </a>
                     </div>
                 </div>
-            </div><!-- End Team Member -->
+            </div>
             <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="100">
                 <div class="team-member">
                     <div class="member-img">
@@ -527,7 +514,7 @@ p {
                         </a>
                     </div>
                 </div>
-            </div><!-- End Team Member -->
+            </div>
         </div>
     </section>
     <section class="footer mt-2" style="background-color: #2e5072">
