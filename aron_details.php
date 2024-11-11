@@ -16,10 +16,9 @@
        body {
   font-family: 'Lora', serif;
 }
-/* Specific styling for titles */
 h1, h2, h3, h4, h5, h6 {
   font-family: 'Lora', serif;
-  font-weight: 700; /* Use bold for headings */
+  font-weight: 700;
 }
 /* Paragraphs and general text */
 p {
